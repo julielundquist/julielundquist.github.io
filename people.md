@@ -29,7 +29,9 @@ title: People
 <div class="person-details">
 <h4>{{ person.name | escape }}</h4><p class="person-role">{{ person.position | escape }}</p>
 {% if person.education %}<p class="person-education">{{ person.education | escape }}</p>{% endif %}
-<p>{{ person.bio | escape }}</p>
+{% if person.period %}<p class="person-education">{{ person.period | escape }}</p>{% endif %}
+{% if person.institution %}<p class="person-education"><strong>Home institution:</strong> {{ person.institution | escape }}</p>{% endif %}
+{% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}
 {% if person.email or person.website %}<p class="person-links">{% if person.email %}<a href="mailto:{{ person.email | escape }}">Email</a>{% endif %}{% if person.email and person.website %} · {% endif %}{% if person.website %}<a href="{{ person.website | escape }}">Research profile</a>{% endif %}</p>{% endif %}
 {% if person.research_images and person.research_images.size > 0 %}
 <div class="person-research"><h5>Research highlights</h5><div class="research-gallery">
@@ -48,7 +50,7 @@ title: People
 {% endif %}
 {% endfor %}
 <h2 id="alumni">Alumni</h2>
-<p>Research contributions and career paths of former group members. Listed destinations reflect previously reported positions and may have changed.</p>
+<p>Our alumni contribute to atmospheric science, renewable energy, and related fields across academia, national laboratories, industry, and government.</p>
 {% assign groups = 'phd,ms,reu,undergrad_alum,postdoc_alum' | split: ',' %}
 {% assign labels = 'PhD alumni,MS alumni,REU alumni,Undergraduate alumni,Former postdoctoral researchers' | split: ',' %}
 {% for group in groups %}
@@ -68,7 +70,9 @@ title: People
 <div class="portrait-placeholder" role="img" aria-label="No portrait available"><svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true"><circle cx="40" cy="26" r="14" fill="currentColor"/><path d="M12 72c0-36 56-36 56 0z" fill="currentColor"/></svg></div>
 {% endif %}
 </div>
-<h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Where they went next: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
+<h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4>{% if person.period %}<p class="person-education">{{ person.period | escape }}</p>{% endif %}
+{% if person.institution %}<p class="person-education"><strong>Home institution:</strong> {{ person.institution | escape }}</p>{% endif %}
+{% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}{% if person.thesis %}<p><strong>Dissertation:</strong> {% if person.thesis_url %}<a href="{{ person.thesis_url | escape }}">{{ person.thesis | escape }}</a>{% else %}{{ person.thesis | escape }}{% endif %}</p>{% endif %}{% if person.destination %}<p class="destination">Career destination: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
 {% endfor %}
 </div>
 {% endif %}
@@ -86,8 +90,11 @@ title: People
 {% endif %}
 </div>
 <h4>{{ person.name | escape }}</h4>
+{% if person.period %}<p class="person-education">{{ person.period | escape }}</p>{% endif %}
+{% if person.institution %}<p class="person-education"><strong>Home institution:</strong> {{ person.institution | escape }}</p>{% endif %}
+{% if person.education %}<p>{{ person.education | escape }}</p>{% endif %}
 {% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}
-{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}
+{% if person.destination %}<p class="destination">Career destination: {{ person.destination | escape }}</p>{% endif %}
 {% if person.website %}<p><a href="{{ person.website | escape }}">Research profile</a></p>{% endif %}
 </article>
 {% endfor %}

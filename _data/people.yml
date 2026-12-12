@@ -9,36 +9,37 @@
 # Destinations are historical listings, not verified current employment.
 # Expanded from November 2026 CV. Co-supervised PhD researchers are explicitly identified in bios.
 # Paul Quelet: older website lists PhD candidate; confirm degree/status before adding.
+# Optional profile fields: thesis, thesis_url, institution, period.
 - name: Julie K. Lundquist
   group: pi
   position: Bloomberg Distinguished Professor of Atmospheric Science and Wind Energy
-  bio: Atmospheric boundary-layer observations and modeling, with emphasis on atmosphere–wind
-    energy interactions. Joint appointments in Mechanical Engineering and Earth and
-    Planetary Sciences; core faculty in ROSEI.
+  bio: Atmospheric boundary-layer observations and modeling, with emphasis on atmosphere–wind energy interactions.
+    Joint appointments in Mechanical Engineering and Earth and Planetary Sciences; core faculty in ROSEI.
   email: julie.lundquist@jhu.edu
   photo: assets/images/people/lidar.webp
 - name: Miguel Sanchez Gomez
   group: scientist
   position: Research Scientist
-  bio: Atmospheric boundary-layer dynamics, extreme events,
-    wind energy meteorology, and multiscale
-    atmospheric modeling.
+  bio: Atmospheric boundary-layer dynamics, extreme events, wind energy meteorology, and multiscale atmospheric
+    modeling.
   website: https://miguel-sg-2.github.io/
   photo: assets/images/people/MSG.jpg
   research_images:
-    - image: assets/images/research/miguel-hurricane.webp
-      caption: Hurricane boundary-layer turbulence
-
-    - image: assets/images/research/miguel-blockage.webp
-      caption: Atmospheric interactions with offshore wind farms
+  - image: assets/images/research/miguel-hurricane.webp
+    caption: Hurricane boundary-layer turbulence
+  - image: assets/images/research/miguel-blockage.webp
+    caption: Atmospheric interactions with offshore wind farms
 - name: William Radünz
   group: postdoc
   position: Postdoctoral Researcher
-  bio: Offshore wind-farm parameterizations, stable boundary layers and multiscale
-    LES.
+  bio: Offshore wind-farm parameterizations, stable boundary layers and multiscale LES.
   education: PhD, Mechanical Engineering, Federal University of Santa Catarina
   photo: assets/images/people/william-300x261.webp
-  research_images: []
+  research_images:
+  - image: assets/images/research/miguel-hurricane.webp
+    caption: Hurricane boundary-layer turbulence
+  - image: assets/images/research/miguel-blockage.webp
+    caption: Atmospheric interactions with offshore wind farms
 - name: Amelia Adcroft
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
@@ -57,22 +58,19 @@
 - name: Muna Hafsah
   group: graduate
   position: PhD student, Climatology, University of Delaware
-  bio: WRF boundary-layer scheme sensitivity for offshore low-level jets; co-advised
-    by Dana Veron.
+  bio: WRF boundary-layer scheme sensitivity for offshore low-level jets; co-advised by Dana Veron.
   email: mhafsah@udel.edu
   photo: assets/images/people/Muna-Hafsah-resized-300x300.jpg
 - name: Andrew Kumler
   group: graduate
   position: PhD student, Atmospheric and Oceanic Sciences, University of Colorado Boulder
-  bio: Wind and solar resource forecasting, ensembles and climate impacts on wind
-    resources.
+  bio: Wind and solar resource forecasting, ensembles and climate impacts on wind resources.
   email: andrew.kumler@colorado.edu
   photo: assets/images/people/Andrew-Kumler_2-resized-300x300.jpg
 - name: Adrien Tirouvanziam
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
-  bio: Boundary-layer physics and atmosphere–surface interactions using WFIP3 and
-    AWAKEN observations.
+  bio: Boundary-layer physics and atmosphere–surface interactions using WFIP3 and AWAKEN observations.
   education: BS, Environmental Engineering, Georgia Tech
   photo: assets/images/people/Adrien-Headshot-13_2_2MB-300x200.jpg
 - name: Yuan Gao
@@ -93,6 +91,7 @@
   year: 2026
   destination: LLNL
   photo: assets/images/people/Nathan2.jpg
+  thesis: Improving wind energy resource characterization
 - name: Rachel Robey
   group: phd
   position: PhD alum
@@ -100,6 +99,7 @@
   year: 2024
   photo: assets/images/people/RachelRobeywebsite_headshot.jpg
   destination: Google
+  thesis: Approaches to multi-scale challenges in measurements and modeling of geophysical flows
 - name: Dave Rosencrans
   group: phd
   position: PhD alum
@@ -107,20 +107,24 @@
   photo: assets/images/people/RosencransD_Grad_Pic.jpg
   destination: Scout Clean Energy
   year: 2024
+  thesis: The Effects of Wind Farm Wakes on Wind Resource Assessment
 - name: Miguel Sanchez Gomez
   group: phd
   position: PhD alum
   bio: Wind veer, dissipation rate, blockage and hurricane boundary layers.
   year: 2023
-  destination: NREL
+  destination: NREL post-doc and staff scientist, now Johns Hopkins University
   photo: assets/images/people/Miguel.jpg
+  thesis: 'Large-eddy simulations of the atmospheric boundary layer for wind energy applications: blockage
+    and extreme events'
 - name: Stephanie Redfern
   group: phd
   position: PhD alum
   bio: Wind-farm parameterizations and wildfire modeling.
   year: 2021
-  destination: NREL
+  destination: NREL postdoc; now medical student at Penn State
   photo: assets/images/people/StephanieCropped.png
+  thesis: Atmospheric Modeling for Modern Wind Energy and Fire Applications
 - name: Alex Rybchuk
   group: phd
   position: PhD alum
@@ -128,6 +132,7 @@
   destination: NREL
   photo: assets/images/people/Alex2020.JPG
   year: 2021
+  thesis: Modeling the Impact of Energy Infrastructure on the Atmospheric Boundary Layer
 - name: Jessica Tomaszewski
   group: phd
   position: PhD alum
@@ -135,6 +140,7 @@
   year: 2020
   destination: REsurety, now NextEra
   photo: assets/images/people/Jessica_DLR_crop.jpg
+  thesis: Simulating Impacts of Wind Energy on the Atmospheric Boundary Layer
 - name: Nicholas Luchetti
   group: phd
   position: Co-supervised PhD researcher
@@ -148,13 +154,16 @@
   year: 2019
   destination: NREL
   photo: assets/images/people/Nicola_Bodini.CC3.JPG
+  thesis: 'Turbulence Dissipation Rate: In-situ and lidar measurements in flat, offshore, and complex
+    terrain leading to machine learning parameterizations'
 - name: Laura Mazzaro
   group: phd
   position: PhD alum
   bio: Mesoscale–LES coupling and turbulence initialization.
   year: 2019
-  destination: Descartes Labs
+  destination: Descartes Labs, now Carbon Direct
   photo: assets/images/people/LauraMazzaro.jpeg
+  thesis: Mesoscale-to-LES Coupling of Atmospheric Boundary Layer Flows
 - name: Joseph Cheuk-Yi Lee
   group: phd
   position: PhD alum
@@ -162,6 +171,8 @@
   year: 2018
   destination: PNNL, now Clearway Energy Group
   photo: assets/images/people/JosephLee.jpg
+  thesis: 'Exploring the role of the atmosphere on wind energy production: from turbine wakes to inter-annual
+    variability of wind speed'
 - name: Rochelle Worsnop
   group: phd
   position: PhD alum
@@ -169,6 +180,7 @@
   year: 2018
   destination: NOAA/CIRES
   photo: assets/images/people/Rochelle rotated back.jpg
+  thesis: 'Extreme Winds: Impacts of Hurricanes and Ramp Events on Wind Energy'
 - name: Clara St. Martin
   group: phd
   position: PhD alum
@@ -176,6 +188,8 @@
   year: 2017
   destination: GE, now RWE
   photo: assets/images/people/StMartin.png
+  thesis: 'Interaction Between the Atmospheric Boundary Layer and Wind Energy: from Continental-Scale
+    to Turbine-Scale'
 - name: Brian Vanderwende
   group: phd
   position: PhD alum
@@ -183,6 +197,8 @@
   year: 2015
   destination: NCAR, now Quantinuum
   photo: assets/images/people/Vanderwende.png
+  thesis: Exploring the Influence of Boundary Layer Stability on Wind Farms and their Interplay with the
+    Surrounding Environment
 - name: Matt Aitken
   group: phd
   position: PhD alum
@@ -190,6 +206,7 @@
   year: 2014
   destination: Croatan Institute
   photo: assets/images/people/Aitken.png
+  thesis: Wind Turbine Wake Characterization with Remote Sensing and Computational Fluid Dynamics
 - name: Anna Fitch
   group: phd
   position: Co-supervised PhD researcher
@@ -200,6 +217,7 @@
   position: Co-supervised PhD researcher
   bio: Co-supervised PhD research at UC Berkeley / LLNL, 2008–2010.
   photo: assets/images/people/katielundquistllnl.jpeg
+  destination: LLNL
 - name: Valeria Vasquez-Barros
   group: ms
   position: MS alum
@@ -213,6 +231,7 @@
   bio: Applied Mathematics, CU Boulder.
   year: 2025
   photo: assets/images/people/Max_Silver.webp
+  destination: Boulder Valley School District
 - name: Camden Plunkett
   group: ms
   position: MS alum
@@ -258,24 +277,28 @@
   year: 2023
   bio: Offshore wind impacts on surface temperatures and heat flux.
   photo: assets/images/people/KristianPosada.webp
+  institution: University of Texas – Rio Grande Valley
 - name: Adrian Garza
   group: reu
   position: REU alum
   year: 2022
   bio: Complex-terrain turbulence profiles.
   photo: assets/images/people/garza-300x248.webp
+  institution: University of Texas – Rio Grande Valley
 - name: Sarah Womantree
   group: reu
   position: REU alum
   year: 2022
   bio: Slope flows in LAPSE-RATE.
   photo: assets/images/people/SarahWomantree.webp
+  institution: Metropolitan State University in Denver
 - name: Blanca Hernandez Ramirez
   group: reu
   position: REU alum
   year: 2021
   bio: LAPSE-RATE turbulence dissipation.
   photo: assets/images/people/Blanca.jpeg
+  institution: University of Texas – Rio Grande Valley
 - name: Eva Ramm
   group: undergrad_alum
   position: Undergraduate alum
@@ -296,6 +319,7 @@
   year: 2024
   bio: Changing fire weather in Colorado.
   photo: assets/images/people/Max_Silver.webp
+  destination: MS studies at CU Boulder in Lundquist group
 - name: Jay Kong
   group: undergrad_alum
   position: Undergraduate alum
@@ -389,62 +413,77 @@
   position: Former postdoctoral researcher
   bio: Lawrence Livermore National Laboratory, 2005–2007.
   photo: assets/images/people/JeffMirocha.jpeg
+  destination: LLNL
 - name: Sonia Wharton
   group: postdoc_alum
   position: Former postdoctoral researcher
   bio: Lawrence Livermore National Laboratory, 2009–2011.
   photo: assets/images/people/SoniaWharton.jpeg
+  destination: LLNL
 - name: Kira Gramitzky
   group: visitor
-  position: Feb 2025 – May 2025 (Fraunhofer IEE, Universität Kassell, Ph.D. 2026).
+  position: Former visitor
   bio: Lidar data analysis.
-  photo: assets/images/people/kira_gramitzky
+  photo: assets/images/people/kira_gramitzky.JPEG
+  institution: Fraunhofer IEE / University of Kassel
+  period: February–May 2025
+  education: PhD, 2026
 - name: Johanna Borowski
   group: visitor
   position: Former visitor
-  bio: Fraunhofer IWES and University of Oldenburg; visiting student, November 2022–February
-    2023.
+  institution: Fraunhofer IWES / University of Oldenburg
+  period: November 2022–February 2023
 - name: Robert Menke
   group: visitor
   position: Former visitor
   bio: Complex-terrain flow and wakes during Perdigão (2018).
   photo: assets/images/people/Menke.jpeg
+  institution: Technical University of Denmark
+  period: January–June 2018
 - name: Philipp Gasch
   group: visitor
   position: Former visitor
   photo: assets/images/people/PhilippGasch_cropped.png
   bio: Airborne lidar simulation and uncertainty (2018).
+  institution: Karlsruhe Institute of Technology
+  period: April–June 2018
 - name: Simon Siedersleben
   group: visitor
   position: Former visitor
-  bio: Karlsruhe Institute of Technology; visiting student, August–November 2017.
   photo: assets/images/people/Simon_Siederleben.jpg
+  institution: Karlsruhe Institute of Technology
+  period: August–November 2017
 - name: Mihael Plut
   group: visitor
   position: Former visitor
-  bio: European Wind Energy Master’s Program; visiting student, February–July 2016.
   photo: assets/images/people/mihael.jpeg
+  institution: European Wind Energy Master’s Program
+  period: February–July 2016
 - name: Lukas Vollmer
   group: visitor
   position: Former visitor
-  bio: University of Oldenburg; visiting student, October–December 2015.
   photo: assets/images/people/Lukas-Vollmer.webp
+  institution: University of Oldenburg
+  period: October–December 2015
 - name: Ken Tay
   group: visitor
   position: Former visitor
-  bio: Nanyang Technological University; visiting student, May–June 2013 and May 2014–March
-    2015.
   photo: assets/images/people/KenTayCWEX13.jpg
+  institution: Nanyang Technological University
+  period: May–June 2013; May 2014–March 2015
 - name: Gao Xiaoxia
   group: visitor
   position: Former visitor
-  bio: Hong Kong Polytechnic University; visiting student, May–July 2014.
   photo: assets/images/people/Gao_Xiaoxia.jpg
+  institution: Hong Kong Polytechnic University
+  period: May–July 2014
 - name: Martin de Mare
   group: visitor
   position: Former visitor
-  bio: Technical University of Denmark; visiting student, February–June 2012.
+  institution: Technical University of Denmark
+  period: February–June 2012
 - name: Emil Hedevang
   group: visitor
   position: Former visitor
-  bio: Aarhus University; visiting student, February–April 2012.
+  institution: Aarhus University
+  period: February–April 2012
