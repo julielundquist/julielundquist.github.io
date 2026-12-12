@@ -68,7 +68,7 @@ title: People
 <div class="portrait-placeholder" role="img" aria-label="No portrait available"><svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true"><circle cx="40" cy="26" r="14" fill="currentColor"/><path d="M12 72c0-36 56-36 56 0z" fill="currentColor"/></svg></div>
 {% endif %}
 </div>
-<h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
+<h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Where they went next: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
 {% endfor %}
 </div>
 {% endif %}

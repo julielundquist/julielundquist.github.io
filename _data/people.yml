@@ -133,13 +133,14 @@
   position: PhD alum
   bio: Wind-farm wakes and weather interactions.
   year: 2020
-  destination: REsurety
+  destination: REsurety, now NextEra
   photo: assets/images/people/Jessica_DLR_crop.jpg
 - name: Nicholas Luchetti
   group: phd
   position: Co-supervised PhD researcher
   bio: Co-supervised PhD research at CU Boulder, 2018–2020.
   photo: assets/images/people/nickluchetti.jpeg
+  destination: National Weather Service
 - name: Nicola Bodini
   group: phd
   position: PhD alum
@@ -159,7 +160,7 @@
   position: PhD alum
   bio: Boundary-layer transitions, wakes and wind resource variability.
   year: 2018
-  destination: PNNL
+  destination: PNNL, now Clearway Energy Group
   photo: assets/images/people/JosephLee.jpg
 - name: Rochelle Worsnop
   group: phd
@@ -173,14 +174,14 @@
   position: PhD alum
   bio: Wind power variability and atmospheric stability.
   year: 2017
-  destination: RWE
+  destination: GE, now RWE
   photo: assets/images/people/StMartin.png
 - name: Brian Vanderwende
   group: phd
   position: PhD alum
   bio: Low-level jets and wind-farm parameterizations.
   year: 2015
-  destination: NCAR
+  destination: NCAR, now Quantinuum
   photo: assets/images/people/Vanderwende.png
 - name: Matt Aitken
   group: phd
@@ -217,6 +218,7 @@
   position: MS alum
   bio: Atmospheric and Oceanic Sciences, CU Boulder.
   year: 2024
+  destination: National Weather Service
 - name: Serena Lipari
   group: ms
   position: MS alum
@@ -252,21 +254,25 @@
 - name: Kristian Posada
   group: reu
   position: REU alum
+  year: 2023
   bio: Offshore wind impacts on surface temperatures and heat flux.
   photo: assets/images/people/KristianPosada.webp
 - name: Adrian Garza
   group: reu
   position: REU alum
+  year: 2022
   bio: Complex-terrain turbulence profiles.
   photo: assets/images/people/garza-300x248.webp
 - name: Sarah Womantree
   group: reu
   position: REU alum
+  year: 2022
   bio: Slope flows in LAPSE-RATE.
   photo: assets/images/people/SarahWomantree.webp
 - name: Blanca Hernandez Ramirez
   group: reu
   position: REU alum
+  year: 2021
   bio: LAPSE-RATE turbulence dissipation.
   photo: assets/images/people/Blanca.jpeg
 - name: Eva Ramm
