@@ -104,13 +104,13 @@
   group: phd
   position: PhD alum
   bio: Offshore wind resources, wakes and super-resolution modeling.
-  photo: assets/images/people/martin-300x300.jpg
+  photo: assets/images/people/RosencransD_Grad_Pic.jpg
   destination: Scout Clean Energy
   year: 2024
 - name: Miguel Sanchez Gomez
   group: phd
   position: PhD alum
-  bio: Wind veer, blockage and hurricane boundary layers.
+  bio: Wind veer, dissipation rate, blockage and hurricane boundary layers.
   year: 2023
   destination: NREL
   photo: assets/images/people/Miguel.jpg
@@ -219,6 +219,7 @@
   bio: Atmospheric and Oceanic Sciences, CU Boulder.
   year: 2024
   destination: National Weather Service
+  photo: assets/images/people/CamdenPlunkett.png
 - name: Serena Lipari
   group: ms
   position: MS alum
@@ -280,22 +281,26 @@
   position: Undergraduate alum
   bio: Lightning near wind turbines.
   photo: assets/images/people/eva_ramm.webp
+  year: 2024
   destination: Vaisala
 - name: Daphne Quint
   group: undergrad_alum
   position: Undergraduate alum
   bio: Offshore wind farms and low-level jets.
+  year: 2023
   photo: assets/images/people/quint.webp
   destination: LineVision
 - name: Max Silver
   group: undergrad_alum
   position: Undergraduate alum
+  year: 2024
   bio: Changing fire weather in Colorado.
   photo: assets/images/people/Max_Silver.webp
 - name: Jay Kong
   group: undergrad_alum
   position: Undergraduate alum
   bio: Martian surface winds and machine learning.
+  year: 2023
   destination: Georgia Tech PhD program
   photo: assets/images/people/JayKong.webp
 - name: Sean Butters
@@ -303,25 +308,30 @@
   position: Undergraduate alum
   bio: WRF and ERA5 wind-resource evaluation.
   destination: JLL
+  year: 2022
   photo: assets/images/people/Sean.jpg
 - name: Hannah Livingston
   group: undergrad_alum
   position: Undergraduate alum
   bio: Offshore wind power and macrogrids.
-  destination: US federal government
+  destination: US federal government, now ETH-Zürich
+  year: 2021
   photo: assets/images/people/HannahLivingston.jpg
 - name: Anne Nguyen
   group: undergrad_alum
   position: Undergraduate alum
+  year: 2021
   bio: Kelvin–Helmholtz instability and turbines.
   photo: assets/images/people/anne.jpeg
 - name: Jacob Anthony Silverstein
   group: undergrad_alum
   position: Undergraduate alum
+  year: 2022
   bio: Lidar wake characterization and wake steering.
   photo: assets/images/people/Silverstein.jpg
 - name: Vincent Pronk
   group: undergrad_alum
+  year: 2020
   position: Undergraduate alum
   bio: WRF evaluation at Southern Great Plains.
   destination: STRIVE Prep
@@ -329,6 +339,7 @@
 - name: Madison Shogrin
   group: undergrad_alum
   position: Undergraduate alum
+  year: 2020
   bio: Boundary-layer water vapor validation.
   destination: Colorado State University
   photo: assets/images/people/Madison.JPG
@@ -341,6 +352,7 @@
   group: undergrad_alum
   position: Undergraduate alum
   bio: Lidar wake observations and field campaigns.
+  year: 2018
   destination: University of Washington PhD program
   photo: assets/images/people/pmurphy_AMS.jpeg
 - name: Reid Anderson
