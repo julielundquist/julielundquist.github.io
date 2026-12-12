@@ -5,7 +5,13 @@ title: People
 <link rel="stylesheet" href="{{ '/assets/people.css' | relative_url }}">
 <h1>People</h1>
 <p>Meet the researchers and alumni of the Lundquist Research Group.</p>
-<figure class="team-photo"><img src="{{ '/assets/images/people/conference.webp' | relative_url }}" alt="Researchers gathered outside a university building"><figcaption>Members of our research community together at a conference.</figcaption></figure>
+<figure class="team-photo">
+  <img src="{{ '/assets/images/people/group-april-2025.webp' | relative_url }}"
+       alt="Members of the Lundquist Research Group gathered outdoors">
+  <figcaption>
+    Lundquist Research Group, April 2025.
+  </figcaption>
+</figure>
 <p><a href="#current">Current research group</a> · <a href="#alumni">Alumni</a> · <a href="#visitors">Former visitors</a></p>
 <h2 id="current">Current research group</h2>
 {% assign groups = 'pi,scientist,postdoc,graduate,undergraduate' | split: ',' %}
@@ -100,4 +106,31 @@ title: People
 {% endfor %}
 </div>
 <h2>Research community</h2>
-<div class="community-grid"><figure><img src="{{ '/assets/images/people/torque.webp' | relative_url }}" alt="Conference attendees at TORQUE 2026" loading="lazy"><figcaption>TORQUE 2026, Bruges</figcaption></figure><figure><img src="{{ '/assets/images/people/oldenburg.webp' | relative_url }}" alt="Visit to the WindLab at Oldenburg" loading="lazy"><figcaption>Visiting WindLab, University of Oldenburg</figcaption></figure></div>
+<div class="community-grid"><figure><img src="{{ '/assets/images/people/torque.webp' | relative_url }}" alt="Conference attendees at TORQUE 2026" loading="lazy"><figcaption>TORQUE 2026, Bruges</figcaption></figure><figure><img src="{{ '/assets/images/people/oldenburg.webp' | relative_url }}" alt="Visit to the WindLab at Oldenburg" loading="lazy"><figcaption>Visiting WindLab, University of Oldenburg</figcaption></figure>
+<figure>
+  <img src="{{ '/assets/images/people/NOWRDC2024.jpg' | relative_url }}"
+       alt="Group Members at the 2024 National Offshore Wind R&D Symposium"
+       loading="lazy">
+  <figcaption>
+    National Offshore Wind R&D Symposium, 2024.
+  </figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/people/WESC2025.jpg' | relative_url }}"
+       alt="Kira, Julie, and William attending WESC 2025"
+       loading="lazy">
+  <figcaption>
+    Wind Energy Science Conference, Nantes, France, 2025.
+  </figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/people/ARROWSEAMay2025evening.webp' | relative_url }}"
+       alt="Group members at ARROW-SEA 2025"
+       loading="lazy">
+  <figcaption>
+    Group outing, May 2025.
+  </figcaption>
+</figure>
+</div>
