@@ -1,0 +1,1 @@
+Partial audit only. All 207 records retained; preliminary alias matches remain provisional. Four records externally checked; other DOI and author verification pending. Original CV paragraphs retained. No live Jekyll test. Do not treat as final verified bibliography. Themes unchanged.
