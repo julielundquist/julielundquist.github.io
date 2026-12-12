@@ -303,7 +303,7 @@
   themes:
   - boundary-layer
   - urban-coastal
-  campaigns: []
+  campaigns: WFIP3
   citation: Solari, M. S., Sayahnya Roy, Coleman Moss, Giacomo Valerio Iungo, J. K. Lundquist, Bianca Adler, Laura
     Bianco, Nicola Bodini, Eve Cinquino, J. Thomas Farrar, Anthony Kirincich, Raghaendra Krishnamurthy, Stefano
     Letizia, Timothy Myers, Paytsar Muradyan, Mikhail Pekour, Joseph Sedlar, Logan Soldo, James Wilczak, Seth F.
@@ -431,7 +431,7 @@
   themes:
   - boundary-layer
   - urban-coastal
-  campaigns: []
+  campaigns: WFIP3
   citation: Vasquez-Barros, V., N. Bodini, S. Zippell, A. Kirincich, and J. K. Lundquist, 2026, Frequent surface–rotor
     stability decoupling limits the representativeness of surface-based offshore observations, Wind Energ. Sci.
     Discuss. [preprint], https://doi.org/10.5194/wes-2026-115, in review, 2026.
@@ -3766,7 +3766,7 @@
   themes:
   - wind-energy
   - multiscale-modeling
-  campaigns: []
+  campaigns: CWEX
   citation: 'Mirocha, J. D., D. A. Rajewski, N. Marjanovic, J. K. Lundquist, B. Kosović, C. Draxl, and M. J. Churchfield,
     2015: Investigating wind turbine impacts on near-wake flow using profiling lidar data and large-eddy simulations
     with an actuator disk model. Journal of Renewable and Sustainable Energy, 7, 043143, https://doi.org/10.1063/1.4928873.'
@@ -3932,7 +3932,7 @@
   - Julie K. Lundquist
   - Matt Aitken
   themes: []
-  campaigns: []
+  campaigns: TWICS, CWEX
   citation: 'Clifton, A., M. Boquet, E. B. Des Roziers, A. Westerhellweg, M. Hofsäß, T. Klaas, K. Vogstad, P. Clive,
     M. Harris, S. Wylie, E. Osler, B. Banta, A. Choukulkar, J. Lundquist, M. Aitken, 2015: Remote Sensing of Complex
     Flows by Doppler Wind Lidar: Issues and Preliminary Recommendations. NREL/TP-5000-64634. International Energy
@@ -3985,7 +3985,7 @@
   - Matt Aitken
   themes:
   - wind-energy
-  campaigns: []
+  campaigns: TWICS
   citation: 'Aitken, M. L. and J. K. Lundquist, 2014: Utility-Scale Wind Turbine Wake Characterization Using Nacelle-Based
     Long-Range Scanning Lidar. Journal of Atmospheric and Oceanic Technology, 31, 1529–1539, https://doi.org/10.1175/JTECH-D-13-00218.1.'
   cv_paragraph: 666
@@ -4008,7 +4008,7 @@
   - Julie K. Lundquist
   themes:
   - wind-energy
-  campaigns: []
+  campaigns: CWEX
   citation: 'Rajewski, D., E. S. Takle, J. K. Lundquist, J. H. Prueger, R. L. Pfeiffer, J. L. Hatfield, K. K. Spoth,
     and R. K. Doorenbos, 2014: Changes in fluxes of heat, H2O, and CO2 caused by a large wind farm. Agricultural
     and Forest Meteorology, 194, 175–187, https://doi.org/10.1016/j.agrformet.2014.03.023.'
@@ -4031,7 +4031,7 @@
   - Matt Aitken
   themes:
   - wind-energy
-  campaigns: []
+  campaigns: TWICS
   citation: 'Aitken, M. L., R. M. Banta, Y. L. Pichugina, and J. K. Lundquist, 2014: Quantifying Wind Turbine Wake
     Characteristics from Scanning Remote Sensor Data. Journal of Atmospheric and Oceanic Technology, 31, 765–787,
     https://doi.org/10.1175/JTECH-D-13-00104.1.'
@@ -4058,7 +4058,7 @@
   themes:
   - wind-energy
   - multiscale-modeling
-  campaigns: []
+  campaigns: TWICS
   citation: 'Mirocha, J., B. Kosović, M. L. Aitken, and J. K. Lundquist, 2014: Implementation of a generalized actuator
     disk wind turbine model into the weather research and forecasting model for large-eddy simulation applications.
     Journal of Renewable and Sustainable Energy, 6, 013104, https://doi.org/10.1063/1.4861061.'
@@ -4160,7 +4160,7 @@
   - Michael Rhodes
   themes:
   - wind-energy
-  campaigns: []
+  campaigns: CWEX
   citation: 'Rhodes, M. E., and J. K. Lundquist, 2013: The Effect of Wind-Turbine Wakes on Summertime US Midwest
     Atmospheric Wind Profiles as Observed with Ground-Based Doppler Lidar. Boundary-Layer Meteorology, 149, 85–103,
     https://doi.org/10.1007/s10546-013-9834-x.'
@@ -4435,7 +4435,7 @@
   - Michael Rhodes
   themes:
   - wind-energy
-  campaigns: []
+  campaigns: CWEX
   citation: 'Aitken, M.L., M. E. Rhodes, and J. K. Lundquist, 2012: Performance of a Wind-Profiling Lidar in the
     Region of Wind Turbine Rotor Disks. J. Atmos. Oceanic Technol., 29, 347–355, https://doi.org/10.1175/JTECH-D-11-00033.1.'
   cv_paragraph: 683
@@ -4457,7 +4457,7 @@
   - Matt Aitken
   themes:
   - boundary-layer
-  campaigns: []
+  campaigns: TWICS
   citation: 'Friedrich, K., J. K. Lundquist, M. Aitken, E. A. Kalina, and R. F. Marshall, 2012: Stability and turbulence
     in the atmospheric boundary layer: A comparison of remote sensing and tower observations. Geophys. Res. Lett.,
     39, L03801, https://doi.org/10.1029/2011GL050413.'
