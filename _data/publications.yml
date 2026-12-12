@@ -1,1 +1,4345 @@
-[]
+- id: cv-539
+  title: From Atmospheric Boundary Layer Science to Urban Air Mobility Operations
+  authors: Kang, S., S. H. You, J.-J. Kim, W. Moon, W.-S. Won, S.-Y. Yim, K. J. Davis, J. K. Lundquist, and K. A.
+    Adkins
+  year: 2026
+  journal: Bull. Amer. Meteor. Soc., BAMS-D-26-0359.1
+  type: Journal article
+  status: Accepted / in press
+  doi: https://doi.org/10.1175/BAMS-D-26-0359.1
+  url: https://doi.org/10.1175/BAMS-D-26-0359.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Kang, S., S. H. You, J.-J. Kim, W. Moon, W.-S. Won, S.-Y. Yim, K. J. Davis, J. K. Lundquist, and K.
+    A. Adkins, 2026: From Atmospheric Boundary Layer Science to Urban Air Mobility Operations. Bull. Amer. Meteor.
+    Soc., BAMS-D-26-0359.1, https://doi.org/10.1175/BAMS-D-26-0359.1, in press.'
+  cv_paragraph: 539
+- id: cv-541
+  title: 'Improving Process Level Understanding of Boundary Layer Winds over the Northeast U.S. Shelf: The Third
+    Wind Forecast Improvement Project (WFIP3)'
+  authors: Kirincich, A., … J. K. Lundquist, …
+  year: 2026
+  journal: accepted for publication in the Bulletin of the American Meteorological Society
+  type: Journal article
+  status: Accepted / in press
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/bams/aop/BAMS-D-25-0201.1/BAMS-D-25-0201.1.xml
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns:
+  - WFIP3
+  citation: 'Kirincich, A., … J. K. Lundquist, …, 2026, Improving Process Level Understanding of Boundary Layer
+    Winds over the Northeast U.S. Shelf: The Third Wind Forecast Improvement Project (WFIP3), accepted for publication
+    in the Bulletin of the American Meteorological Society, https://journals.ametsoc.org/view/journals/bams/aop/BAMS-D-25-0201.1/BAMS-D-25-0201.1.xml'
+  cv_paragraph: 541
+- id: cv-542
+  title: 'The AWAKEN wind farm benchmark – Part 2: Modeling results'
+  authors: Bodini, N., Moriarty, P., Thedin, R., Doubrawa, P., Archer, C., Blaylock, M., Bottasso, C., Carmo, B.,
+    Cheung, L., Dubreuil, C., Floors, R., Herges, T., Houck, D., Kanjari, A., Kaul, C. M., Kelley, C., Li, R., Lundquist,
+    J. K., Major, D., Nguyen, A. K., Optis, M., Parada, L. R. C., Peña, A., Quick, J., Ricarte, D., Radünz, W. C.,
+    Rai, R. K., García-Santiago, O., Schulte, J., Seim, K. S., van der Laan, M. P., Vimalakanthan, K., and Wise,
+    A
+  year: 2026
+  journal: Wind Energ. Sci., 11, 3107–3135
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-3107-2026
+  url: https://doi.org/10.5194/wes-11-3107-2026
+  members:
+  - Anne Nguyen
+  - Julie K. Lundquist
+  - Nicola Bodini
+  - William Radünz
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns:
+  - AWAKEN
+  citation: 'Bodini, N., Moriarty, P., Thedin, R., Doubrawa, P., Archer, C., Blaylock, M., Bottasso, C., Carmo,
+    B., Cheung, L., Dubreuil, C., Floors, R., Herges, T., Houck, D., Kanjari, A., Kaul, C. M., Kelley, C., Li, R.,
+    Lundquist, J. K., Major, D., Nguyen, A. K., Optis, M., Parada, L. R. C., Peña, A., Quick, J., Ricarte, D., Radünz,
+    W. C., Rai, R. K., García-Santiago, O., Schulte, J., Seim, K. S., van der Laan, M. P., Vimalakanthan, K., and
+    Wise, A.: The AWAKEN wind farm benchmark – Part 2: Modeling results, Wind Energ. Sci., 11, 3107–3135, https://doi.org/10.5194/wes-11-3107-2026,
+    2026.'
+  cv_paragraph: 542
+- id: cv-543
+  title: 'The AWAKEN wind farm benchmark – Part 1: Observed conditions'
+  authors: Bodini, N., Abraham, A., Doubrawa, P., Letizia, S., Lundquist, J. K., Moriarty, P., and Scott, R
+  year: 2026
+  journal: Wind Energ. Sci., 11, 4093–4110
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-4093-2026
+  url: https://doi.org/10.5194/wes-11-4093-2026
+  members:
+  - Julie K. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: 'Bodini, N., Abraham, A., Doubrawa, P., Letizia, S., Lundquist, J. K., Moriarty, P., and Scott, R.:
+    The AWAKEN wind farm benchmark – Part 1: Observed conditions, Wind Energ. Sci., 11, 4093–4110, https://doi.org/10.5194/wes-11-4093-2026,
+    2026.'
+  cv_paragraph: 543
+- id: cv-544
+  title: Grand challenges in designing resilient wind energy systems in areas prone to tropical cyclones
+  authors: Deskos, G., Wang, J., Arwade, S., Fisher, M., Hirth, B., Larsén, X. G., Lundquist, J. K., Myers, A.,
+    Pang, W., Pringle, W. J., Rogers, R., Sanchez-Gomez, M., Sun, C., Yamaguchi, A., and Veers, P
+  year: 2026
+  journal: Wind Energ. Sci., 11, 2749–2782
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-2749-2026
+  url: https://doi.org/10.5194/wes-11-2749-2026
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - extreme-weather
+  campaigns: []
+  citation: 'Deskos, G., Wang, J., Arwade, S., Fisher, M., Hirth, B., Larsén, X. G., Lundquist, J. K., Myers, A.,
+    Pang, W., Pringle, W. J., Rogers, R., Sanchez-Gomez, M., Sun, C., Yamaguchi, A., and Veers, P.: Grand challenges
+    in designing resilient wind energy systems in areas prone to tropical cyclones, Wind Energ. Sci., 11, 2749–2782,
+    https://doi.org/10.5194/wes-11-2749-2026, 2026.'
+  cv_paragraph: 544
+- id: cv-545
+  title: 'Under-resolved gradients: slow wake recovery and fast turbulence decay with mesoscale Wind Farm Parameterizations'
+  authors: Radünz, W. C., Kasper, J. H., Stevens, R. J. A. M., and Lundquist, J. K
+  year: 2026
+  journal: Wind Energ. Sci., 11, 2723–2747
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-2723-2026
+  url: https://doi.org/10.5194/wes-11-2723-2026
+  members:
+  - Julie K. Lundquist
+  - William Radünz
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Radünz, W. C., Kasper, J. H., Stevens, R. J. A. M., and Lundquist, J. K.: Under-resolved gradients:
+    slow wake recovery and fast turbulence decay with mesoscale Wind Farm Parameterizations, Wind Energ. Sci., 11,
+    2723–2747, https://doi.org/10.5194/wes-11-2723-2026, 2026.'
+  cv_paragraph: 545
+- id: cv-546
+  title: Idealized simulations of wind farm interactions with intermittent turbulence in stable boundary layer conditions
+  authors: Wise, A. S., Arthur, R. S., Mirocha, J. D., Lundquist, J. K., and Chow, F. K
+  year: 2026
+  journal: Wind Energ. Sci., 11, 2543–2565
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-2543-2026
+  url: https://doi.org/10.5194/wes-11-2543-2026
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Wise, A. S., Arthur, R. S., Mirocha, J. D., Lundquist, J. K., and Chow, F. K.: Idealized simulations
+    of wind farm interactions with intermittent turbulence in stable boundary layer conditions, Wind Energ. Sci.,
+    11, 2543–2565, https://doi.org/10.5194/wes-11-2543-2026, 2026.'
+  cv_paragraph: 546
+- id: cv-547
+  title: Differences in cluster and internal wake effects from mesoscale and large-eddy simulations off the US East
+    Coast
+  authors: Sanchez-Gomez, M., Deskos, G., Optis, M., Lundquist, J. K., Sinner, M., Xia, G., and Musial, W
+  year: 2026
+  journal: Wind Energ. Sci., 11, 2009–2036
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-2009-2026
+  url: https://doi.org/10.5194/wes-11-2009-2026
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Sanchez-Gomez, M., Deskos, G., Optis, M., Lundquist, J. K., Sinner, M., Xia, G., and Musial, W.: Differences
+    in cluster and internal wake effects from mesoscale and large-eddy simulations off the US East Coast, Wind Energ.
+    Sci., 11, 2009–2036, https://doi.org/10.5194/wes-11-2009-2026, 2026.'
+  cv_paragraph: 547
+- id: cv-548
+  title: 'Nineteen months of daily weather logging on the U.S. east coast: The WFIP3 event log'
+  authors: Bodini, N., Olson, J., Gaudet, B., Iungo, G. V., Shams Solari, M., Roy, S., Lundquist, J. K., Agarwal,
+    N., Myers, T. A., Adler, B., Mirocha, J. D., James, E., Bianco, L., Wilczak, J. M., and Turner, D. D
+  year: 2026
+  journal: Wind Energ. Sci., 11, 1949–1961
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-1949-2026
+  url: https://doi.org/10.5194/wes-11-1949-2026
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Nathan Agarwal
+  - Nicola Bodini
+  themes:
+  - urban-coastal
+  campaigns:
+  - WFIP3
+  citation: 'Bodini, N., Olson, J., Gaudet, B., Iungo, G. V., Shams Solari, M., Roy, S., Lundquist, J. K., Agarwal,
+    N., Myers, T. A., Adler, B., Mirocha, J. D., James, E., Bianco, L., Wilczak, J. M., and Turner, D. D.: Nineteen
+    months of daily weather logging on the U.S. east coast: The WFIP3 event log, Wind Energ. Sci., 11, 1949–1961,
+    https://doi.org/10.5194/wes-11-1949-2026, 2026.'
+  cv_paragraph: 548
+- id: cv-549
+  title: A North Sea in situ evaluation of the Fitch wind farm parameterization within the Mellor–Yamada–Nakanishi–Niino
+    and 3D planetary boundary layer schemes
+  authors: Agarwal, N. J., Lundquist, J. K., Juliano, T. W., and Rybchuk, A
+  year: 2026
+  journal: Wind Energ. Sci., 11, 2369–2403
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-2369-2026
+  url: https://doi.org/10.5194/wes-11-2369-2026
+  members:
+  - Alex Rybchuk
+  - Julie K. Lundquist
+  - Nathan Agarwal
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Agarwal, N. J., Lundquist, J. K., Juliano, T. W., and Rybchuk, A.: A North Sea in situ evaluation of
+    the Fitch wind farm parameterization within the Mellor–Yamada–Nakanishi–Niino and 3D planetary boundary layer
+    schemes, Wind Energ. Sci., 11, 2369–2403, https://doi.org/10.5194/wes-11-2369-2026, 2026.'
+  cv_paragraph: 549
+- id: cv-550
+  title: Observation of the Marine Atmospheric Boundary Layer’s Response to a Solar Eclipse
+  authors: Solari, M. S., Sayahnya Roy, Coleman Moss, Giacomo Valerio Iungo, J. K. Lundquist, Bianca Adler, Laura
+    Bianco, Nicola Bodini, Eve Cinquino, J. Thomas Farrar, Anthony Kirincich, Raghaendra Krishnamurthy, Stefano
+    Letizia, Timothy Myers, Paytsar Muradyan, Mikhail Pekour, Joseph Sedlar, Logan Soldo, James Wilczak, Seth F.
+    Zippel
+  year: 2026
+  journal: Boundary-Layer Meteorology 192(32)
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://link.springer.com/article/10.1007/s10546-026-00973-w
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: Solari, M. S., Sayahnya Roy, Coleman Moss, Giacomo Valerio Iungo, J. K. Lundquist, Bianca Adler, Laura
+    Bianco, Nicola Bodini, Eve Cinquino, J. Thomas Farrar, Anthony Kirincich, Raghaendra Krishnamurthy, Stefano
+    Letizia, Timothy Myers, Paytsar Muradyan, Mikhail Pekour, Joseph Sedlar, Logan Soldo, James Wilczak, Seth F.
+    Zippel, 2026, Observation of the Marine Atmospheric Boundary Layer’s Response to a Solar Eclipse, Boundary-Layer
+    Meteorology 192(32), https://link.springer.com/article/10.1007/s10546-026-00973-w, 2026.
+  cv_paragraph: 550
+- id: cv-551
+  title: Assessing Risks and Opportunities for Offshore Wind Energy under Evolving Tropical Cyclone Hazards
+  authors: Bhowmik, S., Pang, W., Stoner, M., David V. Rosowsky, Andrew Myers, Sanjay Arwade, Spencer Hallowell,
+    Jerome F. Hajjar, Julie K. Lundquist, Mahdi Mehrtash, Benjamin F. Hobbs, Benjamin Schafer
+  year: 2026
+  journal: Advances in Wind Engineering 3(1)
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.awe.2026.1001042026
+  url: https://doi.org/10.1016/j.awe.2026.1001042026
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - extreme-weather
+  - urban-coastal
+  campaigns: []
+  citation: 'Bhowmik, S., Pang, W., Stoner, M., David V. Rosowsky, Andrew Myers, Sanjay Arwade, Spencer Hallowell,
+    Jerome F. Hajjar, Julie K. Lundquist, Mahdi Mehrtash, Benjamin F. Hobbs, Benjamin Schafer: Assessing Risks and
+    Opportunities for Offshore Wind Energy under Evolving Tropical Cyclone Hazards, Advances in Wind Engineering
+    3(1), https://doi.org/10.1016/j.awe.2026.1001042026, 2026.'
+  cv_paragraph: 551
+- id: cv-552
+  title: Alignment of scanning lidars in offshore campaigns – an extension of the sea surface levelling method
+  authors: Gramitzky, K., Jäger, F., Callies, D., Hildebrand, T., Lundquist, J. K., and Pauscher, L
+  year: 2026
+  journal: Wind Energ. Sci., 11, 861–882
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-861-2026
+  url: https://doi.org/10.5194/wes-11-861-2026
+  members:
+  - Julie K. Lundquist
+  - Kira Gramitzky
+  themes:
+  - urban-coastal
+  campaigns: []
+  citation: 'Gramitzky, K., Jäger, F., Callies, D., Hildebrand, T., Lundquist, J. K., and Pauscher, L.: Alignment
+    of scanning lidars in offshore campaigns – an extension of the sea surface levelling method, Wind Energ. Sci.,
+    11, 861–882, https://doi.org/10.5194/wes-11-861-2026, 2026.'
+  cv_paragraph: 552
+- id: cv-553
+  title: Characterizing atmospheric stability in complex terrain
+  authors: Agarwal, N. J. and Lundquist, J. K
+  year: 2026
+  journal: Wind Energ. Sci., 11, 883–910
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-883-2026
+  url: https://doi.org/10.5194/wes-11-883-2026
+  members:
+  - Julie K. Lundquist
+  - Nathan Agarwal
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Agarwal, N. J. and Lundquist, J. K.: Characterizing atmospheric stability in complex terrain, Wind
+    Energ. Sci., 11, 883–910, https://doi.org/10.5194/wes-11-883-2026, 2026'
+  cv_paragraph: 553
+- id: cv-554
+  title: Investigation of onshore wind farm wake recovery with in situ aircraft measurements during AWAKEN
+  authors: Voss, A., Bärfuss, K. B., Cañadillas, B., Angermann, M., Bitter, M., Cremer, M., Feuerle, T., Spoor,
+    J., Lundquist, J. K., Moriarty, P., and Lampert, A
+  year: 2026
+  journal: Wind Energ. Sci., 11, 71–88
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-11-71-2026
+  url: https://doi.org/10.5194/wes-11-71-2026
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: 'Voss, A., Bärfuss, K. B., Cañadillas, B., Angermann, M., Bitter, M., Cremer, M., Feuerle, T., Spoor,
+    J., Lundquist, J. K., Moriarty, P., and Lampert, A.: Investigation of onshore wind farm wake recovery with in
+    situ aircraft measurements during AWAKEN, Wind Energ. Sci., 11, 71–88, https://doi.org/10.5194/wes-11-71-2026,
+    2026.'
+  cv_paragraph: 554
+- id: cv-710
+  title: Frequent surface–rotor stability decoupling limits the representativeness of surface-based offshore observations
+  authors: Vasquez-Barros, V., N. Bodini, S. Zippell, A. Kirincich, and J. K. Lundquist
+  year: 2026
+  journal: Wind Energ. Sci. Discuss. [preprint]
+  type: Preprint
+  status: Preprint
+  doi: https://doi.org/10.5194/wes-2026-115
+  url: https://doi.org/10.5194/wes-2026-115
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  - Valeria Vasquez-Barros
+  themes:
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: Vasquez-Barros, V., N. Bodini, S. Zippell, A. Kirincich, and J. K. Lundquist, 2026, Frequent surface–rotor
+    stability decoupling limits the representativeness of surface-based offshore observations, Wind Energ. Sci.
+    Discuss. [preprint], https://doi.org/10.5194/wes-2026-115, in review, 2026.
+  cv_paragraph: 710
+- id: cv-712
+  title: A multi-instrument framework for boundary layer wind and turbulence profiling
+  authors: Lipari, S., Krishnamurthy, R., Adler, B., Bianco, L., Bodini, N., Chabert d'Hières, M., Fernando, H.
+    J. S., Jackson, R., Kieburtz, M., Kirincich, A., Letizia, S., Lundquist, J. K., Muradyan, P., Newsom, R. K.,
+    O'Brien, J., Pal, S., Pekour, M., Turner, D. D., Wharton, S., and Zippel, S
+  year: 2026
+  journal: EGUsphere [preprint]
+  type: Preprint
+  status: Preprint
+  doi: https://doi.org/10.5194/egusphere-2026-5984
+  url: https://doi.org/10.5194/egusphere-2026-5984
+  members:
+  - Julie K. Lundquist
+  - Nicola Bodini
+  - Serena Lipari
+  - Sonia Wharton
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Lipari, S., Krishnamurthy, R., Adler, B., Bianco, L., Bodini, N., Chabert d''Hières, M., Fernando,
+    H. J. S., Jackson, R., Kieburtz, M., Kirincich, A., Letizia, S., Lundquist, J. K., Muradyan, P., Newsom, R.
+    K., O''Brien, J., Pal, S., Pekour, M., Turner, D. D., Wharton, S., and Zippel, S.: A multi-instrument framework
+    for boundary layer wind and turbulence profiling, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-5984,
+    2026, in review for Atmospheric Measurement Techniques.'
+  cv_paragraph: 712
+- id: cv-739
+  title: Assessing the influence of device-specific and atmospheric parameters on a wind speed comparison of Doppler
+    wind radar with profiling lidars
+  authors: Vöhringer, A.L., B. Hirth, S. D’hoedt, J. K. Lundquist, A. Rott, J. L. Schroeder, M. Kühn
+  year: 2026
+  journal: 'Journal of Physics: Conference Series, 3224, 022028'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/3224/2/022028
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022028/pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Vöhringer, A.L., B. Hirth, S. D’hoedt, J. K. Lundquist, A. Rott, J. L. Schroeder, M. Kühn, 2026: Assessing
+    the influence of device-specific and atmospheric parameters on a wind speed comparison of Doppler wind radar
+    with profiling lidars, Journal of Physics: Conference Series, 3224, 022028, https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022028/pdf'
+  cv_paragraph: 739
+- id: cv-741
+  title: Long-duration large-eddy simulations of historical hurricanes for structural design load assessment
+  authors: Sanchez-Gomez, M., L. Carmo, M. Churchfield, J. Jonkman, and J. K. Lundquist
+  year: 2026
+  journal: 'Journal of Physics: Conference Series, 3224, 022051'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/3224/2/022051
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022051
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Sanchez-Gomez, M., L. Carmo, M. Churchfield, J. Jonkman, and J. K. Lundquist, 2026: Long-duration large-eddy
+    simulations of historical hurricanes for structural design load assessment, Journal of Physics: Conference Series,
+    3224, 022051, https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022051'
+  cv_paragraph: 741
+- id: cv-743
+  title: Can we distinguish between wind-farm-wake-induced and terrain-induced surface warming?
+  authors: J. K. Lundquist, S. Letizia, and W. Radünz
+  year: 2026
+  journal: 'Journal of Physics: Conference Series, 3224, 032069'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/3224/3/032069
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/3224/3/032069
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - William Radünz
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'J. K. Lundquist, S. Letizia, and W. Radünz, 2026: Can we distinguish between wind-farm-wake-induced
+    and terrain-induced surface warming?, Journal of Physics: Conference Series, 3224, 032069, https://iopscience.iop.org/article/10.1088/1742-6596/3224/3/032069'
+  cv_paragraph: 743
+- id: cv-745
+  title: Impacts on Wind Farm Wakes of the Axial Induction Correction to the Fitch WFP
+  authors: Adcroft, A., J. K. Lundquist, and W. Radünz
+  year: 2026
+  journal: 'Journal of Physics: Conference Series, 3224, 032098'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/3224/3/032098
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/3224/3/032098
+  members:
+  - Amelia Adcroft
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - William Radünz
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Adcroft, A., J. K. Lundquist, and W. Radünz, 2026: Impacts on Wind Farm Wakes of the Axial Induction
+    Correction to the Fitch WFP, Journal of Physics: Conference Series, 3224, 032098, https://iopscience.iop.org/article/10.1088/1742-6596/3224/3/032098'
+  cv_paragraph: 745
+- id: cv-747
+  title: Nested mesoscale-large-eddy simulations of Hurricane Fran (1996) for wind turbine design assessment
+  authors: Beshara, M., and J. K. Lundquist
+  year: 2026
+  journal: 'Journal of Physics: Conference Series, 3224, 022010'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/3224/2/022010
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022010
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Martin Beshara
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Beshara, M., and J. K. Lundquist, 2026: Nested mesoscale-large-eddy simulations of Hurricane Fran (1996)
+    for wind turbine design assessment, Journal of Physics: Conference Series, 3224, 022010, https://iopscience.iop.org/article/10.1088/1742-6596/3224/2/022010'
+  cv_paragraph: 747
+- id: cv-540
+  title: Wind Farm Atmosphere Interactions as seen in the American Wake Experiment (AWAKEN)
+  authors: Moriarty, P., …, J. K. Lundquist, …
+  year: 2025
+  journal: accepted for publication in the Bulletin of the American Meteorological Society
+  type: Journal article
+  status: Accepted / in press
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: Moriarty, P., …, J. K. Lundquist, …, 2025, Wind Farm Atmosphere Interactions as seen in the American
+    Wake Experiment (AWAKEN), accepted for publication in the Bulletin of the American Meteorological Society.
+  cv_paragraph: 540
+- id: cv-555
+  title: Anomalous Sea Surface Warming and Ocean-to-Atmosphere Feedback Driven by Large-Scale Offshore Wind Farms
+  authors: Seo, Hyodae, C. Sauvage, C. Renkl, J. K. Lundquist, A. Kirincich
+  year: 2025
+  journal: Science Advances, 11, 45
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1126/sciadv.adw7603
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: Seo, Hyodae, C. Sauvage, C. Renkl, J. K. Lundquist, A. Kirincich, 2025, Anomalous Sea Surface Warming
+    and Ocean-to-Atmosphere Feedback Driven by Large-Scale Offshore Wind Farms, Science Advances, 11, 45, DOI:10.1126/sciadv.adw7603.
+  cv_paragraph: 555
+- id: cv-556
+  title: Influence of simple terrain on the spatial variability of a low-level jet and wind farm performance in
+    the AWAKEN field campaign
+  authors: Radünz, W., Carmo, B., Lundquist, J. K., Letizia, S., Abraham, A., Wise, A. S., Sanchez Gomez, M., Hamilton,
+    N., Rai, R. K., and Peixoto, P. S
+  year: 2025
+  journal: Wind Energ. Sci., 10, 2365–2393
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-10-2365-2025
+  url: https://doi.org/10.5194/wes-10-2365-2025
+  members:
+  - Julie K. Lundquist
+  - Miguel Sanchez Gomez
+  - William Radünz
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns:
+  - AWAKEN
+  citation: 'Radünz, W., Carmo, B., Lundquist, J. K., Letizia, S., Abraham, A., Wise, A. S., Sanchez Gomez, M.,
+    Hamilton, N., Rai, R. K., and Peixoto, P. S.: Influence of simple terrain on the spatial variability of a low-level
+    jet and wind farm performance in the AWAKEN field campaign, Wind Energ. Sci., 10, 2365–2393, https://doi.org/10.5194/wes-10-2365-2025,
+    2025.'
+  cv_paragraph: 556
+- id: cv-557
+  title: 'Turbulence-Resolving Simulations of Hurricane Laura (2020): Insights into Extreme Winds and Eyewall Turbulence'
+  authors: Sanchez Gomez, M., G. Deskos, J. K. Lundquist
+  year: 2025
+  journal: Quarterly Journal of the Royal Meteorological Society e70003
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/qj.70003
+  url: https://doi.org/10.1002/qj.70003
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Sanchez Gomez, M., G. Deskos, J. K. Lundquist, 2025, Turbulence-Resolving Simulations of Hurricane
+    Laura (2020): Insights into Extreme Winds and Eyewall Turbulence, Quarterly Journal of the Royal Meteorological
+    Society e70003, https://doi.org/10.1002/qj.70003.'
+  cv_paragraph: 557
+- id: cv-558
+  title: A perspective on lessons learned and future needs for wind energy field campaigns
+  authors: Bodini, N., P. Moriarty, S. Letizia, J. Mann, S. Wharton, G. Deskos, P. Doubrawa, J. Fast, N. Hamilton,
+    T. Herges, C. Kaul, C. Kelley, R. Krishnamurthy, L. Lavin, J. Lundquist, D Maniaci, J. Naughton
+  year: 2025
+  journal: 'J. Renewable Sustainable Energy 1 June 2025; 17 (3): 032302'
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/5.0252362
+  url: https://doi.org/10.1063/5.0252362
+  members:
+  - Julie K. Lundquist
+  - Nicola Bodini
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Bodini, N., P. Moriarty, S. Letizia, J. Mann, S. Wharton, G. Deskos, P. Doubrawa, J. Fast, N. Hamilton,
+    T. Herges, C. Kaul, C. Kelley, R. Krishnamurthy, L. Lavin, J. Lundquist, D Maniaci, J. Naughton, 2025, A perspective
+    on lessons learned and future needs for wind energy field campaigns. J. Renewable Sustainable Energy 1 June
+    2025; 17 (3): 032302. https://doi.org/10.1063/5.0252362.'
+  cv_paragraph: 558
+- id: cv-559
+  title: Towards understanding the differences between mesoscale and large-eddy simulations of tropical cyclones
+  authors: Sanchez Gomez, M., G. Deskos, and J. K. Lundquist
+  year: 2025
+  journal: Journal of the Atmospheric Sciences 82, 1293–1315
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JAS-D-24-0131.1
+  url: https://doi.org/10.1175/JAS-D-24-0131.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Sanchez Gomez, M., G. Deskos, and J. K. Lundquist, 2025: Towards understanding the differences between
+    mesoscale and large-eddy simulations of tropical cyclones, Journal of the Atmospheric Sciences 82, 1293–1315,
+    https://doi.org/10.1175/JAS-D-24-0131.1.'
+  cv_paragraph: 559
+- id: cv-560
+  title: Simulated Meteorological Impacts of Offshore Wind Turbines and Sensitivity to the Amount of Added Turbulence
+    Kinetic Energy
+  authors: Quint, D., Lundquist, J. K., Bodini, N., and Rosencrans, D
+  year: 2025
+  journal: Wind Energ. Sci., 10, 1269–1301
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-10-1269-2025
+  url: https://doi.org/10.5194/wes-10-1269-2025
+  members:
+  - Daphne Quint
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: Quint, D., Lundquist, J. K., Bodini, N., and Rosencrans, D., 2025, Simulated Meteorological Impacts
+    of Offshore Wind Turbines and Sensitivity to the Amount of Added Turbulence Kinetic Energy, Wind Energ. Sci.,
+    10, 1269–1301, https://doi.org/10.5194/wes-10-1269-2025.
+  cv_paragraph: 560
+- id: cv-561
+  title: Evaluating mesoscale model predictions of diurnal speedup events in the Altamont Pass Wind Resource Area
+    of California
+  authors: Arthur, R. S., Rybchuk, A., Juliano, T. W., Rios, G., Wharton, S., Lundquist, J. K., and Fast, J. D
+  year: 2025
+  journal: Wind Energ. Sci., 10, 1187–1209
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-10-1187-2025
+  url: https://doi.org/10.5194/wes-10-1187-2025
+  members:
+  - Alex Rybchuk
+  - Julie K. Lundquist
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Arthur, R. S., Rybchuk, A., Juliano, T. W., Rios, G., Wharton, S., Lundquist, J. K., and Fast, J. D.,
+    2025: Evaluating mesoscale model predictions of diurnal speedup events in the Altamont Pass Wind Resource Area
+    of California, Wind Energ. Sci., 10, 1187–1209, https://doi.org/10.5194/wes-10-1187-2025.'
+  cv_paragraph: 561
+- id: cv-563
+  title: 'Changing Fire Weather in Colorado: A Contrast Between Observational Data and Reanalysis Data'
+  authors: Silver, M. and J. K. Lundquist
+  year: 2025
+  journal: J. Appl. Meteorol. Climatol. 64, 197-220
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/apme/64/2/JAMC-D-24-0043.1.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Max Silver
+  themes:
+  - extreme-weather
+  campaigns: []
+  citation: 'Silver, M. and J. K. Lundquist, 2025: Changing Fire Weather in Colorado: A Contrast Between Observational
+    Data and Reanalysis Data, J. Appl. Meteorol. Climatol. 64, 197-220, https://journals.ametsoc.org/view/journals/apme/64/2/JAMC-D-24-0043.1.pdf'
+  cv_paragraph: 563
+- id: cv-564
+  title: Simulations suggest offshore wind farms modify low-level jets
+  authors: Quint, D., Lundquist, J. K., and Rosencrans, D
+  year: 2025
+  journal: Wind Energ. Sci., 10, 117–142
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-10-117-2025
+  url: https://doi.org/10.5194/wes-10-117-2025
+  members:
+  - Daphne Quint
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Quint, D., Lundquist, J. K., and Rosencrans, D., 2025: Simulations suggest offshore wind farms modify
+    low-level jets, Wind Energ. Sci., 10, 117–142, https://doi.org/10.5194/wes-10-117-2025.'
+  cv_paragraph: 564
+- id: cv-565
+  title: The Effects of Wind Farm Wakes on Freezing Sea Spray in the Mid-Atlantic Offshore Wind Energy Areas
+  authors: Rosencrans, D., J.K. Lundquist, N. Bodini, M. Optis
+  year: 2025
+  journal: Wind Energ. Sci., 10, 59–81
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-10-59-2025
+  url: https://doi.org/10.5194/wes-10-59-2025
+  members:
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - extreme-weather
+  - urban-coastal
+  campaigns: []
+  citation: Rosencrans, D., J.K. Lundquist, N. Bodini, M. Optis, 2025, The Effects of Wind Farm Wakes on Freezing
+    Sea Spray in the Mid-Atlantic Offshore Wind Energy Areas, Wind Energ. Sci., 10, 59–81, https://doi.org/10.5194/wes-10-59-2025.
+  cv_paragraph: 565
+- id: cv-566
+  title: Renewable Energy in a Climate-Changed, Solar-Radiation-Modified World
+  authors: Kumler, A., B. Kravitz, C. Draxl L. Vimmerstedt, B. Benton, J. K. Lundquist, M. Martin, H. J. Buck, H.
+    Wang, C. Lennard, and L. Tao
+  year: 2025
+  journal: Renewable and Sustainable Energy Reviews, 207, 114934
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.rser.2024.114934
+  url: https://doi.org/10.1016/j.rser.2024.114934
+  members:
+  - Andrew Kumler
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: Kumler, A., B. Kravitz, C. Draxl L. Vimmerstedt, B. Benton, J. K. Lundquist, M. Martin, H. J. Buck,
+    H. Wang, C. Lennard, and L. Tao, 2025, Renewable Energy in a Climate-Changed, Solar-Radiation-Modified World,
+    Renewable and Sustainable Energy Reviews, 207, 114934, https://doi.org/10.1016/j.rser.2024.114934.
+  cv_paragraph: 566
+- id: cv-567
+  title: 'Tilted lidar profiling: development and testing of a novel scanning strategy for inhomogeneous flows'
+  authors: Letitzia, S., R. Robey, N. Bodini, M. Sanchez Gomez, J. K. Lundquist, R. Krishnamurthy, and P. Moriarty
+  year: 2024
+  journal: Journal of Renewable and Sustainable Energy, 16, 043310
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://pubs.aip.org/aip/jrse/article/16/4/043310/3309565/Tilted-lidar-profiling-Development-and-testing-of
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  - Nicola Bodini
+  - Rachel Robey
+  themes: []
+  campaigns: []
+  citation: 'Letitzia, S., R. Robey, N. Bodini, M. Sanchez Gomez, J. K. Lundquist, R. Krishnamurthy, and P. Moriarty,
+    2024, Tilted lidar profiling: development and testing of a novel scanning strategy for inhomogeneous flows,
+    Journal of Renewable and Sustainable Energy, 16, 043310, https://pubs.aip.org/aip/jrse/article/16/4/043310/3309565/Tilted-lidar-profiling-Development-and-testing-of
+    .'
+  cv_paragraph: 567
+- id: cv-568
+  title: Virtual scanning lidar and wakes in complex terrain of Perdigão
+  authors: Robey, R. and J. K. Lundquist, et al
+  year: 2024
+  journal: Wind Energ. Sci., 9, 1905–1922
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-9-1905-2024
+  url: https://doi.org/10.5194/wes-9-1905-2024
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rachel Robey
+  themes:
+  - wind-energy
+  campaigns:
+  - Perdigão
+  citation: Robey, R. and J. K. Lundquist, et al., 2024, Virtual scanning lidar and wakes in complex terrain of
+    Perdigão, Wind Energ. Sci., 9, 1905–1922, https://doi.org/10.5194/wes-9-1905-2024.
+  cv_paragraph: 568
+- id: cv-569
+  title: Overview of Preparation for the American Wake Experiment (AWAKEN)
+  authors: Moriarty, P., …, J. K. Lundquist, et al
+  year: 2024
+  journal: J. Renewable Sustainable Energy 16, 053306
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/5.0141683
+  url: https://doi.org/10.1063/5.0141683
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: Moriarty, P., …, J. K. Lundquist, et al., 2024, Overview of Preparation for the American Wake Experiment
+    (AWAKEN), J. Renewable Sustainable Energy 16, 053306, https://doi.org/10.1063/5.0141683.
+  cv_paragraph: 569
+- id: cv-570
+  title: The 2023 National Offshore Wind data set (NOW-23)
+  authors: Bodini, N., M. Optis, S. Redfern, D. Rosencrans, A. Rybchuk, J. K. Lundquist, V. Pronk, S. Castagneri,
+    A. Purkayastha, C. Draxl, R. Krishnamurthy, E. Young, B. Roberts, E. Rosenlieb, and W. Musial
+  year: 2024
+  journal: Earth Syst. Sci. Data, 16, 1965–2006
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/essd-16-1965-2024
+  url: https://doi.org/10.5194/essd-16-1965-2024
+  members:
+  - Alex Rybchuk
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  - Stephanie Redfern
+  - Vincent Pronk
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: Bodini, N., M. Optis, S. Redfern, D. Rosencrans, A. Rybchuk, J. K. Lundquist, V. Pronk, S. Castagneri,
+    A. Purkayastha, C. Draxl, R. Krishnamurthy, E. Young, B. Roberts, E. Rosenlieb, and W. Musial, 2024, The 2023
+    National Offshore Wind data set (NOW-23), Earth Syst. Sci. Data, 16, 1965–2006, https://doi.org/10.5194/essd-16-1965-2024.
+  cv_paragraph: 570
+- id: cv-571
+  title: Seasonal Variability of Wake Impacts on US mid-Atlantic Offshore Wind Plant Deployments
+  authors: Rosencrans, D., J.K. Lundquist, M. Optis, A. Rybchuk, N. Bodini, M. Rossol
+  year: 2024
+  journal: Wind Energy Science, 9, 555-583
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-9-555-2024
+  url: https://doi.org/10.5194/wes-9-555-2024
+  members:
+  - Alex Rybchuk
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: Rosencrans, D., J.K. Lundquist, M. Optis, A. Rybchuk, N. Bodini, M. Rossol, 2024, Seasonal Variability
+    of Wake Impacts on US mid-Atlantic Offshore Wind Plant Deployments, Wind Energy Science, 9, 555-583, https://doi.org/10.5194/wes-9-555-2024.
+  cv_paragraph: 571
+- id: cv-749
+  title: 'Behavior and mechanisms of Doppler wind lidar error in complex terrain: stable flow case study at Perdigão'
+  authors: Hastings-Black, A., C. Montevun, R. Robey, and J. K. Lundquist
+  year: 2024
+  journal: 'Journal of Physics: Conference Series, 2767, 052062'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2767/5/052062
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2767/5/052062
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rachel Robey
+  themes: []
+  campaigns:
+  - Perdigão
+  citation: 'Hastings-Black, A., C. Montevun, R. Robey, and J. K. Lundquist, 2024: Behavior and mechanisms of Doppler
+    wind lidar error in complex terrain: stable flow case study at Perdigão, Journal of Physics: Conference Series,
+    2767, 052062, https://iopscience.iop.org/article/10.1088/1742-6596/2767/5/052062'
+  cv_paragraph: 749
+- id: cv-751
+  title: 'Can mesoscale models capture the effect from cluster wakes offshore? Journal of Physics: Conference Series,
+    2767, 062013'
+  authors: Sanchez Gomez, M., G. Deskos, J. K. Lundquist, and T. Juliano
+  year: 2024
+  journal: ''
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2767/6/062013
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2767/6/062013/meta
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Sanchez Gomez, M., G. Deskos, J. K. Lundquist, and T. Juliano 2024: Can mesoscale models capture the
+    effect from cluster wakes offshore? Journal of Physics: Conference Series, 2767, 062013, https://iopscience.iop.org/article/10.1088/1742-6596/2767/6/062013/meta'
+  cv_paragraph: 751
+- id: cv-753
+  title: An international benchmark for wind plant wakes from the American WAKE ExperimeNt (AWAKEN)
+  authors: Bodini, N., … J. K. Lundquist
+  year: 2024
+  journal: 'Journal of Physics: Conference Series, 2767, 092034'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2767/9/092034
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092034
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: 'Bodini, N., … J. K. Lundquist, 2024: An international benchmark for wind plant wakes from the American
+    WAKE ExperimeNt (AWAKEN), Journal of Physics: Conference Series, 2767, 092034, https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092034'
+  cv_paragraph: 753
+- id: cv-755
+  title: Wake Effects in Lower Carbon Future Scenarios
+  authors: Lundquist, J. K., D. J. Rosencrans, O. Roberts, A. Lopez, T. Mai
+  year: 2024
+  journal: 'Journal of Physics: Conference Series, 2767, 092044'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2767/9/092044
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092044
+  members:
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., D. J. Rosencrans, O. Roberts, A. Lopez, T. Mai, 2024: Wake Effects in Lower Carbon
+    Future Scenarios, Journal of Physics: Conference Series, 2767, 092044, https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092044'
+  cv_paragraph: 755
+- id: cv-785
+  title: Causes of and Solutions to Wind Speed Bias in NREL’s 2020 Offshore Wind Resource Assessment for the California
+    Pacific Outer Continental Shelf
+  authors: Bodini, Nicola, Mike Optis, Ye Liu, Brian Gaudet, Raghavendra Krishnamurthy, Andrew Kumler, David Rosencrans,
+    Alex Rybchuk, Sheng-Lun Tai, Larry Berg, Walter Musial, Julie K. Lundquist, Avi Purkayastha, Ethan Young, and
+    Caroline Draxl
+  year: 2024
+  journal: 'Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-88215'
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy24osti/88215.pdf
+  members:
+  - Alex Rybchuk
+  - Andrew Kumler
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: 'Bodini, Nicola, Mike Optis, Ye Liu, Brian Gaudet, Raghavendra Krishnamurthy, Andrew Kumler, David Rosencrans,
+    Alex Rybchuk, Sheng-Lun Tai, Larry Berg, Walter Musial, Julie K. Lundquist, Avi Purkayastha, Ethan Young, and
+    Caroline Draxl. 2024. Causes of and Solutions to Wind Speed Bias in NREL’s 2020 Offshore Wind Resource Assessment
+    for the California Pacific Outer Continental Shelf. Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-88215.
+    https://www.nrel.gov/docs/fy24osti/88215.pdf.'
+  cv_paragraph: 785
+- id: cv-572
+  title: Wind conditions in category 1-3 tropical cyclones are not fully represented in wind turbine design standards
+  authors: Sanchez Gomez, J. K. Lundquist, G. Deskos, S. R. Arwade, A. T. Myers, J. F. Hajjar
+  year: 2023
+  journal: 'Journal of Geophysical Research: Atmospheres, 128, e2023JD039233'
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1029/2023JD039233
+  url: https://doi.org/10.1029/2023JD039233
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - extreme-weather
+  campaigns: []
+  citation: 'Sanchez Gomez, J. K. Lundquist, G. Deskos, S. R. Arwade, A. T. Myers, J. F. Hajjar, 2023, Wind conditions
+    in category 1-3 tropical cyclones are not fully represented in wind turbine design standards, Journal of Geophysical
+    Research: Atmospheres, 128, e2023JD039233. https://doi.org/10.1029/2023JD039233 (note - corrigendum published
+    May 3 2024) ***Ranked within the top 10% of most-viewed papers published by the journal in 2023***'
+  cv_paragraph: 572
+- id: cv-573
+  title: Investigating the physical mechanisms that modify wind plant blockage in stable boundary layers
+  authors: Sanchez Gomez, M. J. K. Lundquist, J. D. Mirocha, and R. Arthur
+  year: 2023
+  journal: Wind Energy Science, 8, 1049–1069
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-8-1049-2023
+  url: https://doi.org/10.5194/wes-8-1049-2023
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: Sanchez Gomez, M. J. K. Lundquist, J. D. Mirocha, and R. Arthur, 2023, Investigating the physical mechanisms
+    that modify wind plant blockage in stable boundary layers, Wind Energy Science, 8, 1049–1069, https://doi.org/10.5194/wes-8-1049-2023.
+  cv_paragraph: 573
+- id: cv-574
+  title: Characterization of wind speed and directional shear at the AWAKEN field campaign site
+  authors: Debnath, M., P. Moriarty, R. Krishnamurthy, N. Bodini, R. Newsom, E. Quon, J. K. Lundquist, S. Letizia,
+    G. V. Iungo, and P. Klein
+  year: 2023
+  journal: 'J. Renewable Sustainable Energy 1 May 2023; 15 (3): 033308'
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/5.0139737
+  url: https://doi.org/10.1063/5.0139737
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns:
+  - AWAKEN
+  citation: 'Debnath, M., P. Moriarty, R. Krishnamurthy, N. Bodini, R. Newsom, E. Quon, J. K. Lundquist, S. Letizia,
+    G. V. Iungo, and P. Klein, 2023, Characterization of wind speed and directional shear at the AWAKEN field campaign
+    site, J. Renewable Sustainable Energy 1 May 2023; 15 (3): 033308. https://doi.org/10.1063/5.0139737.'
+  cv_paragraph: 574
+- id: cv-786
+  title: Wind Resource Data for Southeast Asia using a Hybrid Numerical Weather Prediction with Machine Learning
+    Super Resolution Approach
+  authors: Rosencrans, D. , B. Benton, G. Buster, A. Glaws, R. King, J. K. Lundquist, J. Gu, G. Maclaurin
+  year: 2023
+  journal: 'Golden, CO: National Renewable Energy Laboratory'
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy23osti/85481.pdf
+  members:
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - scientific-ai
+  campaigns: []
+  citation: 'Rosencrans, D. , B. Benton, G. Buster, A. Glaws, R. King, J. K. Lundquist, J. Gu, G. Maclaurin. 2023.
+    Wind Resource Data for Southeast Asia using a Hybrid Numerical Weather Prediction with Machine Learning Super
+    Resolution Approach. Golden, CO: National Renewable Energy Laboratory. https://www.nrel.gov/docs/fy23osti/85481.pdf'
+  cv_paragraph: 786
+- id: cv-575
+  title: 'Grand Challenges: Wind energy research needs for a global energy transition'
+  authors: Veers, P., K. Dykes, S. Basu, A. Bianchini, A. Clifton, P. Green, H. Holttinen, L. Kitzing, B. Kosovic,
+    J. K. Lundquist, J. Meyers, M. O’Malley, W. J. Shaw, B. Straw
+  year: 2022
+  journal: Wind Energy Science, 7, 2491–2496
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-7-2491-2022
+  url: https://doi.org/10.5194/wes-7-2491-2022
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Veers, P., K. Dykes, S. Basu, A. Bianchini, A. Clifton, P. Green, H. Holttinen, L. Kitzing, B. Kosovic,
+    J. K. Lundquist, J. Meyers, M. O’Malley, W. J. Shaw, B. Straw, 2022: Grand Challenges: Wind energy research
+    needs for a global energy transition, Wind Energy Science, 7, 2491–2496, https://doi.org/10.5194/wes-7-2491-2022.'
+  cv_paragraph: 575
+- id: cv-576
+  title: Assessment of Wind Energy Resource Potential for Future Human Missions to Mars
+  authors: Hartwick, Victoria, O. B. Toon, J. K. Lundquist, O. Pierpaoli, M. Kahre
+  year: 2022
+  journal: Nature Astronomy
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.21203/rs.3.rs-1510777/v1
+  url: https://doi.org/10.21203/rs.3.rs-1510777/v1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Hartwick, Victoria, O. B. Toon, J. K. Lundquist, O. Pierpaoli, M. Kahre, 2022: Assessment of Wind Energy
+    Resource Potential for Future Human Missions to Mars, Nature Astronomy, https://doi.org/10.21203/rs.3.rs-1510777/v1.
+    https://www.nature.com/articles/s41550-022-01851-4'
+  cv_paragraph: 576
+- id: cv-577
+  title: '2022: Can lidars assess wind plant blockage in simple terrain? A WRF-LES study'
+  authors: Sanchez Gomez, Miguel, Julie K. Lundquist, J. D. Mirocha, R. S. Arthur, D. Muñoz-Esparza, R. Robey
+  year: 2022
+  journal: Journal of Renewable and Sustainable Energy, 14, 063303
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/5.0103668
+  url: https://doi.org/10.1063/5.0103668
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rachel Robey
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Sanchez Gomez, Miguel, Julie K. Lundquist, J. D. Mirocha, R. S. Arthur, D. Muñoz-Esparza, R. Robey:
+    2022: Can lidars assess wind plant blockage in simple terrain? A WRF-LES study, Journal of Renewable and Sustainable
+    Energy, 14, 063303, https://doi.org/10.1063/5.0103668.'
+  cv_paragraph: 577
+- id: cv-578
+  title: The Sensitivity of the Fitch Wind Farm Parameterization to a Three-Dimensional Planetary Boundary Layer
+    Scheme
+  authors: Rybchuk, A., T. Juliano, and J. K. Lundquist, D. Rosencrans, N. Bodini, and M. Optis
+  year: 2022
+  journal: Wind Energy Science, 7, 2085–2098
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-7-2085-2022
+  url: https://doi.org/10.5194/wes-7-2085-2022
+  members:
+  - Alex Rybchuk
+  - Dave Rosencrans
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Rybchuk, A., T. Juliano, and J. K. Lundquist, D. Rosencrans, N. Bodini, and M. Optis, 2022: The Sensitivity
+    of the Fitch Wind Farm Parameterization to a Three-Dimensional Planetary Boundary Layer Scheme, Wind Energy
+    Science, 7, 2085–2098, https://doi.org/10.5194/wes-7-2085-2022.'
+  cv_paragraph: 578
+- id: cv-579
+  title: Model evaluation by measurements from co-located remote sensors in complex terrain
+  authors: Pichugina, Y. L., R. M. Banta, W. A. Brewer, J. Kenyon, J. B. Olson, D. D. Turner, J. Wilczak, S. Baidar,
+    J. K. Lundquist, W. J. Shaw, and S. Wharton
+  year: 2022
+  journal: Weather Analysis and Forecasting, 37(10), 1829-1853
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/wrefo/37/10/WAF-D-21-0214.1.xml
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Sonia Wharton
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Pichugina, Y. L., R. M. Banta, W. A. Brewer, J. Kenyon, J. B. Olson, D. D. Turner, J. Wilczak, S. Baidar,
+    J. K. Lundquist, W. J. Shaw, and S. Wharton, 2022: Model evaluation by measurements from co-located remote sensors
+    in complex terrain. Weather Analysis and Forecasting, 37(10), 1829-1853, https://journals.ametsoc.org/view/journals/wrefo/37/10/WAF-D-21-0214.1.xml.'
+  cv_paragraph: 579
+- id: cv-580
+  title: Behavior and Mechanisms of Lidar Error in Varying Stability Regimes
+  authors: Robey, R., J. K. Lundquist
+  year: 2022
+  journal: Atmospheric Measurement Techniques, 15, 4585-4622
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-2022-73
+  url: https://doi.org/10.5194/amt-2022-73
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rachel Robey
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Robey, R., J. K. Lundquist, 2022: Behavior and Mechanisms of Lidar Error in Varying Stability Regimes.
+    Atmospheric Measurement Techniques, 15, 4585-4622, https://doi.org/10.5194/amt-2022-73.'
+  cv_paragraph: 580
+- id: cv-581
+  title: 'Assimilation of a coordinated fleet of uncrewed aircraft systems observations in complex terrain: Observing
+    System Experiments'
+  authors: Jensen, A.A., J.O. Pinto, S.C.C. Bailey, R.A. Sobash, G. Romine, G. de Boer, A. L. Houston, P. B. Chilson,
+    T. Bell, S. W. Smith, D. A. Lawrence, C. Dixon, J. K. Lundquist, J. D. Jacob, J. Elston, S. Waugh, D. Brus,
+    M. Steiner
+  year: 2022
+  journal: Monthly Weather Review, 149(5), 1459-1480
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/mwre/150/10/MWR-D-22-0090.1.xml
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Jensen, A.A., J.O. Pinto, S.C.C. Bailey, R.A. Sobash, G. Romine, G. de Boer, A. L. Houston, P. B. Chilson,
+    T. Bell, S. W. Smith, D. A. Lawrence, C. Dixon, J. K. Lundquist, J. D. Jacob, J. Elston, S. Waugh, D. Brus,
+    M. Steiner, 2022: Assimilation of a coordinated fleet of uncrewed aircraft systems observations in complex terrain:
+    Observing System Experiments. Monthly Weather Review, 149(5), 1459-1480. https://journals.ametsoc.org/view/journals/mwre/150/10/MWR-D-22-0090.1.xml'
+  cv_paragraph: 581
+- id: cv-582
+  title: Overcoming the disconnect between energy system and climate modeling
+  authors: Craig, M. T., J. Wohland, L. P. Stoop, A. Kies, B. Pickering, H. C. Bloomfield, J. Browell, M. De Felice,
+    C. J. Dent, A. Deroubaix, F. Frischmuth, P. L. M. Gonzalez, A. Grochowicz, K. Gruber, P. Härtel, M. Kittel,
+    L. Kotzur, I. Labuhn, J. K. Lundquist, N. Pflugradt, K. van der Wiel, M. Zeyringer, D. J. Brayshaw
+  year: 2022
+  journal: Joule, 6(7), 1405-1417
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.joule.2022.05.010
+  url: https://doi.org/10.1016/j.joule.2022.05.010
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Craig, M. T., J. Wohland, L. P. Stoop, A. Kies, B. Pickering, H. C. Bloomfield, J. Browell, M. De Felice,
+    C. J. Dent, A. Deroubaix, F. Frischmuth, P. L. M. Gonzalez, A. Grochowicz, K. Gruber, P. Härtel, M. Kittel,
+    L. Kotzur, I. Labuhn, J. K. Lundquist, N. Pflugradt, K. van der Wiel, M. Zeyringer, D. J. Brayshaw, 2022: Overcoming
+    the disconnect between energy system and climate modeling. Joule, 6(7), 1405-1417. https://doi.org/10.1016/j.joule.2022.05.010
+    .'
+  cv_paragraph: 582
+- id: cv-583
+  title: Improved representation of horizontal variability and turbulence in mesoscale simulations of an extended
+    cold-air pool event
+  authors: Arthur, R. S., T. W. Juliano, B. Adler, R. Krishnamurthy, J. K. Lundquist, B. Kosović, and P. A. Jiménez
+  year: 2022
+  journal: Journal of Applied Meteorology and Climatology, 61(6), 685-707
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JAMC-D-21-0138.1
+  url: https://doi.org/10.1175/JAMC-D-21-0138.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Arthur, R. S., T. W. Juliano, B. Adler, R. Krishnamurthy, J. K. Lundquist, B. Kosović, and P. A. Jiménez,
+    2022: Improved representation of horizontal variability and turbulence in mesoscale simulations of an extended
+    cold-air pool event. Journal of Applied Meteorology and Climatology, 61(6), 685-707. https://doi.org/10.1175/JAMC-D-21-0138.1.'
+  cv_paragraph: 583
+- id: cv-584
+  title: Can reanalysis products outperform mesoscale numerical weather prediction models in modeling the wind resource
+    in simple terrain? Wind Energy Science, 7, 487–504
+  authors: Pronk, V., N. Bodini, M. Optis, J. K. Lundquist, P. Moriarty, C. Draxl, A. Purkayastha, and E. Young
+  year: 2022
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-7-487-2022
+  url: https://doi.org/10.5194/wes-7-487-2022
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  - Vincent Pronk
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Pronk, V., N. Bodini, M. Optis, J. K. Lundquist, P. Moriarty, C. Draxl, A. Purkayastha, and E. Young,
+    2022: Can reanalysis products outperform mesoscale numerical weather prediction models in modeling the wind
+    resource in simple terrain? Wind Energy Science, 7, 487–504, https://doi.org/10.5194/wes-7-487-2022 .'
+  cv_paragraph: 584
+- id: cv-585
+  title: Meso- to microscale modeling of atmospheric stability effects on wind turbine wake behavior in complex
+    terrain
+  authors: Wise, A. S., J. M. T. Neher, R. S. Arthur, J. D. Mirocha, J. K. Lundquist, and F. K. Chow
+  year: 2022
+  journal: Wind Energy Science, 7, 367–386
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-7-367-2022
+  url: https://doi.org/10.5194/wes-7-367-2022
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Wise, A. S., J. M. T. Neher, R. S. Arthur, J. D. Mirocha, J. K. Lundquist, and F. K. Chow, 2022: Meso-
+    to microscale modeling of atmospheric stability effects on wind turbine wake behavior in complex terrain. Wind
+    Energy Science, 7, 367–386, https://doi.org/10.5194/wes-7-367-2022 .'
+  cv_paragraph: 585
+- id: cv-759
+  title: Design of American Wake Experiment field campaign
+  authors: Debnath, M., A. Scholbrock, D. Zalkind, P. Moriarty, E. Simley, C. Ivanov, N. Hamilton, R. Barthelmie,
+    N. Bodini, A. Brewer, T. Herges, B. Hirth, V. Iungo, D. Jager, C. Kaul, P. Klein, R. Krishnamurthy, S. Letizia,
+    J. K. Lundquist, R. Newsom, M. T. Ritsche, J. Schroeder, J. Van Dam, and S. Wharton
+  year: 2022
+  journal: 'Journal of Physics: Conference Series, 2265, 022058'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2265/2/022058
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2265/2/022058
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: 'Debnath, M., A. Scholbrock, D. Zalkind, P. Moriarty, E. Simley, C. Ivanov, N. Hamilton, R. Barthelmie,
+    N. Bodini, A. Brewer, T. Herges, B. Hirth, V. Iungo, D. Jager, C. Kaul, P. Klein, R. Krishnamurthy, S. Letizia,
+    J. K. Lundquist, R. Newsom, M. T. Ritsche, J. Schroeder, J. Van Dam, and S. Wharton, 2022: Design of American
+    Wake Experiment field campaign. Journal of Physics: Conference Series, 2265, 022058, https://iopscience.iop.org/article/10.1088/1742-6596/2265/2/022058.'
+  cv_paragraph: 759
+- id: cv-787
+  title: Update on NREL’s 2020 Offshore Wind Resource Assessment for the California Pacific Outer Continental Shelf
+  authors: Bodini, Nicola, Alex Rybchuk, Mike Optis, Walter Musial, Julie K. Lundquist, Stephanie Redfern, Caroline
+    Draxl, Raghavendra Krishnamurthy, and Brian Gaudet
+  year: 2022
+  journal: 'Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-83756'
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy23osti/83756.pdf
+  members:
+  - Alex Rybchuk
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Stephanie Redfern
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: 'Bodini, Nicola, Alex Rybchuk, Mike Optis, Walter Musial, Julie K. Lundquist, Stephanie Redfern, Caroline
+    Draxl, Raghavendra Krishnamurthy, and Brian Gaudet. 2022. Update on NREL’s 2020 Offshore Wind Resource Assessment
+    for the California Pacific Outer Continental Shelf. Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-83756.
+    https://www.nrel.gov/docs/fy23osti/83756.pdf .'
+  cv_paragraph: 787
+- id: cv-586
+  title: Upper Troposphere Smoke Injection From Large Areal Fires
+  authors: Redfern, S., J. K. Lundquist, O. B. Toon, D. Muñoz-Esparza, C. G. Bardeen, and B. Kosović
+  year: 2021
+  journal: 'Journal of Geophysical Research: Atmospheres, 126, e2020JD034332'
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1029/2020JD034332
+  url: https://doi.org/10.1029/2020JD034332
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Stephanie Redfern
+  themes:
+  - extreme-weather
+  campaigns: []
+  citation: 'Redfern, S., J. K. Lundquist, O. B. Toon, D. Muñoz-Esparza, C. G. Bardeen, and B. Kosović, 2021: Upper
+    Troposphere Smoke Injection From Large Areal Fires. Journal of Geophysical Research: Atmospheres, 126, e2020JD034332.
+    https://doi.org/10.1029/2020JD034332'
+  cv_paragraph: 586
+- id: cv-587
+  title: Wind plants can impact long-term local atmospheric conditions
+  authors: Bodini, N., J. K. Lundquist, and P. Moriarty
+  year: 2021
+  journal: Sci Rep, 11, 22939
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1038/s41598-021-02089-2
+  url: https://doi.org/10.1038/s41598-021-02089-2
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, and P. Moriarty, 2021: Wind plants can impact long-term local atmospheric
+    conditions. Sci Rep, 11, 22939, https://doi.org/10.1038/s41598-021-02089-2.'
+  cv_paragraph: 587
+- id: cv-588
+  title: Doppler-Lidar Evaluation of HRRR-Model Skill at Simulating Summertime Wind Regimes in the Columbia River
+    Basin during WFIP2
+  authors: Banta, R.M., Yelena L. Pichugina, Lisa S. Darby, Alan Brewer, Joseph B. Olson, Jaymes S. Kenyon, Sunil
+    Baidar, Stanley G. Benjamin, Harinda J.S. Fernando, Kathy O. Lantz, Julie K. Lundquist, Brandi J. McCarty, Tobias
+    Marke, Scott P. Sandberg, Justin Sharp, William J. Shaw, David D. Turner, James M. Wilczak, Rochelle Worsnop,
+    Mark T. Stoelinga
+  year: 2021
+  journal: Weather and Forecasting, 36, 1961-1983
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/WAF-D-21-0012.1
+  url: https://doi.org/10.1175/WAF-D-21-0012.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Banta, R.M., Yelena L. Pichugina, Lisa S. Darby, Alan Brewer, Joseph B. Olson, Jaymes S. Kenyon, Sunil
+    Baidar, Stanley G. Benjamin, Harinda J.S. Fernando, Kathy O. Lantz, Julie K. Lundquist, Brandi J. McCarty, Tobias
+    Marke, Scott P. Sandberg, Justin Sharp, William J. Shaw, David D. Turner, James M. Wilczak, Rochelle Worsnop,
+    Mark T. Stoelinga, 2021: Doppler-Lidar Evaluation of HRRR-Model Skill at Simulating Summertime Wind Regimes
+    in the Columbia River Basin during WFIP2. Weather and Forecasting, 36, 1961-1983. https://doi.org/10.1175/WAF-D-21-0012.1'
+  cv_paragraph: 588
+- id: cv-589
+  title: Turbulence Dissipation Rate Estimated from Lidar Observations During the LAPSE-RATE Field Campaign
+  authors: Sanchez Gomez, M., J. K. Lundquist, P. M. Klein, and T. M. Bell
+  year: 2021
+  journal: Earth System Science Data, 13, 3539–3549
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://essd.copernicus.org/articles/13/3539/2021/
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - boundary-layer
+  campaigns:
+  - LAPSE-RATE
+  citation: 'Sanchez Gomez, M., J. K. Lundquist, P. M. Klein, and T. M. Bell, 2021: Turbulence Dissipation Rate
+    Estimated from Lidar Observations During the LAPSE-RATE Field Campaign. Earth System Science Data, 13, 3539–3549,
+    https://essd.copernicus.org/articles/13/3539/2021/.'
+  cv_paragraph: 589
+- id: cv-590
+  title: A Statistical Evaluation of WRF-LES Trace Gas Dispersion Using Project Prairie Grass Measurements
+  authors: Rybchuk, A., C. B. Alden, J. K. Lundquist, and G. B. Rieker
+  year: 2021
+  journal: Monthly Weather Review, 149, 1619–1633
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-20-0233.1
+  url: https://doi.org/10.1175/MWR-D-20-0233.1
+  members:
+  - Alex Rybchuk
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Rybchuk, A., C. B. Alden, J. K. Lundquist, and G. B. Rieker, 2021: A Statistical Evaluation of WRF-LES
+    Trace Gas Dispersion Using Project Prairie Grass Measurements. Monthly Weather Review, 149, 1619–1633, https://doi.org/10.1175/MWR-D-20-0233.1.'
+  cv_paragraph: 590
+- id: cv-591
+  title: 'Assimilation of a Coordinated Fleet of Uncrewed Aircraft System Observations in Complex Terrain: EnKF
+    System Design and Preliminary Assessment'
+  authors: Jensen, A. A., J. O. Pinto, S. C. C. Bailey, R. A. Sobash, G. de Boer, A. L. Houston, P. B. Chilson,
+    T. Bell, G. Romine, S. W. Smith, D. A. Lawrence, C. Dixon, J. K. Lundquist, J. D. Jacob, J. Elston, S. Waugh,
+    M. Steiner
+  year: 2021
+  journal: Monthly Weather Review, 149, 1459–1480
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-20-0359.1
+  url: https://doi.org/10.1175/MWR-D-20-0359.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Jensen, A. A., J. O. Pinto, S. C. C. Bailey, R. A. Sobash, G. de Boer, A. L. Houston, P. B. Chilson,
+    T. Bell, G. Romine, S. W. Smith, D. A. Lawrence, C. Dixon, J. K. Lundquist, J. D. Jacob, J. Elston, S. Waugh,
+    M. Steiner, 2021, Assimilation of a Coordinated Fleet of Uncrewed Aircraft System Observations in Complex Terrain:
+    EnKF System Design and Preliminary Assessment. Monthly Weather Review, 149, 1459–1480, https://doi.org/10.1175/MWR-D-20-0359.1.'
+  cv_paragraph: 591
+- id: cv-592
+  title: Remote-sensing and radiosonde datasets collected in the San Luis Valley during the LAPSE-RATE campaign
+  authors: Bell, T. M., P. M. Klein, J. K. Lundquist, and S. Waugh
+  year: 2021
+  journal: Earth System Science Data, 13, 1041–1051
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/essd-13-1041-2021
+  url: https://doi.org/10.5194/essd-13-1041-2021
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns:
+  - LAPSE-RATE
+  citation: 'Bell, T. M., P. M. Klein, J. K. Lundquist, and S. Waugh, 2021: Remote-sensing and radiosonde datasets
+    collected in the San Luis Valley during the LAPSE-RATE campaign. Earth System Science Data, 13, 1041–1051, https://doi.org/10.5194/essd-13-1041-2021.'
+  cv_paragraph: 592
+- id: cv-593
+  title: Mountain waves impact wind power generation
+  authors: Draxl, C., R. Worsnop, G. Xia, Y. Pichugina, D.. Chand, J. K. Lundquist, J. Sharp, G. Wedam, J. M. Wilczak,
+    and L. K. Berg
+  year: 2021
+  journal: Wind Energy Science, 6, 45-60
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-6-45-2021
+  url: https://doi.org/10.5194/wes-6-45-2021
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Draxl, C., R. Worsnop, G. Xia, Y. Pichugina, D.. Chand, J. K. Lundquist, J. Sharp, G. Wedam, J. M.
+    Wilczak, and L. K. Berg, 2021: Mountain waves impact wind power generation. Wind Energy Science, 6, 45-60, https://doi.org/10.5194/wes-6-45-2021.'
+  cv_paragraph: 593
+- id: cv-594
+  title: Observations and Simulations of a Wind Farm Modifying a Thunderstorm Outflow Boundary
+  authors: Tomaszewski, J. and J. K. Lundquist
+  year: 2021
+  journal: Wind Energy Science, 6, 1-13
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-6-1-2021
+  url: https://doi.org/10.5194/wes-6-1-2021
+  members:
+  - Jessica Tomaszewski
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Tomaszewski, J. and J. K. Lundquist, 2021: Observations and Simulations of a Wind Farm Modifying a
+    Thunderstorm Outflow Boundary. Wind Energy Science, 6, 1-13, https://doi.org/10.5194/wes-6-1-2021.'
+  cv_paragraph: 594
+- id: cv-596
+  title: Validating simulated mountain wave impacts on hub-height wind speed using SoDAR observations
+  authors: Xia, G., C. Draxl, A. Raghavendra, and J. K. Lundquist
+  year: 2021
+  journal: Renewable Energy, 163, 2220–2230
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.renene.2020.10.127
+  url: https://doi.org/10.1016/j.renene.2020.10.127
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Xia, G., C. Draxl, A. Raghavendra, and J. K. Lundquist, 2021: Validating simulated mountain wave impacts
+    on hub-height wind speed using SoDAR observations. Renewable Energy, 163, 2220–2230, https://doi.org/10.1016/j.renene.2020.10.127
+    .'
+  cv_paragraph: 596
+- id: cv-598
+  title: 'The Importance of Weather and Climate to Energy Systems: A Workshop on Next Generation Challenges in Energy–Climate
+    Modeling'
+  authors: Bloomfield, H. C., Paula L.M. Gonzalez, Julie K Lundquist, Laurens P. Stoop; Jethro Browell, Roger Dargaville,
+    Matteo De Felice, Katharina Gruber, Adriaan Hilbers, Alex Kies, Mathaios Panteli, Hazel E Thornton, Jan Wohland,
+    Marianne Zeyringer, David J Brayshaw
+  year: 2021
+  journal: Bulletin of the American Meteorological Society, 102, E159–E167
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-20-0256.1
+  url: https://doi.org/10.1175/BAMS-D-20-0256.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Bloomfield, H. C., Paula L.M. Gonzalez, Julie K Lundquist, Laurens P. Stoop; Jethro Browell, Roger
+    Dargaville, Matteo De Felice, Katharina Gruber, Adriaan Hilbers, Alex Kies, Mathaios Panteli, Hazel E Thornton,
+    Jan Wohland, Marianne Zeyringer, David J Brayshaw, 2021: The Importance of Weather and Climate to Energy Systems:
+    A Workshop on Next Generation Challenges in Energy–Climate Modeling. Bulletin of the American Meteorological
+    Society, 102, E159–E167, https://doi.org/10.1175/BAMS-D-20-0256.1.'
+  cv_paragraph: 598
+- id: cv-734
+  title: Wind Shear and Wind Veer Effects on Wind Turbines
+  authors: Lundquist J.K
+  year: 2021
+  journal: 'In: Stoevesandt B., Schepers G., Fuglsang P., Yuping S. (eds) Handbook of Wind Energy Aerodynamics.
+    Springer, Cham'
+  type: Book chapter
+  status: Published (CV)
+  doi: https://doi.org/10.1007/978-3-030-05455-7_44-1
+  url: https://doi.org/10.1007/978-3-030-05455-7_44-1
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Lundquist J.K. (2021) Wind Shear and Wind Veer Effects on Wind Turbines. In: Stoevesandt B., Schepers
+    G., Fuglsang P., Yuping S. (eds) Handbook of Wind Energy Aerodynamics. Springer, Cham. https://doi.org/10.1007/978-3-030-05455-7_44-1'
+  cv_paragraph: 734
+- id: cv-595
+  title: How many offshore wind turbines does New England need? Meteorological Applications, 27, e1969
+  authors: Livingston, H. G., and J. K. Lundquist
+  year: 2020
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/met.1969
+  url: https://doi.org/10.1002/met.1969
+  members:
+  - Hannah Livingston
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: 'Livingston, H. G., and J. K. Lundquist, 2020: How many offshore wind turbines does New England need?
+    Meteorological Applications, 27, e1969, https://doi.org/10.1002/met.1969 .'
+  cv_paragraph: 595
+- id: cv-597
+  title: 'Changing the rotational direction of a wind turbine under veering inflow: a parameter study'
+  authors: Englberger, A., J. K. Lundquist, and A. Dörnbrack
+  year: 2020
+  journal: Wind Energy Science, 5, 1623–1644
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-1623-2020
+  url: https://doi.org/10.5194/wes-5-1623-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Englberger, A., J. K. Lundquist, and A. Dörnbrack, 2020: Changing the rotational direction of a wind
+    turbine under veering inflow: a parameter study. Wind Energy Science, 5, 1623–1644, https://doi.org/10.5194/wes-5-1623-2020
+    .'
+  cv_paragraph: 597
+- id: cv-599
+  title: 'Data generated during the 2018 LAPSE-RATE campaign: an introduction and overview'
+  authors: de Boer, G., A. Houston, J. Jacob, P. B. Chilson, S. W. Smith, B. Argrow, D. Lawrence, JJ. Elston, D.
+    Brus, O. Kemppinen, P. Klein, J.K. Lundquist, S. Waugh, S. C. C. Bailey, A. Frazier, M. P. Sama, C. Crick, D.
+    Schmale III, E. A. Pillar-Little, V. Natalie, and A. Jensen
+  year: 2020
+  journal: Earth System Science Data, 12, 3357–3366
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/essd-12-3357-2020
+  url: https://doi.org/10.5194/essd-12-3357-2020
+  members:
+  - Julie K. Lundquist
+  themes: []
+  campaigns:
+  - LAPSE-RATE
+  citation: 'de Boer, G., A. Houston, J. Jacob, P. B. Chilson, S. W. Smith, B. Argrow, D. Lawrence, JJ. Elston,
+    D. Brus, O. Kemppinen, P. Klein, J.K. Lundquist, S. Waugh, S. C. C. Bailey, A. Frazier, M. P. Sama, C. Crick,
+    D. Schmale III, E. A. Pillar-Little, V. Natalie, and A. Jensen, 2020: Data generated during the 2018 LAPSE-RATE
+    campaign: an introduction and overview. Earth System Science Data, 12, 3357–3366, https://doi.org/10.5194/essd-12-3357-2020
+    .'
+  cv_paragraph: 599
+- id: cv-600
+  title: Wind Ramp Events Validation in NWP Forecast Models during the Second Wind Forecast Improvement Project
+    (WFIP2) Using the Ramp Tool and Metric (RT&M)
+  authors: Djalalova, I. V., L. Bianco, E. Akish, J. M. Wilczak, J. B. Olson, J. S. Kenyon, L. K. Berg, A. Choukulkar,
+    R. Coulter, H. J. S. Fernando, E. Grimit, R. Krishnamurthy, J.K Lundquist, P. Muradyan, D. D. Turner, and S.
+    Wharton
+  year: 2020
+  journal: Weather and Forecasting, 35, 2407–2421
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/WAF-D-20-0072.1
+  url: https://doi.org/10.1175/WAF-D-20-0072.1
+  members:
+  - Julie K. Lundquist
+  - Sonia Wharton
+  themes:
+  - multiscale-modeling
+  - extreme-weather
+  campaigns:
+  - WFIP2
+  citation: 'Djalalova, I. V., L. Bianco, E. Akish, J. M. Wilczak, J. B. Olson, J. S. Kenyon, L. K. Berg, A. Choukulkar,
+    R. Coulter, H. J. S. Fernando, E. Grimit, R. Krishnamurthy, J.K Lundquist, P. Muradyan, D. D. Turner, and S.
+    Wharton, 2020: Wind Ramp Events Validation in NWP Forecast Models during the Second Wind Forecast Improvement
+    Project (WFIP2) Using the Ramp Tool and Metric (RT&M). Weather and Forecasting, 35, 2407–2421, https://doi.org/10.1175/WAF-D-20-0072.1.'
+  cv_paragraph: 600
+- id: cv-601
+  title: Does the rotational direction of a wind turbine impact the wake in a stably stratified atmospheric boundary
+    layer? Wind Energy Science, 5, 1359–1374
+  authors: Englberger, A., A. Dörnbrack, and J. K. Lundquist
+  year: 2020
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-1359-2020
+  url: https://doi.org/10.5194/wes-5-1359-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Englberger, A., A. Dörnbrack, and J. K. Lundquist, 2020: Does the rotational direction of a wind turbine
+    impact the wake in a stably stratified atmospheric boundary layer? Wind Energy Science, 5, 1359–1374, https://doi.org/10.5194/wes-5-1359-2020.'
+  cv_paragraph: 601
+- id: cv-602
+  title: Can machine learning improve the model representation of turbulent kinetic energy dissipation rate in the
+    boundary layer for complex terrain? Geoscientific Model Development, 13, 4271–4285
+  authors: Bodini, N., J. K. Lundquist, and M. Optis
+  year: 2020
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/gmd-13-4271-2020
+  url: https://doi.org/10.5194/gmd-13-4271-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  - scientific-ai
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, and M. Optis, 2020: Can machine learning improve the model representation
+    of turbulent kinetic energy dissipation rate in the boundary layer for complex terrain? Geoscientific Model
+    Development, 13, 4271–4285, https://doi.org/10.5194/gmd-13-4271-2020 .'
+  cv_paragraph: 602
+- id: cv-603
+  title: How wind speed shear and directional veer affect the power production of a megawatt-scale operational wind
+    turbine
+  authors: Murphy, P., J. K. Lundquist, and P. Fleming
+  year: 2020
+  journal: Wind Energy Science, 5, 1169–1190
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-1169-2020
+  url: https://doi.org/10.5194/wes-5-1169-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Patrick Murphy
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Murphy, P., J. K. Lundquist, and P. Fleming, 2020: How wind speed shear and directional veer affect
+    the power production of a megawatt-scale operational wind turbine. Wind Energy Science, 5, 1169–1190, https://doi.org/10.5194/wes-5-1169-2020.'
+  cv_paragraph: 603
+- id: cv-604
+  title: Evaluating the WFIP2 updates to the HRRR model using scanning Doppler lidar measurements in the complex
+    terrain of the Columbia River Basin
+  authors: Pichugina, Y., R.M. Banta, W. A. Brewer, L. Bianco, C. Draxl, J. Kenyon, J. K. Lundquist, J. B. Olson,
+    D. D. Turner, S. Wharton, J. Wilczak, S. Baidar, L. K. Berg, H.J.S. Fernando, B. J. McCarty, R. Rai, B. Roberts,
+    J. Sharp, W. J. Shaw, M. T. Stoelinga, and R. Worsnop
+  year: 2020
+  journal: Journal of Renewable and Sustainable Energy, 12, 043301
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/5.0009138
+  url: https://doi.org/10.1063/5.0009138
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  - Sonia Wharton
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Pichugina, Y., R.M. Banta, W. A. Brewer, L. Bianco, C. Draxl, J. Kenyon, J. K. Lundquist, J. B. Olson,
+    D. D. Turner, S. Wharton, J. Wilczak, S. Baidar, L. K. Berg, H.J.S. Fernando, B. J. McCarty, R. Rai, B. Roberts,
+    J. Sharp, W. J. Shaw, M. T. Stoelinga, and R. Worsnop, 2020: Evaluating the WFIP2 updates to the HRRR model
+    using scanning Doppler lidar measurements in the complex terrain of the Columbia River Basin. Journal of Renewable
+    and Sustainable Energy, 12, 043301, https://doi.org/10.1063/5.0009138.'
+  cv_paragraph: 604
+- id: cv-605
+  title: Continued results from a field campaign of wake steering applied at a commercial wind farm – Part 2
+  authors: Fleming, P., J. King, E. Simley, J. Roadman, A. Scholbrock, P. Murphy, J. K. Lundquist, P. Moriarty,
+    K. Fleming, J. van Dam, C. Bay, R. Mudafort, J. Skopek, M. Schott, B. Ryan, C. Guernsey, and D. Brake
+  year: 2020
+  journal: Wind Energy Science, 5, 945–958
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-945-2020
+  url: https://doi.org/10.5194/wes-5-945-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Patrick Murphy
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Fleming, P., J. King, E. Simley, J. Roadman, A. Scholbrock, P. Murphy, J. K. Lundquist, P. Moriarty,
+    K. Fleming, J. van Dam, C. Bay, R. Mudafort, J. Skopek, M. Schott, B. Ryan, C. Guernsey, and D. Brake, 2020:
+    Continued results from a field campaign of wake steering applied at a commercial wind farm – Part 2. Wind Energy
+    Science, 5, 945–958, https://doi.org/10.5194/wes-5-945-2020.'
+  cv_paragraph: 605
+- id: cv-606
+  title: Characterizing Thunderstorm Gust Fronts near Complex Terrain
+  authors: Luchetti, N. T., K. Friedrich, C. E. Rodell, and J. K. Lundquist
+  year: 2020
+  journal: Mon. Wea. Rev., 148, 3267–3286
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-19-0316.1
+  url: https://doi.org/10.1175/MWR-D-19-0316.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicholas Luchetti
+  themes: []
+  campaigns: []
+  citation: 'Luchetti, N. T., K. Friedrich, C. E. Rodell, and J. K. Lundquist, 2020: Characterizing Thunderstorm
+    Gust Fronts near Complex Terrain. Mon. Wea. Rev., 148, 3267–3286, https://doi.org/10.1175/MWR-D-19-0316.1.'
+  cv_paragraph: 606
+- id: cv-607
+  title: Simulated wind farm wake sensitivity to configuration choices in the Weather Research and Forecasting model
+    version 3.8.1
+  authors: Tomaszewski, J. M., and J. K. Lundquist
+  year: 2020
+  journal: Geoscientific Model Development, 13, 2645–2662
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/gmd-13-2645-2020
+  url: https://doi.org/10.5194/gmd-13-2645-2020
+  members:
+  - Jessica Tomaszewski
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Tomaszewski, J. M., and J. K. Lundquist, 2020: Simulated wind farm wake sensitivity to configuration
+    choices in the Weather Research and Forecasting model version 3.8.1. Geoscientific Model Development, 13, 2645–2662,
+    https://doi.org/10.5194/gmd-13-2645-2020.'
+  cv_paragraph: 607
+- id: cv-608
+  title: An LES-based airborne Doppler lidar simulator and its application to wind profiling in inhomogeneous flow
+    conditions
+  authors: Gasch, P., A. Wieser, J. K. Lundquist, and N. Kalthoff
+  year: 2020
+  journal: Atmospheric Measurement Techniques, 13, 1609–1631
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-13-1609-2020
+  url: https://doi.org/10.5194/amt-13-1609-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Philipp Gasch
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Gasch, P., A. Wieser, J. K. Lundquist, and N. Kalthoff, 2020: An LES-based airborne Doppler lidar simulator
+    and its application to wind profiling in inhomogeneous flow conditions. Atmospheric Measurement Techniques,
+    13, 1609–1631, https://doi.org/10.5194/amt-13-1609-2020.'
+  cv_paragraph: 608
+- id: cv-609
+  title: Turbulent kinetic energy over large offshore wind farms observed and simulated by the mesoscale model WRF
+    (3.8.1)
+  authors: Siedersleben, S. K., Platis, A., Lundquist, J. K., Djath, B., Lampert, A., Bärfuss, K., Cañadillas, B.,
+    Schulz-Stellenfleth, J., Bange, J., Neumann, T., and Emeis, S
+  year: 2020
+  journal: Geoscientific Model Development, 13, 249–268
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/gmd-13-249-2020
+  url: https://doi.org/10.5194/gmd-13-249-2020
+  members:
+  - Julie K. Lundquist
+  - Simon Siedersleben
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Siedersleben, S. K., Platis, A., Lundquist, J. K., Djath, B., Lampert, A., Bärfuss, K., Cañadillas,
+    B., Schulz-Stellenfleth, J., Bange, J., Neumann, T., and Emeis, S., 2020: Turbulent kinetic energy over large
+    offshore wind farms observed and simulated by the mesoscale model WRF (3.8.1). Geoscientific Model Development,
+    13, 249–268, https://doi.org/10.5194/gmd-13-249-2020.'
+  cv_paragraph: 609
+- id: cv-610
+  title: 'Development of Community, Capabilities, and Understanding through Unmanned Aircraft-Based Atmospheric
+    Research: The LAPSE-RATE Campaign'
+  authors: de Boer, Gijs, C. Diehl, J. Jacob, A. Houston, S. Smith, P. Chilson, D. G. Schmale III, J. Intrieri,
+    J. Pinto, J. Elston, David Brus, Osku Kemppinen, Alex Clark, Dale Lawrence, Sean Bailey, Amy Frazier, Victoria
+    Natalie, Elizabeth Pillar-Little, Petra Klein, Sean Waugh, J. K. Lundquist, L. Barbieri, S. Kral, A. Jensen,
+    C. Dixon, Steven Borenstein, Daniel Hesselius, Kathleen Human, Phillip Hall, Brian Argrow, Troy Thornberry,
+    Ru-Shan Gao, Randy Wright, and J. T. Kelly
+  year: 2020
+  journal: Bulletin of the American Meteorological Society, 101, E684–E699
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-19-0050.1
+  url: https://doi.org/10.1175/BAMS-D-19-0050.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns:
+  - LAPSE-RATE
+  citation: 'de Boer, Gijs, C. Diehl, J. Jacob, A. Houston, S. Smith, P. Chilson, D. G. Schmale III, J. Intrieri,
+    J. Pinto, J. Elston, David Brus, Osku Kemppinen, Alex Clark, Dale Lawrence, Sean Bailey, Amy Frazier, Victoria
+    Natalie, Elizabeth Pillar-Little, Petra Klein, Sean Waugh, J. K. Lundquist, L. Barbieri, S. Kral, A. Jensen,
+    C. Dixon, Steven Borenstein, Daniel Hesselius, Kathleen Human, Phillip Hall, Brian Argrow, Troy Thornberry,
+    Ru-Shan Gao, Randy Wright, and J. T. Kelly, 2020: Development of Community, Capabilities, and Understanding
+    through Unmanned Aircraft-Based Atmospheric Research: The LAPSE-RATE Campaign. Bulletin of the American Meteorological
+    Society, 101, E684–E699, https://doi.org/10.1175/BAMS-D-19-0050.1.'
+  cv_paragraph: 610
+- id: cv-612
+  title: The effect of wind direction shear on turbine performance in a wind farm in central Iowa
+  authors: Sanchez Gomez, M., and J. K. Lundquist
+  year: 2020
+  journal: Wind Energy Science, 5, 125–139
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-125-2020
+  url: https://doi.org/10.5194/wes-5-125-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Sanchez Gomez, M., and J. K. Lundquist, 2020: The effect of wind direction shear on turbine performance
+    in a wind farm in central Iowa. Wind Energy Science, 5, 125–139, https://doi.org/10.5194/wes-5-125-2020.'
+  cv_paragraph: 612
+- id: cv-614
+  title: Hurricane eyewall winds and structural response of wind turbines
+  authors: Kapoor, A., S. Ouakka, S. R. Arwade, J. K. Lundquist, M. A. Lackner, A. T. Myers, R. P. Worsnop, and
+    G. H. Bryan
+  year: 2020
+  journal: Wind Energy Science, 5, 89–104
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-5-89-2020
+  url: https://doi.org/10.5194/wes-5-89-2020
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - wind-energy
+  - extreme-weather
+  campaigns: []
+  citation: 'Kapoor, A., S. Ouakka, S. R. Arwade, J. K. Lundquist, M. A. Lackner, A. T. Myers, R. P. Worsnop, and
+    G. H. Bryan, 2020: Hurricane eyewall winds and structural response of wind turbines. Wind Energy Science, 5,
+    89–104, https://doi.org/10.5194/wes-5-89-2020.'
+  cv_paragraph: 614
+- id: cv-761
+  title: Longitudinal coherence and short-term wind speed prediction based on a nacelle-mounted Doppler lidar
+  authors: Debnath, M., P. Bugger, E. Simley, P. Doubrawa, N. Hamilton, A. Scholbrock, D. Jager, M. Murphy, J. Roadman,
+    J. K. Lundquist, P. Fleming, F. Porté-Agel, and P. Moriarty
+  year: 2020
+  journal: 'Journal of Physics: Conference Series, 1618, 032051'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1618/3/032051
+  url: https://doi.org/10.1088/1742-6596/1618/3/032051
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Debnath, M., P. Bugger, E. Simley, P. Doubrawa, N. Hamilton, A. Scholbrock, D. Jager, M. Murphy, J.
+    Roadman, J. K. Lundquist, P. Fleming, F. Porté-Agel, and P. Moriarty, 2020: Longitudinal coherence and short-term
+    wind speed prediction based on a nacelle-mounted Doppler lidar. Journal of Physics: Conference Series, 1618,
+    032051, https://doi.org/10.1088/1742-6596/1618/3/032051.'
+  cv_paragraph: 761
+- id: cv-763
+  title: Long-range Doppler lidar measurements of wind turbine wakes and their interaction with turbulent atmospheric
+    boundary-layer flow at Perdigao 2017
+  authors: Wildmann, N., T. Gerz, and J. K. Lundquist
+  year: 2020
+  journal: 'Journal of Physics: Conference Series, 1618, 032034'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1618/3/032034
+  url: https://doi.org/10.1088/1742-6596/1618/3/032034
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns:
+  - Perdigão
+  citation: 'Wildmann, N., T. Gerz, and J. K. Lundquist, 2020: Long-range Doppler lidar measurements of wind turbine
+    wakes and their interaction with turbulent atmospheric boundary-layer flow at Perdigao 2017. Journal of Physics:
+    Conference Series, 1618, 032034, https://doi.org/10.1088/1742-6596/1618/3/032034.'
+  cv_paragraph: 763
+- id: cv-765
+  title: The Effects of Wind Veer During the Morning and Evening Transitions
+  authors: Sanchez Gomez, M., and J. K. Lundquist
+  year: 2020
+  journal: 'Journal of Physics: Conference Series, 1452, 012075'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1452/1/012075
+  url: https://doi.org/10.1088/1742-6596/1452/1/012075
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Miguel Sanchez Gomez
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Sanchez Gomez, M., and J. K. Lundquist, 2020: The Effects of Wind Veer During the Morning and Evening
+    Transitions. Journal of Physics: Conference Series, 1452, 012075, https://doi.org/10.1088/1742-6596/1452/1/012075.'
+  cv_paragraph: 765
+- id: cv-767
+  title: 'How does inflow veer affect the veer of a wind-turbine wake? Journal of Physics: Conference Series, 1452,
+    012068'
+  authors: Englberger, A., and J. K. Lundquist
+  year: 2020
+  journal: ''
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1452/1/012068
+  url: https://doi.org/10.1088/1742-6596/1452/1/012068
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Englberger, A., and J. K. Lundquist, 2020: How does inflow veer affect the veer of a wind-turbine wake?
+    Journal of Physics: Conference Series, 1452, 012068, https://doi.org/10.1088/1742-6596/1452/1/012068.'
+  cv_paragraph: 767
+- id: cv-769
+  title: Offshore Wind Turbines Will Encounter Very Low Atmospheric Turbulence
+  authors: Bodini, N., J. K. Lundquist, and A. Kirincich
+  year: 2020
+  journal: 'Journal of Physics: Conference Series, 1452, 012023'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1452/1/012023
+  url: https://doi.org/10.1088/1742-6596/1452/1/012023
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, and A. Kirincich, 2020: Offshore Wind Turbines Will Encounter Very Low
+    Atmospheric Turbulence. Journal of Physics: Conference Series, 1452, 012023, https://doi.org/10.1088/1742-6596/1452/1/012023.'
+  cv_paragraph: 769
+- id: cv-788
+  title: American WAKE experimeNt (AWAKEN)
+  authors: Moriarty, P., N. Hamilton, M. Debnath, T. Herges, B. Isom, J. K. Lundquist, D. Maniaci, B. Naughton,
+    R. Pauly, J. Roadman, W. Shaw, J. van Dam, and S. Wharton
+  year: 2020
+  journal: 'Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-75789'
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy20osti/75789.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  campaigns:
+  - AWAKEN
+  citation: 'Moriarty, P., N. Hamilton, M. Debnath, T. Herges, B. Isom, J. K. Lundquist, D. Maniaci, B. Naughton,
+    R. Pauly, J. Roadman, W. Shaw, J. van Dam, and S. Wharton, 2020: American WAKE experimeNt (AWAKEN). Golden,
+    CO: National Renewable Energy Laboratory. NREL/TP-5000-75789. https://www.nrel.gov/docs/fy20osti/75789.pdf'
+  cv_paragraph: 788
+- id: cv-611
+  title: Impact of model improvements on 80-m wind speeds during the second Wind Forecast Improvement Project (WFIP2)
+  authors: Bianco, L. I.V. Djalalova, J. M. Wilczak, J. B. Olson, J. S. Kenyon, A. Choukulkar, L. K. Berg, H. J.
+    S. Fernando, E. P. Grimit, R. Krishnamurthy, J. K. Lundquist, P. Muradyan, M. Pekour, Y. Pichugina, M. T. Stoelinga,
+    D. D. Turner
+  year: 2019
+  journal: Geoscientific Model Development, 12, 4803–4821
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/gmd-12-4803-2019
+  url: https://doi.org/10.5194/gmd-12-4803-2019
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Bianco, L. I.V. Djalalova, J. M. Wilczak, J. B. Olson, J. S. Kenyon, A. Choukulkar, L. K. Berg, H.
+    J. S. Fernando, E. P. Grimit, R. Krishnamurthy, J. K. Lundquist, P. Muradyan, M. Pekour, Y. Pichugina, M. T.
+    Stoelinga, D. D. Turner, 2019: Impact of model improvements on 80-m wind speeds during the second Wind Forecast
+    Improvement Project (WFIP2). Geoscientific Model Development, 12, 4803–4821, https://doi.org/10.5194/gmd-12-4803-2019
+    .'
+  cv_paragraph: 611
+- id: cv-613
+  title: Estimation of turbulence dissipation rate from Doppler wind lidars and in situ instrumentation for the
+    Perdigão 2017 campaign
+  authors: Wildmann, N., N. Bodini, J. K. Lundquist, L. Bariteau, and J. Wagner
+  year: 2019
+  journal: Atmospheric Measurement Techniques, 12, 6401–6423
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-12-6401-2019
+  url: https://doi.org/10.5194/amt-12-6401-2019
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - boundary-layer
+  campaigns:
+  - Perdigão
+  citation: 'Wildmann, N., N. Bodini, J. K. Lundquist, L. Bariteau, and J. Wagner, 2019: Estimation of turbulence
+    dissipation rate from Doppler wind lidars and in situ instrumentation for the Perdigão 2017 campaign. Atmospheric
+    Measurement Techniques, 12, 6401–6423, https://doi.org/10.5194/amt-12-6401-2019.'
+  cv_paragraph: 613
+- id: cv-615
+  title: Grand challenges in the science of wind energy
+  authors: Veers, P., K. Dykes, E. Lantz, S. Barth, C. Bottasso, O. Carlson, A. J. Clifton, H. Holttinen, D. Laird,
+    V. Lehtomäki, J. K. Lundquist, J. Manwell, M. Marquis, C. Meneveau, P. Moriarty, X. Munduate, M. Muskulus, J.
+    Naughton, L. Pao, J., Paquette, J. Peinke, A. Robertson, J. Sanz-Rodrigo, A. M. Sempreviva, C. Smith, A. Tuohy,
+    R. Wiser
+  year: 2019
+  journal: Science, 366, eaau2027
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1126/science.aau2027
+  url: https://doi.org/10.1126/science.aau2027
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Veers, P., K. Dykes, E. Lantz, S. Barth, C. Bottasso, O. Carlson, A. J. Clifton, H. Holttinen, D. Laird,
+    V. Lehtomäki, J. K. Lundquist, J. Manwell, M. Marquis, C. Meneveau, P. Moriarty, X. Munduate, M. Muskulus, J.
+    Naughton, L. Pao, J., Paquette, J. Peinke, A. Robertson, J. Sanz-Rodrigo, A. M. Sempreviva, C. Smith, A. Tuohy,
+    R. Wiser, 2019: Grand challenges in the science of wind energy. Science, 366, eaau2027, https://doi.org/10.1126/science.aau2027.'
+  cv_paragraph: 615
+- id: cv-616
+  title: Improving Wind Energy Forecasting through Numerical Weather Prediction Model Development
+  authors: Olson, J.B., J.S. Kenyon, I. Djalalova, L. Bianco, D.D. Turner, Y. Pichugina, A. Choukulkar, M.D. Toy,
+    J.M. Brown, W.M. Angevine, E. Akish, J. Bao, P. Jimenez, B. Kosovic, K.A. Lundquist, C. Draxl, J.K. Lundquist,
+    J. McCaa, K. McCaffrey, K. Lantz, C. Long, J. Wilczak, R. Banta, M. Marquis, S. Redfern, L.K. Berg, W. Shaw,
+    and J. Cline
+  year: 2019
+  journal: Bull. Amer. Meteor. Soc., 100, 2201–2220
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-18-0040.1
+  url: https://doi.org/10.1175/BAMS-D-18-0040.1
+  members:
+  - Julie K. Lundquist
+  - Stephanie Redfern
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Olson, J.B., J.S. Kenyon, I. Djalalova, L. Bianco, D.D. Turner, Y. Pichugina, A. Choukulkar, M.D. Toy,
+    J.M. Brown, W.M. Angevine, E. Akish, J. Bao, P. Jimenez, B. Kosovic, K.A. Lundquist, C. Draxl, J.K. Lundquist,
+    J. McCaa, K. McCaffrey, K. Lantz, C. Long, J. Wilczak, R. Banta, M. Marquis, S. Redfern, L.K. Berg, W. Shaw,
+    and J. Cline, 2019: Improving Wind Energy Forecasting through Numerical Weather Prediction Model Development.
+    Bull. Amer. Meteor. Soc., 100, 2201–2220, https://doi.org/10.1175/BAMS-D-18-0040.1.'
+  cv_paragraph: 616
+- id: cv-617
+  title: 'Random Force Perturbations: A New Extension of the Cell Perturbation Method for Turbulence Generation
+    in Multiscale Atmospheric Boundary Layer Simulations'
+  authors: Mazzaro, L., E. Koo, D. Muñoz-Esparza, J. K. Lundquist, and R. R. Linn
+  year: 2019
+  journal: Journal of Advances in Modeling Earth Systems, 11, 2311–2329
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1029/2019MS001608
+  url: https://doi.org/10.1029/2019MS001608
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Laura Mazzaro
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mazzaro, L., E. Koo, D. Muñoz-Esparza, J. K. Lundquist, and R. R. Linn, 2019: Random Force Perturbations:
+    A New Extension of the Cell Perturbation Method for Turbulence Generation in Multiscale Atmospheric Boundary
+    Layer Simulations. Journal of Advances in Modeling Earth Systems, 11, 2311–2329, https://doi.org/10.1029/2019MS001608.'
+  cv_paragraph: 617
+- id: cv-618
+  title: Initial results from a field campaign of wake steering applied at a commercial wind farm – Part 1
+  authors: Fleming, P., J. King, K. Dykes, E. Simley, J. Roadman, A. Scholbrock, P. Murphy, J. K. Lundquist, P.
+    Moriarty, K. Fleming, J. van Dam, C. Bay, R. Mudafort, H. Lopez, J. Skopek, M. Scott, B. Ryan, C. Guernsey,
+    and D. Brake
+  year: 2019
+  journal: Wind Energy Science, 4, 273–285
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-4-273-2019
+  url: https://doi.org/10.5194/wes-4-273-2019
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Patrick Murphy
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Fleming, P., J. King, K. Dykes, E. Simley, J. Roadman, A. Scholbrock, P. Murphy, J. K. Lundquist, P.
+    Moriarty, K. Fleming, J. van Dam, C. Bay, R. Mudafort, H. Lopez, J. Skopek, M. Scott, B. Ryan, C. Guernsey,
+    and D. Brake, 2019: Initial results from a field campaign of wake steering applied at a commercial wind farm
+    – Part 1. Wind Energy Science, 4, 273–285, https://doi.org/10.5194/wes-4-273-2019.'
+  cv_paragraph: 618
+- id: cv-619
+  title: U.S. East Coast Lidar Measurements Show Offshore Wind Turbines Will Encounter Very Low Atmospheric Turbulence
+  authors: Bodini, N., J. K. Lundquist, and A. Kirincich
+  year: 2019
+  journal: Geophysical Research Letters, 46, 5582–5591
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1029/2019GL082636
+  url: https://doi.org/10.1029/2019GL082636
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, and A. Kirincich, 2019: U.S. East Coast Lidar Measurements Show Offshore
+    Wind Turbines Will Encounter Very Low Atmospheric Turbulence. Geophysical Research Letters, 46, 5582–5591, https://doi.org/10.1029/2019GL082636.'
+  cv_paragraph: 619
+- id: cv-620
+  title: 'The Second Wind Forecast Improvement Project (WFIP2): Observational Field Campaign'
+  authors: Wilczak, J.M., M. Stoelinga, L.K. Berg, J. Sharp, C. Draxl, K. McCaffrey, R.M. Banta, L. Bianco, I. Djalalova,
+    J.K. Lundquist, P. Muradyan, A. Choukulkar, L. Leo, T. Bonin, Y. Pichugina, R. Eckman, C.N. Long, K. Lantz,
+    R.P. Worsnop, J. Bickford, N. Bodini, D. Chand, A. Clifton, J. Cline, D.R. Cook, H.J. Fernando, K. Friedrich,
+    R. Krishnamurthy, M. Marquis, J. McCaa, J.B. Olson, S. Otarola-Bustos, G. Scott, W.J. Shaw, S. Wharton, and
+    A.B. White
+  year: 2019
+  journal: Bull. Amer. Meteor. Soc., 100, 1701–1723
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-18-0035.1
+  url: https://doi.org/10.1175/BAMS-D-18-0035.1
+  members:
+  - Julie K. Lundquist
+  - Nicola Bodini
+  - Sonia Wharton
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Wilczak, J.M., M. Stoelinga, L.K. Berg, J. Sharp, C. Draxl, K. McCaffrey, R.M. Banta, L. Bianco, I.
+    Djalalova, J.K. Lundquist, P. Muradyan, A. Choukulkar, L. Leo, T. Bonin, Y. Pichugina, R. Eckman, C.N. Long,
+    K. Lantz, R.P. Worsnop, J. Bickford, N. Bodini, D. Chand, A. Clifton, J. Cline, D.R. Cook, H.J. Fernando, K.
+    Friedrich, R. Krishnamurthy, M. Marquis, J. McCaa, J.B. Olson, S. Otarola-Bustos, G. Scott, W.J. Shaw, S. Wharton,
+    and A.B. White, 2019: The Second Wind Forecast Improvement Project (WFIP2): Observational Field Campaign. Bull.
+    Amer. Meteor. Soc., 100, 1701–1723, https://doi.org/10.1175/BAMS-D-18-0035.1.'
+  cv_paragraph: 620
+- id: cv-621
+  title: 'The Second Wind Forecast Improvement Project (WFIP2): General Overview'
+  authors: Shaw, W.J., L.K. Berg, J. Cline, C. Draxl, I. Djalalova, E.P. Grimit, J.K. Lundquist, M. Marquis, J.
+    McCaa, J.B. Olson, C. Sivaraman, J. Sharp, and J.M. Wilczak
+  year: 2019
+  journal: Bull. Amer. Meteor. Soc., 100, 1687–1699
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-18-0036.1
+  url: https://doi.org/10.1175/BAMS-D-18-0036.1
+  members:
+  - Julie K. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Shaw, W.J., L.K. Berg, J. Cline, C. Draxl, I. Djalalova, E.P. Grimit, J.K. Lundquist, M. Marquis, J.
+    McCaa, J.B. Olson, C. Sivaraman, J. Sharp, and J.M. Wilczak, 2019: The Second Wind Forecast Improvement Project
+    (WFIP2): General Overview. Bull. Amer. Meteor. Soc., 100, 1687–1699, https://doi.org/10.1175/BAMS-D-18-0036.1.'
+  cv_paragraph: 621
+- id: cv-622
+  title: Spatial and temporal variability of turbulence dissipation rate in complex terrain
+  authors: Bodini, N., J. K. Lundquist, R. Krishnamurthy, M. Pekour, L. K. Berg, and A. Choukulkar
+  year: 2019
+  journal: Atmospheric Chemistry and Physics, 19, 4367–4382
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/acp-19-4367-2019
+  url: https://doi.org/10.5194/acp-19-4367-2019
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, R. Krishnamurthy, M. Pekour, L. K. Berg, and A. Choukulkar, 2019: Spatial
+    and temporal variability of turbulence dissipation rate in complex terrain. Atmospheric Chemistry and Physics,
+    19, 4367–4382, https://doi.org/10.5194/acp-19-4367-2019.'
+  cv_paragraph: 622
+- id: cv-623
+  title: Characterization of flow recirculation zones at the Perdigão site using multi-lidar measurements
+  authors: Menke, R., N. Vasiljević, J. Mann, and J. K. Lundquist
+  year: 2019
+  journal: Atmospheric Chemistry and Physics, 19, 2713–2723
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/acp-19-2713-2019
+  url: https://doi.org/10.5194/acp-19-2713-2019
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Robert Menke
+  themes: []
+  campaigns:
+  - Perdigão
+  citation: 'Menke, R., N. Vasiljević, J. Mann, and J. K. Lundquist, 2019: Characterization of flow recirculation
+    zones at the Perdigão site using multi-lidar measurements. Atmospheric Chemistry and Physics, 19, 2713–2723,
+    https://doi.org/10.5194/acp-19-2713-2019.'
+  cv_paragraph: 623
+- id: cv-624
+  title: Incorporation of the Rotor-Equivalent Wind Speed into the Weather Research and Forecasting Model’s Wind
+    Farm Parameterization
+  authors: Redfern, S., J. B. Olson, J. K. Lundquist, and C. T. M. Clack
+  year: 2019
+  journal: Monthly Weather Review, 147, 1029–1046
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/mwre/147/3/mwr-d-18-0194.1.xml
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Stephanie Redfern
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Redfern, S., J. B. Olson, J. K. Lundquist, and C. T. M. Clack, 2019: Incorporation of the Rotor-Equivalent
+    Wind Speed into the Weather Research and Forecasting Model’s Wind Farm Parameterization. Monthly Weather Review,
+    147, 1029–1046, https://journals.ametsoc.org/view/journals/mwre/147/3/mwr-d-18-0194.1.xml.'
+  cv_paragraph: 624
+- id: cv-625
+  title: 'The Perdigão: Peering into Microscale Details of Mountain Winds'
+  authors: Fernando, H. J. S., J. Mann, J. M. L. M. Palma, J. K. Lundquist, R. J. Barthelmie, M. Belo-Pereira, W.
+    O. J. Brown, F. K. Chow, T. Gerz, C. M. Hocut, P. M. Klein, L. S. Leo, J. C. Matos, S. P. Oncley, S. C. Pryor,
+    L. Bariteau, T. M. Bell, N. Bodini, M. B. Carney, M. S. Courtney, E. D. Creegan, R. Dimitrova, S. Gomes, M.
+    Hagen, J. O. Hyde, S. Kigle, R. Krishnamurthy, J. C. Lopes, L. Mazzaro, J. M. T. Neher, R. Menke, P. Murphy,
+    L. Oswald, S. Otarola-Bustos, A. K. Pattantyus, C. Veiga Rodrigues, A. Schady, N. Sirin, S. Spuler, E. Svensson,
+    J. Tomaszewski, D. D. Turner, L. van Veen, N. Vasiljević, D. Vassallo, S. Voss, N. Wildmann, and Y. Wang
+  year: 2019
+  journal: Bulletin of the American Meteorological Society, 100, 799–819
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-17-0227.1
+  url: https://doi.org/10.1175/BAMS-D-17-0227.1
+  members:
+  - Jessica Tomaszewski
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Laura Mazzaro
+  - Nicola Bodini
+  - Patrick Murphy
+  - Robert Menke
+  themes: []
+  campaigns:
+  - Perdigão
+  citation: 'Fernando, H. J. S., J. Mann, J. M. L. M. Palma, J. K. Lundquist, R. J. Barthelmie, M. Belo-Pereira,
+    W. O. J. Brown, F. K. Chow, T. Gerz, C. M. Hocut, P. M. Klein, L. S. Leo, J. C. Matos, S. P. Oncley, S. C. Pryor,
+    L. Bariteau, T. M. Bell, N. Bodini, M. B. Carney, M. S. Courtney, E. D. Creegan, R. Dimitrova, S. Gomes, M.
+    Hagen, J. O. Hyde, S. Kigle, R. Krishnamurthy, J. C. Lopes, L. Mazzaro, J. M. T. Neher, R. Menke, P. Murphy,
+    L. Oswald, S. Otarola-Bustos, A. K. Pattantyus, C. Veiga Rodrigues, A. Schady, N. Sirin, S. Spuler, E. Svensson,
+    J. Tomaszewski, D. D. Turner, L. van Veen, N. Vasiljević, D. Vassallo, S. Voss, N. Wildmann, and Y. Wang, 2019:
+    The Perdigão: Peering into Microscale Details of Mountain Winds. Bulletin of the American Meteorological Society,
+    100, 799–819, https://doi.org/10.1175/BAMS-D-17-0227.1.'
+  cv_paragraph: 625
+- id: cv-626
+  title: Costs and consequences of wind turbine wake effects arising from uncoordinated wind energy development
+  authors: Lundquist, J. K., K. K. DuVivier, D. Kaffine, and J. M. Tomaszewski
+  year: 2019
+  journal: Nature Energy, 4, 26–34
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1038/s41560-018-0281-2
+  url: https://doi.org/10.1038/s41560-018-0281-2
+  members:
+  - Jessica Tomaszewski
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., K. K. DuVivier, D. Kaffine, and J. M. Tomaszewski, 2019: Costs and consequences of
+    wind turbine wake effects arising from uncoordinated wind energy development. Nature Energy, 4, 26–34, https://doi.org/10.1038/s41560-018-0281-2.'
+  cv_paragraph: 626
+- id: cv-789
+  title: The Verification and Validation Strategy Within the Second Wind Forecast Improvement Project (WFIP 2)
+  authors: Draxl, C., L. K. Berg, L. Bianco, T. A. Bonin, A. Choukulkar, A. Clifton, J. W. Cline, I. V. Djalalova,
+    V. Ghate, E. P. Grimit, K. Holub, J. S. Kenyon, K. Lantz, C. Long, J. K. Lundquist, J. McCaa, K. McCaffrey,
+    J. F. Newman, J. B. Olson, Y. Pichugina, J. Sharp, W. J. Shaw, N. H. Smith, and M. D. Toy
+  year: 2019
+  journal: 'Golden, CO: National Renewable Energy Laboratory. NREL/TP-5000-72553'
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy20osti/72553.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns:
+  - WFIP2
+  citation: 'Draxl, C., L. K. Berg, L. Bianco, T. A. Bonin, A. Choukulkar, A. Clifton, J. W. Cline, I. V. Djalalova,
+    V. Ghate, E. P. Grimit, K. Holub, J. S. Kenyon, K. Lantz, C. Long, J. K. Lundquist, J. McCaa, K. McCaffrey,
+    J. F. Newman, J. B. Olson, Y. Pichugina, J. Sharp, W. J. Shaw, N. H. Smith, and M. D. Toy, 2019: The Verification
+    and Validation Strategy Within the Second Wind Forecast Improvement Project (WFIP 2). Golden, CO: National Renewable
+    Energy Laboratory. NREL/TP-5000-72553. https://www.nrel.gov/docs/fy20osti/72553.pdf .'
+  cv_paragraph: 789
+- id: cv-790
+  title: Wind Energy Instrumentation Atlas
+  authors: Lundquist, J. K., A. Clifton, S. Dana, A. Huskey, P. Moriarty, J. van Dam, T. Herges
+  year: 2019
+  journal: NREL/TP-5000-68966. May 2019
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy19osti/68986.pdf
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., A. Clifton, S. Dana, A. Huskey, P. Moriarty, J. van Dam, T. Herges, 2019: Wind Energy
+    Instrumentation Atlas. NREL/TP-5000-68966. May 2019. https://www.nrel.gov/docs/fy19osti/68986.pdf'
+  cv_paragraph: 790
+- id: cv-627
+  title: Micrometeorological impacts of offshore wind farms as seen in observations and simulations
+  authors: Siedersleben, S. K., J. K. Lundquist, A. Platis, A. Lampert, K. Bärfuss, B. Cañadillas, B. Djath, J.
+    Schulz-Stellenfleth, T. Neumann, J. Bange, and S. Emeis
+  year: 2018
+  journal: Environ. Res. Lett., 13, 124012
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1748-9326/aaea0b
+  url: https://doi.org/10.1088/1748-9326/aaea0b
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Simon Siedersleben
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Siedersleben, S. K., J. K. Lundquist, A. Platis, A. Lampert, K. Bärfuss, B. Cañadillas, B. Djath, J.
+    Schulz-Stellenfleth, T. Neumann, J. Bange, and S. Emeis, 2018: Micrometeorological impacts of offshore wind
+    farms as seen in observations and simulations. Environ. Res. Lett., 13, 124012, https://doi.org/10.1088/1748-9326/aaea0b.'
+  cv_paragraph: 627
+- id: cv-628
+  title: 'Assessing variability of wind speed: comparison and validation of 27 methodologies'
+  authors: Lee, J. C.-Y., M. J. Fields, and J. K. Lundquist
+  year: 2018
+  journal: Wind Energy Science, 3, 845–868
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-3-845-2018
+  url: https://doi.org/10.5194/wes-3-845-2018
+  members:
+  - Joseph Cheuk-Yi Lee
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Lee, J. C.-Y., M. J. Fields, and J. K. Lundquist, 2018: Assessing variability of wind speed: comparison
+    and validation of 27 methodologies. Wind Energy Science, 3, 845–868, https://doi.org/10.5194/wes-3-845-2018.'
+  cv_paragraph: 628
+- id: cv-629
+  title: Do wind turbines pose roll hazards to light aircraft? Wind Energy Science, 3, 833–843
+  authors: Tomaszewski, J., J. K. Lundquist, M. J. Churchfield, and P. J. Moriarty
+  year: 2018
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-3-833-2018
+  url: https://doi.org/10.5194/wes-3-833-2018
+  members:
+  - Jessica Tomaszewski
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Tomaszewski, J., J. K. Lundquist, M. J. Churchfield, and P. J. Moriarty, 2018: Do wind turbines pose
+    roll hazards to light aircraft? Wind Energy Science, 3, 833–843, https://doi.org/10.5194/wes-3-833-2018.'
+  cv_paragraph: 629
+- id: cv-631
+  title: Estimation of turbulence dissipation rate and its variability from sonic anemometer and wind Doppler lidar
+    during the XPIA field campaign
+  authors: Bodini, N., Lundquist, J. K., and R. K. Newsom
+  year: 2018
+  journal: Atmospheric Measurement Techniques, 11, 4291–4308
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-11-4291-2018
+  url: https://doi.org/10.5194/amt-11-4291-2018
+  members:
+  - Julie K. Lundquist
+  - Nicola Bodini
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Bodini, N., Lundquist, J. K., and R. K. Newsom, 2018: Estimation of turbulence dissipation rate and
+    its variability from sonic anemometer and wind Doppler lidar during the XPIA field campaign. Atmospheric Measurement
+    Techniques, 11, 4291–4308, https://doi.org/10.5194/amt-11-4291-2018 .'
+  cv_paragraph: 631
+- id: cv-633
+  title: Generating wind power scenarios for probabilistic ramp event prediction using multivariate statistical
+    post-processing
+  authors: Worsnop , M. Scheuerer, T. M. Hamill, and J. K. Lundquist
+  year: 2018
+  journal: Wind Energy Science, 3, 371–393
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-3-371-2018
+  url: https://doi.org/10.5194/wes-3-371-2018
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - extreme-weather
+  campaigns: []
+  citation: 'Worsnop , M. Scheuerer, T. M. Hamill, and J. K. Lundquist, 2018: Generating wind power scenarios for
+    probabilistic ramp event prediction using multivariate statistical post-processing. Wind Energy Science, 3,
+    371–393, https://doi.org/10.5194/wes-3-371-2018.'
+  cv_paragraph: 633
+- id: cv-634
+  title: Southward shift of the global wind energy resource under high carbon dioxide emissions
+  authors: Karnauskas, K. B., J. K. Lundquist, and L. Zhang
+  year: 2018
+  journal: Nature Geoscience, 11, 38
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://www.nature.com/articles/s41561-017-0029-9
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Karnauskas, K. B., J. K. Lundquist, and L. Zhang, 2018: Southward shift of the global wind energy resource
+    under high carbon dioxide emissions. Nature Geoscience, 11, 38. https://www.nature.com/articles/s41561-017-0029-9'
+  cv_paragraph: 634
+- id: cv-771
+  title: Determining variabilities of non-Gaussian wind-speed distributions using different metrics and timescales
+  authors: Lee, J. C.-Y., M. J. Fields, J. K. Lundquist, and M. Lunacek
+  year: 2018
+  journal: 'J. Phys.: Conf. Ser., 1037, 072038'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/1037/7/072038
+  url: https://doi.org/10.1088/1742-6596/1037/7/072038
+  members:
+  - Joseph Cheuk-Yi Lee
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Lee, J. C.-Y., M. J. Fields, J. K. Lundquist, and M. Lunacek, 2018: Determining variabilities of non-Gaussian
+    wind-speed distributions using different metrics and timescales. J. Phys.: Conf. Ser., 1037, 072038, https://doi.org/10.1088/1742-6596/1037/7/072038.'
+  cv_paragraph: 771
+- id: cv-635
+  title: 'Turbulent dissipation rate in the atmospheric boundary layer: observations and WRF mesoscale modeling
+    during the XPIA field campaign'
+  authors: Muñoz-Esparza, D., R. D. Sharman, and J. K. Lundquist
+  year: 2017
+  journal: Mon. Wea. Rev. 146, 351-371
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-17-0186.1
+  url: https://doi.org/10.1175/MWR-D-17-0186.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Muñoz-Esparza, D., R. D. Sharman, and J. K. Lundquist, 2017: Turbulent dissipation rate in the atmospheric
+    boundary layer: observations and WRF mesoscale modeling during the XPIA field campaign. Mon. Wea. Rev. 146,
+    351-371, https://doi.org/10.1175/MWR-D-17-0186.1.'
+  cv_paragraph: 635
+- id: cv-636
+  title: Implementation of a generalized actuator line model for wind turbine parameterization in the Weather Research
+    and Forecasting model
+  authors: Marjanovic, N., J. D. Mirocha, B. Kosović, J. K. Lundquist, and F. K. Chow
+  year: 2017
+  journal: Journal of Renewable and Sustainable Energy, 9, 063308
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/1.4989443
+  url: https://doi.org/10.1063/1.4989443
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Marjanovic, N., J. D. Mirocha, B. Kosović, J. K. Lundquist, and F. K. Chow, 2017: Implementation of
+    a generalized actuator line model for wind turbine parameterization in the Weather Research and Forecasting
+    model. Journal of Renewable and Sustainable Energy, 9, 063308, https://doi.org/10.1063/1.4989443.'
+  cv_paragraph: 636
+- id: cv-637
+  title: A Census of Atmospheric Variability From Seconds to Decades
+  authors: Williams, P.D., M. J. Alexander, E. A. Barnes, A. H. Butler, H. C. Davies, C. I. Garfinkel, Y. Kushnir,
+    T. P. Lane, J. K. Lundquist, O. Martius, R. N. Maue, W. R. Peltier, K. Sato, A. A. Scaife, C. Zhang
+  year: 2017
+  journal: Geophysical Research Letters, 44, 11, 201-11
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/2017GL075483
+  url: https://doi.org/10.1002/2017GL075483
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Williams, P.D., M. J. Alexander, E. A. Barnes, A. H. Butler, H. C. Davies, C. I. Garfinkel, Y. Kushnir,
+    T. P. Lane, J. K. Lundquist, O. Martius, R. N. Maue, W. R. Peltier, K. Sato, A. A. Scaife, C. Zhang, 2017: A
+    Census of Atmospheric Variability From Seconds to Decades. Geophysical Research Letters, 44, 11, 201-11, https://doi.org/10.1002/2017GL075483.'
+  cv_paragraph: 637
+- id: cv-638
+  title: Evaluation of the wind farm parameterization in the Weather Research and Forecasting model (version 3.8.1)
+    with meteorological and turbine power data
+  authors: Lee, J. C.-Y, and J. K. Lundquist
+  year: 2017
+  journal: Geosci. Model Dev., 10, 4229–4244
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/gmd-10-4229-2017
+  url: https://doi.org/10.5194/gmd-10-4229-2017
+  members:
+  - Joseph Cheuk-Yi Lee
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Lee, J. C.-Y, and J. K. Lundquist, 2017: Evaluation of the wind farm parameterization in the Weather
+    Research and Forecasting model (version 3.8.1) with meteorological and turbine power data. Geosci. Model Dev.,
+    10, 4229–4244, https://doi.org/10.5194/gmd-10-4229-2017.'
+  cv_paragraph: 638
+- id: cv-639
+  title: Three-dimensional structure of wind turbine wakes as measured by scanning lidar
+  authors: Bodini, N., D. Zardi, and J. K. Lundquist
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 2881–2896
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-2881-2017
+  url: https://doi.org/10.5194/amt-10-2881-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Bodini, N., D. Zardi, and J. K. Lundquist, 2017: Three-dimensional structure of wind turbine wakes
+    as measured by scanning lidar. Atmos. Meas. Tech., 10, 2881–2896, https://doi.org/10.5194/amt-10-2881-2017.'
+  cv_paragraph: 639
+- id: cv-640
+  title: Nested Mesoscale-to-LES modeling of the atmospheric boundary layer in the presence of under-resolved convective
+    structures
+  authors: Mazzaro, L. J., D. Muñoz-Esparza, J. K. Lundquist, and R. R. Linn
+  year: 2017
+  journal: J. Adv. Model. Earth Syst., 9, 1795–1810
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/2017MS000912
+  url: https://doi.org/10.1002/2017MS000912
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Laura Mazzaro
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mazzaro, L. J., D. Muñoz-Esparza, J. K. Lundquist, and R. R. Linn, 2017: Nested Mesoscale-to-LES modeling
+    of the atmospheric boundary layer in the presence of under-resolved convective structures. J. Adv. Model. Earth
+    Syst., 9, 1795–1810, https://doi.org/10.1002/2017MS000912.'
+  cv_paragraph: 640
+- id: cv-641
+  title: Gusts and shear within hurricane eyewalls can exceed offshore wind turbine design standards
+  authors: Worsnop, R., J. K. Lundquist, G. H. Bryan, R. Damiani, and W. Musial
+  year: 2017
+  journal: Geophys. Res. Lett., 44, 2017GL073537
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/2017GL073537
+  url: https://doi.org/10.1002/2017GL073537
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - wind-energy
+  - boundary-layer
+  - extreme-weather
+  - urban-coastal
+  campaigns: []
+  citation: 'Worsnop, R., J. K. Lundquist, G. H. Bryan, R. Damiani, and W. Musial, 2017: Gusts and shear within
+    hurricane eyewalls can exceed offshore wind turbine design standards. Geophys. Res. Lett., 44, 2017GL073537,
+    https://doi.org/10.1002/2017GL073537.'
+  cv_paragraph: 641
+- id: cv-642
+  title: Using Large-Eddy Simulations to Define Spectral and Coherence Characteristics of the Hurricane Boundary
+    Layer for Wind-Energy Applications
+  authors: Worsnop, R., G. H. Bryan, J. K. Lundquist, and J. A. Zhang
+  year: 2017
+  journal: Boundary-Layer Meteorol, 165, 55–86
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-017-0266-x
+  url: https://doi.org/10.1007/s10546-017-0266-x
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Worsnop, R., G. H. Bryan, J. K. Lundquist, and J. A. Zhang, 2017a: Using Large-Eddy Simulations to
+    Define Spectral and Coherence Characteristics of the Hurricane Boundary Layer for Wind-Energy Applications.
+    Boundary-Layer Meteorol, 165, 55–86, https://doi.org/10.1007/s10546-017-0266-x.'
+  cv_paragraph: 642
+- id: cv-643
+  title: Observing and Simulating Wind-Turbine Wakes During the Evening Transition
+  authors: Lee, J. C.-Y. and J. K. Lundquist
+  year: 2017
+  journal: Boundary-Layer Meteorol, 164, 449–474
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-017-0257-y
+  url: https://doi.org/10.1007/s10546-017-0257-y
+  members:
+  - Joseph Cheuk-Yi Lee
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Lee, J. C.-Y. and J. K. Lundquist, 2017: Observing and Simulating Wind-Turbine Wakes During the Evening
+    Transition. Boundary-Layer Meteorol, 164, 449–474, https://doi.org/10.1007/s10546-017-0257-y.'
+  cv_paragraph: 643
+- id: cv-644
+  title: Assessing the accuracy of microwave radiometers and radio acoustic sounding systems for wind energy applications
+  authors: Bianco, L., K. Friedrich, J. M. Wilczak, D. Hazen, D. Wolfe, R. Delgado, S. P. Oncley, and J. K. Lundquist
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 1707–1721
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-1707-2017
+  url: https://doi.org/10.5194/amt-10-1707-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Bianco, L., K. Friedrich, J. M. Wilczak, D. Hazen, D. Wolfe, R. Delgado, S. P. Oncley, and J. K. Lundquist,
+    2017: Assessing the accuracy of microwave radiometers and radio acoustic sounding systems for wind energy applications.
+    Atmos. Meas. Tech., 10, 1707–1721, https://doi.org/10.5194/amt-10-1707-2017.'
+  cv_paragraph: 644
+- id: cv-645
+  title: Atmospheric turbulence affects wind turbine nacelle transfer functions
+  authors: St. Martin, C.M., J. K. Lundquist, A. Clifton, G. S. Poulos, and S. J. Schreck
+  year: 2017
+  journal: Wind Energy Science, 2, 295–306
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-2-295-2017
+  url: https://doi.org/10.5194/wes-2-295-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'St. Martin, C.M., J. K. Lundquist, A. Clifton, G. S. Poulos, and S. J. Schreck, 2017: Atmospheric turbulence
+    affects wind turbine nacelle transfer functions. Wind Energy Science, 2, 295–306, https://doi.org/10.5194/wes-2-295-2017.'
+  cv_paragraph: 645
+- id: cv-646
+  title: 'Coupled mesoscale-LES modeling of a diurnal cycle during the CWEX-13 field campaign: From weather to boundary-layer
+    eddies'
+  authors: Muñoz-Esparza, D., J. K. Lundquist, J. A. Sauer, B. Kosović, and R. R. Linn
+  year: 2017
+  journal: J. Adv. Model. Earth Syst., 9, 1572–1594
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/2017MS000960
+  url: https://doi.org/10.1002/2017MS000960
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns:
+  - CWEX
+  citation: 'Muñoz-Esparza, D., J. K. Lundquist, J. A. Sauer, B. Kosović, and R. R. Linn, 2017: Coupled mesoscale-LES
+    modeling of a diurnal cycle during the CWEX-13 field campaign: From weather to boundary-layer eddies. J. Adv.
+    Model. Earth Syst., 9, 1572–1594, https://doi.org/10.1002/2017MS000960.'
+  cv_paragraph: 646
+- id: cv-647
+  title: Validating precision estimates in horizontal wind measurements from a Doppler lidar
+  authors: Newsom, R. K., W. A. Brewer, J. M. Wilczak, D. E. Wolfe, S. P. Oncley, and J. K. Lundquist
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 1229–1240
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-1229-2017
+  url: https://doi.org/10.5194/amt-10-1229-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Newsom, R. K., W. A. Brewer, J. M. Wilczak, D. E. Wolfe, S. P. Oncley, and J. K. Lundquist, 2017: Validating
+    precision estimates in horizontal wind measurements from a Doppler lidar. Atmos. Meas. Tech., 10, 1229–1240,
+    https://doi.org/10.5194/amt-10-1229-2017.'
+  cv_paragraph: 647
+- id: cv-648
+  title: Assessment of virtual towers performed with scanning wind lidars and Ka-band radars during the XPIA experiment
+  authors: Debnath, M., G. V. Iungo, W. A. Brewer, A. Choukulkar, R. Delgado, S. Gunter, J. K. Lundquist, J. L.
+    Schroeder, J. M. Wilczak, and D. Wolfe
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 1215–1227
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-1215-2017
+  url: https://doi.org/10.5194/amt-10-1215-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Debnath, M., G. V. Iungo, W. A. Brewer, A. Choukulkar, R. Delgado, S. Gunter, J. K. Lundquist, J. L.
+    Schroeder, J. M. Wilczak, and D. Wolfe, 2017: Assessment of virtual towers performed with scanning wind lidars
+    and Ka-band radars during the XPIA experiment. Atmos. Meas. Tech., 10, 1215–1227, https://doi.org/10.5194/amt-10-1215-2017.'
+  cv_paragraph: 648
+- id: cv-649
+  title: Vertical profiles of the 3-D wind velocity retrieved from multiple wind lidars performing triple range-height-indicator
+    scans
+  authors: Debnath, M., G. V. Iungo, R. Ashton, W. A. Brewer, A. Choukulkar, R. Delgado, J. K. Lundquist, W. J.
+    Shaw, J. M. Wilczak, and D. Wolfe
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 431–444
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-431-2017
+  url: https://doi.org/10.5194/amt-10-431-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Debnath, M., G. V. Iungo, R. Ashton, W. A. Brewer, A. Choukulkar, R. Delgado, J. K. Lundquist, W. J.
+    Shaw, J. M. Wilczak, and D. Wolfe, 2017: Vertical profiles of the 3-D wind velocity retrieved from multiple
+    wind lidars performing triple range-height-indicator scans. Atmos. Meas. Tech., 10, 431–444, https://doi.org/10.5194/amt-10-431-2017.'
+  cv_paragraph: 649
+- id: cv-650
+  title: Identification of tower-wake distortions using sonic anemometer and lidar measurements
+  authors: McCaffrey, K., P. T. Quelet, A. Choukulkar, J. M. Wilczak, D. E. Wolfe, D. E., S. P. Oncley, W. A. Brewer,
+    M. Debnath, R. Ashton, G. V. Iungo, and J. K. Lundquist
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 393–407
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-393-2017
+  url: https://doi.org/10.5194/amt-10-393-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'McCaffrey, K., P. T. Quelet, A. Choukulkar, J. M. Wilczak, D. E. Wolfe, D. E., S. P. Oncley, W. A.
+    Brewer, M. Debnath, R. Ashton, G. V. Iungo, and J. K. Lundquist, 2017: Identification of tower-wake distortions
+    using sonic anemometer and lidar measurements. Atmos. Meas. Tech., 10, 393–407, https://doi.org/10.5194/amt-10-393-2017.'
+  cv_paragraph: 650
+- id: cv-651
+  title: Evaluation of single and multiple Doppler lidar techniques to measure complex flow during the XPIA field
+    campaign
+  authors: Choukulkar, A., W. A. Brewer, S. P. Sandberg, A. Weickmann, T. A. Bonin, R. M. Hardesty, J. K. Lundquist,
+    R. Delgado, G. V. Iungo, R. Ashton, M. Debnath, L. Bianco, J. M. Wilczak, S. Oncley, and D. Wolfe
+  year: 2017
+  journal: Atmos. Meas. Tech., 10, 247–264
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-10-247-2017
+  url: https://doi.org/10.5194/amt-10-247-2017
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Choukulkar, A., W. A. Brewer, S. P. Sandberg, A. Weickmann, T. A. Bonin, R. M. Hardesty, J. K. Lundquist,
+    R. Delgado, G. V. Iungo, R. Ashton, M. Debnath, L. Bianco, J. M. Wilczak, S. Oncley, and D. Wolfe, 2017: Evaluation
+    of single and multiple Doppler lidar techniques to measure complex flow during the XPIA field campaign. Atmos.
+    Meas. Tech., 10, 247–264, https://doi.org/10.5194/amt-10-247-2017.'
+  cv_paragraph: 651
+- id: cv-654
+  title: A Simple Method for Simulating Wind Profiles in the Boundary Layer of Tropical Cyclones
+  authors: Bryan, G. H., R. P. Worsnop, J. K. Lundquist, and J. A. Zhang
+  year: 2017
+  journal: Boundary-Layer Meteorology
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-016-0207-0
+  url: https://doi.org/10.1007/s10546-016-0207-0
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Rochelle Worsnop
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: 'Bryan, G. H., R. P. Worsnop, J. K. Lundquist, and J. A. Zhang, 2017: A Simple Method for Simulating
+    Wind Profiles in the Boundary Layer of Tropical Cyclones. Boundary-Layer Meteorology, https://doi.org/10.1007/s10546-016-0207-0.'
+  cv_paragraph: 654
+- id: cv-656
+  title: 'Assessing State-of-the-Art Capabilities for Probing the Atmospheric Boundary Layer: The XPIA Field Campaign'
+  authors: Lundquist, J. K, James M. Wilczak, Ryan Ashton, Laura Bianco, W. Alan Brewer, Aditya Choukulkar, Andrew
+    Clifton, Mithu Debnath, Ruben Delgado, Katja Friedrich, Scott Gunter, Armita Hamidi, Giacomo Valerio Iungo,
+    Aleya Kaushik, Branko Kosović, Patrick Langan, Adam Lass, Evan Lavin, Joseph C.-Y. Lee, Katherine L. McCaffrey,
+    Rob K. Newsom, David C. Noone, Steven P. Oncley, Paul T. Quelet, Scott P. Sandberg, John L. Schroeder, William
+    J. Shaw, Lynn Sparling, Clara St. Martin, Alexandra St. Pé, Edward Strobach, Ken Tay, Brian J. Vanderwende,
+    Ann Weickmann, Daniel Wolfe, and Rochelle Worsnop
+  year: 2017
+  journal: Bull. Amer. Meteor. Soc., 98, 289–314
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-15-00151.1
+  url: https://doi.org/10.1175/BAMS-D-15-00151.1
+  members:
+  - Clara St. Martin
+  - Julie K. Lundquist
+  - Ken Tay
+  - Rochelle Worsnop
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Lundquist, J. K, James M. Wilczak, Ryan Ashton, Laura Bianco, W. Alan Brewer, Aditya Choukulkar, Andrew
+    Clifton, Mithu Debnath, Ruben Delgado, Katja Friedrich, Scott Gunter, Armita Hamidi, Giacomo Valerio Iungo,
+    Aleya Kaushik, Branko Kosović, Patrick Langan, Adam Lass, Evan Lavin, Joseph C.-Y. Lee, Katherine L. McCaffrey,
+    Rob K. Newsom, David C. Noone, Steven P. Oncley, Paul T. Quelet, Scott P. Sandberg, John L. Schroeder, William
+    J. Shaw, Lynn Sparling, Clara St. Martin, Alexandra St. Pé, Edward Strobach, Ken Tay, Brian J. Vanderwende,
+    Ann Weickmann, Daniel Wolfe, and Rochelle Worsnop, 2017: Assessing State-of-the-Art Capabilities for Probing
+    the Atmospheric Boundary Layer: The XPIA Field Campaign. Bull. Amer. Meteor. Soc., 98, 289–314, https://doi.org/10.1175/BAMS-D-15-00151.1.'
+  cv_paragraph: 656
+- id: cv-773
+  title: 'A wind turbine wake in changing atmospheric conditions: LES and lidar measurements'
+  authors: Vollmer, L., J. C.-Y. Lee, G. Steinfeld, and J. K. Lundquist
+  year: 2017
+  journal: 'J. Phys.: Conf. Ser., 854, 012050'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/854/1/012050
+  url: https://doi.org/10.1088/1742-6596/854/1/012050
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Lukas Vollmer
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Vollmer, L., J. C.-Y. Lee, G. Steinfeld, and J. K. Lundquist, 2017: A wind turbine wake in changing
+    atmospheric conditions: LES and lidar measurements. J. Phys.: Conf. Ser., 854, 012050, https://doi.org/10.1088/1742-6596/854/1/012050.'
+  cv_paragraph: 773
+- id: cv-652
+  title: Wind turbine power production and annual energy production depend on atmospheric stability and turbulence
+  authors: St. Martin, C. M., J. K. Lundquist, A. Clifton, G. S. Poulos, and S. J. Schreck
+  year: 2016
+  journal: Wind Energ. Sci., 1, 221–236
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-1-221-2016
+  url: https://doi.org/10.5194/wes-1-221-2016
+  members:
+  - Clara St. Martin
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'St. Martin, C. M., J. K. Lundquist, A. Clifton, G. S. Poulos, and S. J. Schreck, 2016: Wind turbine
+    power production and annual energy production depend on atmospheric stability and turbulence. Wind Energ. Sci.,
+    1, 221–236, https://doi.org/10.5194/wes-1-221-2016.'
+  cv_paragraph: 652
+- id: cv-653
+  title: Year-to-year correlation, record length, and overconfidence in wind resource assessment
+  authors: Bodini, N., J. K. Lundquist, D. Zardi, and M. Handschy
+  year: 2016
+  journal: Wind Energy Science, 1, 115–128
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/wes-1-115-2016
+  url: https://doi.org/10.5194/wes-1-115-2016
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Nicola Bodini
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Bodini, N., J. K. Lundquist, D. Zardi, and M. Handschy, 2016: Year-to-year correlation, record length,
+    and overconfidence in wind resource assessment. Wind Energy Science, 1, 115–128, https://doi.org/10.5194/wes-1-115-2016.'
+  cv_paragraph: 653
+- id: cv-655
+  title: Simulating effects of a wind-turbine array using LES and RANS
+  authors: Vanderwende, B., B. Kosović, J. K. Lundquist, and J. D. Mirocha
+  year: 2016
+  journal: J. Adv. Model. Earth Syst., 8, 1376–1390
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/2016MS000652
+  url: https://doi.org/10.1002/2016MS000652
+  members:
+  - Brian Vanderwende
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Vanderwende, B., B. Kosović, J. K. Lundquist, and J. D. Mirocha, 2016: Simulating effects of a wind-turbine
+    array using LES and RANS. J. Adv. Model. Earth Syst., 8, 1376–1390, https://doi.org/10.1002/2016MS000652.'
+  cv_paragraph: 655
+- id: cv-657
+  title: Workshop on Climate Effects of Wind Turbines
+  authors: Emanuel, K., F. Hoss, D. W. Keith, Z. Kuang, J. K. Lundquist, and L. M. Miller
+  year: 2016
+  journal: Bulletin of the American Meteorological Society, 97, ES57-58
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Emanuel, K., F. Hoss, D. W. Keith, Z. Kuang, J. K. Lundquist, and L. M. Miller, 2016: Workshop on Climate
+    Effects of Wind Turbines. Bulletin of the American Meteorological Society, 97, ES57-58.'
+  cv_paragraph: 657
+- id: cv-658
+  title: Could Crop Height Affect the Wind Resource at Agriculturally Productive Wind Farm Sites? Boundary-Layer
+    Meteorol, 158, 409–428
+  authors: Vanderwende, B. and J. K. Lundquist
+  year: 2016
+  journal: ''
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-015-0102-0
+  url: https://doi.org/10.1007/s10546-015-0102-0
+  members:
+  - Brian Vanderwende
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Vanderwende, B. and J. K. Lundquist, 2016: Could Crop Height Affect the Wind Resource at Agriculturally
+    Productive Wind Farm Sites? Boundary-Layer Meteorol, 158, 409–428, https://doi.org/10.1007/s10546-015-0102-0.'
+  cv_paragraph: 658
+- id: cv-791
+  title: Can Wind Farms in Inner Mongolia Affect the Air Quality in Beijing? NREL/OT-5000-65925
+  authors: Lundquist, J. K., J. C.-Y. Lee, C. Draxl, P. Moriarty
+  year: 2016
+  journal: February 2016
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://www.nrel.gov/docs/fy16osti/65925.pdf
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., J. C.-Y. Lee, C. Draxl, P. Moriarty, 2016: Can Wind Farms in Inner Mongolia Affect
+    the Air Quality in Beijing? NREL/OT-5000-65925. February 2016. https://www.nrel.gov/docs/fy16osti/65925.pdf'
+  cv_paragraph: 791
+- id: cv-659
+  title: Investigating wind turbine impacts on near-wake flow using profiling lidar data and large-eddy simulations
+    with an actuator disk model
+  authors: Mirocha, J. D., D. A. Rajewski, N. Marjanovic, J. K. Lundquist, B. Kosović, C. Draxl, and M. J. Churchfield
+  year: 2015
+  journal: Journal of Renewable and Sustainable Energy, 7, 043143
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/1.4928873
+  url: https://doi.org/10.1063/1.4928873
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mirocha, J. D., D. A. Rajewski, N. Marjanovic, J. K. Lundquist, B. Kosović, C. Draxl, and M. J. Churchfield,
+    2015: Investigating wind turbine impacts on near-wake flow using profiling lidar data and large-eddy simulations
+    with an actuator disk model. Journal of Renewable and Sustainable Energy, 7, 043143, https://doi.org/10.1063/1.4928873.'
+  cv_paragraph: 659
+- id: cv-660
+  title: 'Variability of interconnected wind plants: correlation length and its dependence on variability time scale'
+  authors: St. Martin, C. M., J. K. Lundquist, and M. A. Handschy
+  year: 2015
+  journal: Environmental Research Letters, 10, 044004
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1748-9326/10/4/044004
+  url: https://doi.org/10.1088/1748-9326/10/4/044004
+  members:
+  - Clara St. Martin
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'St. Martin, C. M., J. K. Lundquist, and M. A. Handschy, 2015: Variability of interconnected wind plants:
+    correlation length and its dependence on variability time scale. Environmental Research Letters, 10, 044004,
+    https://doi.org/10.1088/1748-9326/10/4/044004.'
+  cv_paragraph: 660
+- id: cv-661
+  title: Observing and Simulating the Summertime Low-Level Jet in Central Iowa
+  authors: Vanderwende, B. J., J. K. Lundquist, M. E. Rhodes, E. S. Takle, and S. L. Irvin
+  year: 2015
+  journal: Monthly Weather Review, 143, 2319–2336
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-14-00325.1
+  url: https://doi.org/10.1175/MWR-D-14-00325.1
+  members:
+  - Brian Vanderwende
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Michael Rhodes
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Vanderwende, B. J., J. K. Lundquist, M. E. Rhodes, E. S. Takle, and S. L. Irvin, 2015: Observing and
+    Simulating the Summertime Low-Level Jet in Central Iowa. Monthly Weather Review, 143, 2319–2336, https://doi.org/10.1175/MWR-D-14-00325.1'
+  cv_paragraph: 661
+- id: cv-662
+  title: 3D Volumetric Analysis of Wind Turbine Wake Properties in the Atmosphere Using High-Resolution Doppler
+    Lidar
+  authors: Banta, R. M., Y. L. Pichugina, W. A. Brewer, Julie K. Lundquist, Neil D. Kelley, Scott P. Sandberg, Raul
+    J. Alvarez II, R. Michael Hardesty, and Ann M. Weickmann
+  year: 2015
+  journal: J. Atmos. Oceanic Technol., 32, 904–914
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JTECH-D-14-00078.1
+  url: https://doi.org/10.1175/JTECH-D-14-00078.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Banta, R. M., Y. L. Pichugina, W. A. Brewer, Julie K. Lundquist, Neil D. Kelley, Scott P. Sandberg,
+    Raul J. Alvarez II, R. Michael Hardesty, and Ann M. Weickmann, 2015: 3D Volumetric Analysis of Wind Turbine
+    Wake Properties in the Atmosphere Using High-Resolution Doppler Lidar. J. Atmos. Oceanic Technol., 32, 904–914,
+    https://doi.org/10.1175/JTECH-D-14-00078.1.'
+  cv_paragraph: 662
+- id: cv-663
+  title: Quantifying error of lidar and sodar Doppler beam swinging measurements of wind turbine wakes using computational
+    fluid dynamics
+  authors: Lundquist, J. K., M. J. Churchfield, S. Lee, and A. Clifton
+  year: 2015
+  journal: Atmos. Meas. Tech., 8, 907–920
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.5194/amt-8-907-2015
+  url: https://doi.org/10.5194/amt-8-907-2015
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., M. J. Churchfield, S. Lee, and A. Clifton, 2015: Quantifying error of lidar and sodar
+    Doppler beam swinging measurements of wind turbine wakes using computational fluid dynamics. Atmos. Meas. Tech.,
+    8, 907–920, https://doi.org/10.5194/amt-8-907-2015.'
+  cv_paragraph: 663
+- id: cv-664
+  title: Dissipation of Turbulence in the Wake of a Wind Turbine
+  authors: Lundquist, J. K., and L. Bariteau
+  year: 2015
+  journal: Boundary-Layer Meteorology, 154, 229–241
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-014-9978-3
+  url: https://doi.org/10.1007/s10546-014-9978-3
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Lundquist, J. K., and L. Bariteau, 2015: Dissipation of Turbulence in the Wake of a Wind Turbine. Boundary-Layer
+    Meteorology, 154, 229–241, https://doi.org/10.1007/s10546-014-9978-3.'
+  cv_paragraph: 664
+- id: cv-777
+  title: The role of atmospheric stability/turbulence on wakes at the Egmond aan Zee offshore wind farm
+  authors: Barthelmie, R. J., M. J. Churchfield, P. J. Moriarty, J. K. Lundquist, G. S. Oxley, S. Hahn, and S. C.
+    Pryor
+  year: 2015
+  journal: 'J. Phys.: Conf. Ser., 625, 012002'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/625/1/012002
+  url: https://doi.org/10.1088/1742-6596/625/1/012002
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Barthelmie, R. J., M. J. Churchfield, P. J. Moriarty, J. K. Lundquist, G. S. Oxley, S. Hahn, and S.
+    C. Pryor, 2015: The role of atmospheric stability/turbulence on wakes at the Egmond aan Zee offshore wind farm.
+    J. Phys.: Conf. Ser., 625, 012002, https://doi.org/10.1088/1742-6596/625/1/012002.'
+  cv_paragraph: 777
+- id: cv-792
+  title: 'Remote Sensing of Complex Flows by Doppler Wind Lidar: Issues and Preliminary Recommendations'
+  authors: Clifton, A., M. Boquet, E. B. Des Roziers, A. Westerhellweg, M. Hofsäß, T. Klaas, K. Vogstad, P. Clive,
+    M. Harris, S. Wylie, E. Osler, B. Banta, A. Choukulkar, J. Lundquist, M. Aitken
+  year: 2015
+  journal: NREL/TP-5000-64634. International Energy Agency Task WE15.3G30
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Matt Aitken
+  themes: []
+  campaigns: []
+  citation: 'Clifton, A., M. Boquet, E. B. Des Roziers, A. Westerhellweg, M. Hofsäß, T. Klaas, K. Vogstad, P. Clive,
+    M. Harris, S. Wylie, E. Osler, B. Banta, A. Choukulkar, J. Lundquist, M. Aitken, 2015: Remote Sensing of Complex
+    Flows by Doppler Wind Lidar: Issues and Preliminary Recommendations. NREL/TP-5000-64634. International Energy
+    Agency Task WE15.3G30'
+  cv_paragraph: 792
+- id: cv-665
+  title: Large eddy simulation of wind turbine wake dynamics in the stable boundary layer using the Weather Research
+    and Forecasting Model
+  authors: Aitken, M. L., B. Kosovic, J. D. Mirocha, and J. K. Lundquist
+  year: 2014
+  journal: Journal of Renewable and Sustainable Energy, 6, 033137
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/1.4885111
+  url: https://doi.org/10.1063/1.4885111
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Matt Aitken
+  themes:
+  - wind-energy
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Aitken, M. L., B. Kosovic, J. D. Mirocha, and J. K. Lundquist, 2014: Large eddy simulation of wind
+    turbine wake dynamics in the stable boundary layer using the Weather Research and Forecasting Model. Journal
+    of Renewable and Sustainable Energy, 6, 033137, https://doi.org/10.1063/1.4885111.'
+  cv_paragraph: 665
+- id: cv-666
+  title: Utility-Scale Wind Turbine Wake Characterization Using Nacelle-Based Long-Range Scanning Lidar
+  authors: Aitken, M. L. and J. K. Lundquist
+  year: 2014
+  journal: Journal of Atmospheric and Oceanic Technology, 31, 1529–1539
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JTECH-D-13-00218.1
+  url: https://doi.org/10.1175/JTECH-D-13-00218.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Matt Aitken
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Aitken, M. L. and J. K. Lundquist, 2014: Utility-Scale Wind Turbine Wake Characterization Using Nacelle-Based
+    Long-Range Scanning Lidar. Journal of Atmospheric and Oceanic Technology, 31, 1529–1539, https://doi.org/10.1175/JTECH-D-13-00218.1.'
+  cv_paragraph: 666
+- id: cv-667
+  title: Changes in fluxes of heat, H2O, and CO2 caused by a large wind farm
+  authors: Rajewski, D., E. S. Takle, J. K. Lundquist, J. H. Prueger, R. L. Pfeiffer, J. L. Hatfield, K. K. Spoth,
+    and R. K. Doorenbos
+  year: 2014
+  journal: Agricultural and Forest Meteorology, 194, 175–187
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.agrformet.2014.03.023
+  url: https://doi.org/10.1016/j.agrformet.2014.03.023
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Rajewski, D., E. S. Takle, J. K. Lundquist, J. H. Prueger, R. L. Pfeiffer, J. L. Hatfield, K. K. Spoth,
+    and R. K. Doorenbos, 2014: Changes in fluxes of heat, H2O, and CO2 caused by a large wind farm. Agricultural
+    and Forest Meteorology, 194, 175–187, https://doi.org/10.1016/j.agrformet.2014.03.023.'
+  cv_paragraph: 667
+- id: cv-668
+  title: Quantifying Wind Turbine Wake Characteristics from Scanning Remote Sensor Data
+  authors: Aitken, M. L., R. M. Banta, Y. L. Pichugina, and J. K. Lundquist
+  year: 2014
+  journal: Journal of Atmospheric and Oceanic Technology, 31, 765–787
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JTECH-D-13-00104.1
+  url: https://doi.org/10.1175/JTECH-D-13-00104.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Matt Aitken
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Aitken, M. L., R. M. Banta, Y. L. Pichugina, and J. K. Lundquist, 2014: Quantifying Wind Turbine Wake
+    Characteristics from Scanning Remote Sensor Data. Journal of Atmospheric and Oceanic Technology, 31, 765–787,
+    https://doi.org/10.1175/JTECH-D-13-00104.1.'
+  cv_paragraph: 668
+- id: cv-669
+  title: Implementation of a generalized actuator disk wind turbine model into the weather research and forecasting
+    model for large-eddy simulation applications
+  authors: Mirocha, J., B. Kosović, M. L. Aitken, and J. K. Lundquist
+  year: 2014
+  journal: Journal of Renewable and Sustainable Energy, 6, 013104
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1063/1.4861061
+  url: https://doi.org/10.1063/1.4861061
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Matt Aitken
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mirocha, J., B. Kosović, M. L. Aitken, and J. K. Lundquist, 2014: Implementation of a generalized actuator
+    disk wind turbine model into the weather research and forecasting model for large-eddy simulation applications.
+    Journal of Renewable and Sustainable Energy, 6, 013104, https://doi.org/10.1063/1.4861061.'
+  cv_paragraph: 669
+- id: cv-775
+  title: 'Measurements in support of wind farm simulations and power forecasts: The Crop/Wind-energy Experiments
+    (CWEX)'
+  authors: Takle, E. S., D. A. Rajewski, J. K. Lundquist, W. A. G. Jr, and A. Sharma
+  year: 2014
+  journal: 'J. Phys.: Conf. Ser., 524, 012174'
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/524/1/012174
+  url: https://doi.org/10.1088/1742-6596/524/1/012174
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns:
+  - CWEX
+  citation: 'Takle, E. S., D. A. Rajewski, J. K. Lundquist, W. A. G. Jr, and A. Sharma, 2014: Measurements in support
+    of wind farm simulations and power forecasts: The Crop/Wind-energy Experiments (CWEX). J. Phys.: Conf. Ser.,
+    524, 012174, https://doi.org/10.1088/1742-6596/524/1/012174.'
+  cv_paragraph: 775
+- id: cv-793
+  title: 'Estimating the Wind Resource in Uttarakhand: Comparison of Dynamic Downscaling with Doppler Lidar Wind
+    Measurements. National Renewable Energy Laboratory'
+  authors: Lundquist, J. K., A. Purkayastha, C. St. Martin, and R. Newsom
+  year: 2014
+  journal: NREL/TP-5000-61103. March 2014. Available at
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: http://www.nrel.gov/docs/fy14osti/61103.pdf
+  members:
+  - Clara St. Martin
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Lundquist, J. K., A. Purkayastha, C. St. Martin, and R. Newsom, 2014: Estimating the Wind Resource
+    in Uttarakhand: Comparison of Dynamic Downscaling with Doppler Lidar Wind Measurements. National Renewable Energy
+    Laboratory. NREL/TP-5000-61103. March 2014. Available at http://www.nrel.gov/docs/fy14osti/61103.pdf.'
+  cv_paragraph: 793
+- id: cv-670
+  title: 'Meteorology for Coastal/Offshore Wind Energy in the United States: Recommendations and Research Needs
+    for the Next 10 Years'
+  authors: Archer, C. L., B. A. Colle, L. Delle Monache, M. J. Dvorak, J. K. Lundquist, B. H. Bailey, P. Beaucage,
+    M. J. Churchfield, A. C. Fitch, B. Kosovic, S. Lee, P. J. Moriarty, H. Simao, R. J. A. M. Stevens, D. Veron,
+    and J. Zack
+  year: 2013
+  journal: Bull. Amer. Meteor. Soc., 95, 515–519
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-13-00108.1
+  url: https://doi.org/10.1175/BAMS-D-13-00108.1
+  members:
+  - Anna Fitch
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - urban-coastal
+  campaigns: []
+  citation: 'Archer, C. L., B. A. Colle, L. Delle Monache, M. J. Dvorak, J. K. Lundquist, B. H. Bailey, P. Beaucage,
+    M. J. Churchfield, A. C. Fitch, B. Kosovic, S. Lee, P. J. Moriarty, H. Simao, R. J. A. M. Stevens, D. Veron,
+    and J. Zack, 2013: Meteorology for Coastal/Offshore Wind Energy in the United States: Recommendations and Research
+    Needs for the Next 10 Years. Bull. Amer. Meteor. Soc., 95, 515–519, https://doi.org/10.1175/BAMS-D-13-00108.1.'
+  cv_paragraph: 670
+- id: cv-671
+  title: The Effect of Wind-Turbine Wakes on Summertime US Midwest Atmospheric Wind Profiles as Observed with Ground-Based
+    Doppler Lidar
+  authors: Rhodes, M. E., and J. K. Lundquist
+  year: 2013
+  journal: Boundary-Layer Meteorology, 149, 85–103
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-013-9834-x
+  url: https://doi.org/10.1007/s10546-013-9834-x
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Michael Rhodes
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Rhodes, M. E., and J. K. Lundquist, 2013: The Effect of Wind-Turbine Wakes on Summertime US Midwest
+    Atmospheric Wind Profiles as Observed with Ground-Based Doppler Lidar. Boundary-Layer Meteorology, 149, 85–103,
+    https://doi.org/10.1007/s10546-013-9834-x.'
+  cv_paragraph: 671
+- id: cv-672
+  title: Impact of Low-Level Jets on the Nocturnal Urban Heat Island Intensity in Oklahoma City
+  authors: Hu, Xiao-Ming, P. M. Klein, M. Xue, J. K. Lundquist, F. Zhang, and Y. Qi
+  year: 2013
+  journal: J. Appl. Meteor. Climatol., 52, 1779–1802
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JAMC-D-12-0256.1
+  url: https://doi.org/10.1175/JAMC-D-12-0256.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Hu, Xiao-Ming, P. M. Klein, M. Xue, J. K. Lundquist, F. Zhang, and Y. Qi, 2013: Impact of Low-Level
+    Jets on the Nocturnal Urban Heat Island Intensity in Oklahoma City. J. Appl. Meteor. Climatol., 52, 1779–1802,
+    https://doi.org/10.1175/JAMC-D-12-0256.1.'
+  cv_paragraph: 672
+- id: cv-673
+  title: Using machine learning to predict wind turbine power output
+  authors: Clifton, A., L. Kilcher, J. K. Lundquist, and P. Fleming
+  year: 2013
+  journal: Environ. Res. Lett., 8, 024009
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1748-9326/8/2/024009
+  url: https://doi.org/10.1088/1748-9326/8/2/024009
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - scientific-ai
+  campaigns: []
+  citation: 'Clifton, A., L. Kilcher, J. K. Lundquist, and P. Fleming, 2013a: Using machine learning to predict
+    wind turbine power output. Environ. Res. Lett., 8, 024009, https://doi.org/10.1088/1748-9326/8/2/024009.'
+  cv_paragraph: 673
+- id: cv-674
+  title: Parameterization of Wind Farms in Climate Models
+  authors: Fitch, A. C., J. B. Olson, and J. K. Lundquist
+  year: 2013
+  journal: Journal of Climate, 26, 6439–6458
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JCLI-D-12-00376.1
+  url: https://doi.org/10.1175/JCLI-D-12-00376.1
+  members:
+  - Anna Fitch
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Fitch, A. C., J. B. Olson, and J. K. Lundquist, 2013: Parameterization of Wind Farms in Climate Models.
+    Journal of Climate, 26, 6439–6458, https://doi.org/10.1175/JCLI-D-12-00376.1.'
+  cv_paragraph: 674
+- id: cv-675
+  title: Lidar Investigation of Atmosphere Effect on a Wind Turbine Wake
+  authors: Smalikho, I. N., V. A. Banakh, Y. L. Pichugina, W. A. Brewer, R. M. Banta, J. K. Lundquist, and N. D.
+    Kelley
+  year: 2013
+  journal: Journal of Atmospheric and Oceanic Technology, 30, 2554–2570
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JTECH-D-12-00108.1
+  url: https://doi.org/10.1175/JTECH-D-12-00108.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Smalikho, I. N., V. A. Banakh, Y. L. Pichugina, W. A. Brewer, R. M. Banta, J. K. Lundquist, and N.
+    D. Kelley, 2013: Lidar Investigation of Atmosphere Effect on a Wind Turbine Wake. Journal of Atmospheric and
+    Oceanic Technology, 30, 2554–2570, https://doi.org/10.1175/JTECH-D-12-00108.1.'
+  cv_paragraph: 675
+- id: cv-676
+  title: Mesoscale Influences of Wind Farms throughout a Diurnal Cycle
+  authors: Fitch, A. C., J. K. Lundquist, and J. B. Olson
+  year: 2013
+  journal: Monthly Weather Review, 141, 2173–2198
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-12-00185.1
+  url: https://doi.org/10.1175/MWR-D-12-00185.1
+  members:
+  - Anna Fitch
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Fitch, A. C., J. K. Lundquist, and J. B. Olson, 2013a: Mesoscale Influences of Wind Farms throughout
+    a Diurnal Cycle. Monthly Weather Review, 141, 2173–2198, https://doi.org/10.1175/MWR-D-12-00185.1.'
+  cv_paragraph: 676
+- id: cv-677
+  title: Turbine Inflow Characterization at the National Wind Technology Center
+  authors: Clifton, A., S. Schreck, G. Scott, N. Kelley, and J. K. Lundquist
+  year: 2013
+  journal: J. Sol. Energy Eng, 135, 031017-031017–11
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1115/1.4024068
+  url: https://doi.org/10.1115/1.4024068
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Clifton, A., S. Schreck, G. Scott, N. Kelley, and J. K. Lundquist, 2013: Turbine Inflow Characterization
+    at the National Wind Technology Center. J. Sol. Energy Eng, 135, 031017-031017–11, https://doi.org/10.1115/1.4024068.'
+  cv_paragraph: 677
+- id: cv-678
+  title: 'Crop Wind Energy Experiment (CWEX): Observations of Surface-Layer, Boundary Layer, and Mesoscale Interactions
+    with a Wind Farm'
+  authors: Rajewski, D. A., E. S. Takle, J. K. Lundquist, S. Oncley, J. H. Prueger, T. W. Horst, M. E. Rhodes, R.
+    Pfeiffer, J. L. Hatfield, K. K. Spoth, and R. K. Doorenbos
+  year: 2013
+  journal: Bull. Amer. Meteor. Soc., 94, 655–672
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-11-00240.1
+  url: https://doi.org/10.1175/BAMS-D-11-00240.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Michael Rhodes
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns:
+  - CWEX
+  citation: 'Rajewski, D. A., E. S. Takle, J. K. Lundquist, S. Oncley, J. H. Prueger, T. W. Horst, M. E. Rhodes,
+    R. Pfeiffer, J. L. Hatfield, K. K. Spoth, and R. K. Doorenbos, 2013: Crop Wind Energy Experiment (CWEX): Observations
+    of Surface-Layer, Boundary Layer, and Mesoscale Interactions with a Wind Farm. Bull. Amer. Meteor. Soc., 94,
+    655–672, https://doi.org/10.1175/BAMS-D-11-00240.1.'
+  cv_paragraph: 678
+- id: cv-679
+  title: The modification of wind turbine performance by statistically distinct atmospheric regimes
+  authors: Vanderwende, B. and J. K. Lundquist
+  year: 2012
+  journal: Environmental Research Letters, 7, 034035
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1748-9326/7/3/034035
+  url: https://doi.org/10.1088/1748-9326/7/3/034035
+  members:
+  - Brian Vanderwende
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Vanderwende, B. and J. K. Lundquist, 2012: The modification of wind turbine performance by statistically
+    distinct atmospheric regimes. Environmental Research Letters, 7, 034035, https://doi.org/10.1088/1748-9326/7/3/034035.'
+  cv_paragraph: 679
+- id: cv-680
+  title: An Immersed Boundary Method Enabling Large-Eddy Simulations of Flow over Complex Terrain in the WRF Model
+  authors: Lundquist, K. A., F. K. Chow, and J. K. Lundquist
+  year: 2012
+  journal: Monthly Weather Review, 140, 3936–3955
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-11-00311.1
+  url: https://doi.org/10.1175/MWR-D-11-00311.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Lundquist, K. A., F. K. Chow, and J. K. Lundquist, 2012: An Immersed Boundary Method Enabling Large-Eddy
+    Simulations of Flow over Complex Terrain in the WRF Model. Monthly Weather Review, 140, 3936–3955, https://doi.org/10.1175/MWR-D-11-00311.1.'
+  cv_paragraph: 680
+- id: cv-681
+  title: Data Clustering Reveals Climate Impacts on Local Wind Phenomena
+  authors: Clifton, A. and J. K. Lundquist
+  year: 2012
+  journal: J. Appl. Meteor. Climatol., 51, 1547–1557
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JAMC-D-11-0227.1
+  url: https://doi.org/10.1175/JAMC-D-11-0227.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Clifton, A. and J. K. Lundquist, 2012: Data Clustering Reveals Climate Impacts on Local Wind Phenomena.
+    J. Appl. Meteor. Climatol., 51, 1547–1557, https://doi.org/10.1175/JAMC-D-11-0227.1.'
+  cv_paragraph: 681
+- id: cv-682
+  title: Local and Mesoscale Impacts of Wind Farms as Parameterized in a Mesoscale NWP Model
+  authors: Fitch, A. C., J. B. Olson, J. K. Lundquist, J. Dudhia, A. K. Gupta, J. Michalakes, and I. Barstad
+  year: 2012
+  journal: Monthly Weather Review, 140, 3017–3038
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/MWR-D-11-00352.1
+  url: https://doi.org/10.1175/MWR-D-11-00352.1
+  members:
+  - Anna Fitch
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Fitch, A. C., J. B. Olson, J. K. Lundquist, J. Dudhia, A. K. Gupta, J. Michalakes, and I. Barstad,
+    2012: Local and Mesoscale Impacts of Wind Farms as Parameterized in a Mesoscale NWP Model. Monthly Weather Review,
+    140, 3017–3038, https://doi.org/10.1175/MWR-D-11-00352.1.'
+  cv_paragraph: 682
+- id: cv-683
+  title: Performance of a Wind-Profiling Lidar in the Region of Wind Turbine Rotor Disks
+  authors: Aitken, M.L., M. E. Rhodes, and J. K. Lundquist
+  year: 2012
+  journal: J. Atmos. Oceanic Technol., 29, 347–355
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JTECH-D-11-00033.1
+  url: https://doi.org/10.1175/JTECH-D-11-00033.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Michael Rhodes
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Aitken, M.L., M. E. Rhodes, and J. K. Lundquist, 2012: Performance of a Wind-Profiling Lidar in the
+    Region of Wind Turbine Rotor Disks. J. Atmos. Oceanic Technol., 29, 347–355, https://doi.org/10.1175/JTECH-D-11-00033.1.'
+  cv_paragraph: 683
+- id: cv-684
+  title: 'Stability and turbulence in the atmospheric boundary layer: A comparison of remote sensing and tower observations'
+  authors: Friedrich, K., J. K. Lundquist, M. Aitken, E. A. Kalina, and R. F. Marshall
+  year: 2012
+  journal: Geophys. Res. Lett., 39, L03801
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1029/2011GL050413
+  url: https://doi.org/10.1029/2011GL050413
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Matt Aitken
+  - Robert Marshall
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Friedrich, K., J. K. Lundquist, M. Aitken, E. A. Kalina, and R. F. Marshall, 2012: Stability and turbulence
+    in the atmospheric boundary layer: A comparison of remote sensing and tower observations. Geophys. Res. Lett.,
+    39, L03801, https://doi.org/10.1029/2011GL050413.'
+  cv_paragraph: 684
+- id: cv-685
+  title: Atmospheric stability affects wind turbine power collection
+  authors: Wharton, S. and J. K. Lundquist
+  year: 2012
+  journal: Environmental Research Letters, 7, 014005
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1748-9326/7/1/014005
+  url: https://doi.org/10.1088/1748-9326/7/1/014005
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Wharton, S. and J. K. Lundquist, 2012: Atmospheric stability affects wind turbine power collection.
+    Environmental Research Letters, 7, 014005, https://doi.org/10.1088/1748-9326/7/1/014005.'
+  cv_paragraph: 685
+- id: cv-686
+  title: Assessing atmospheric stability and its impacts on rotor‐disk wind characteristics at an onshore wind farm
+  authors: Wharton, S. and J. K. Lundquist
+  year: 2012
+  journal: Wind Energy, 15, 525–546
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1002/we.483
+  url: https://doi.org/10.1002/we.483
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  - boundary-layer
+  campaigns: []
+  citation: 'Wharton, S. and J. K. Lundquist, 2012: Assessing atmospheric stability and its impacts on rotor‐disk
+    wind characteristics at an onshore wind farm. Wind Energy, 15, 525–546, https://doi.org/10.1002/we.483.'
+  cv_paragraph: 686
+- id: cv-794
+  title: Turbine Inflow Characterization at the National Wind Technology Center
+  authors: Clifton, A. J., S. Schreck, G. Scott, N. Kelly, and J. Lundquist
+  year: 2012
+  journal: NREL Conference Paper NREL/CP-5000-53525, available at
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: http://www.nrel.gov/docs/fy12osti/53525.pdf
+  members:
+  - Julie K. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Clifton, A. J., S. Schreck, G. Scott, N. Kelly, and J. Lundquist, 2012: Turbine Inflow Characterization
+    at the National Wind Technology Center. NREL Conference Paper NREL/CP-5000-53525, available at http://www.nrel.gov/docs/fy12osti/53525.pdf.'
+  cv_paragraph: 794
+- id: cv-687
+  title: Development of a Coupled Groundwater–Atmosphere Model
+  authors: Maxwell, R. M., J. K. Lundquist, J. D. Mirocha, S. G. Smith, C. S. Woodward, and A. F. B. Tompson
+  year: 2011
+  journal: Monthly Weather Review, 139, 96–116
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2010MWR3392.1
+  url: https://doi.org/10.1175/2010MWR3392.1
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Maxwell, R. M., J. K. Lundquist, J. D. Mirocha, S. G. Smith, C. S. Woodward, and A. F. B. Tompson,
+    2011: Development of a Coupled Groundwater–Atmosphere Model. Monthly Weather Review, 139, 96–116, https://doi.org/10.1175/2010MWR3392.1.'
+  cv_paragraph: 687
+- id: cv-795
+  title: Review of Wind Energy Forecasting Methods for Modeling Ramping Events
+  authors: Wharton, S., J. K. Lundquist, N. Marjanovic, J. L. Williams, M. Rhodes, T. K. Chow, R. Maxwell
+  year: 2011
+  journal: LLNL Technical Report LLNL-TR-476934, available at
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://e-reports-ext.llnl.gov/pdf/480829.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Michael Rhodes
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  - extreme-weather
+  campaigns: []
+  citation: Wharton, S., J. K. Lundquist, N. Marjanovic, J. L. Williams, M. Rhodes, T. K. Chow, R. Maxwell. 2011.
+    Review of Wind Energy Forecasting Methods for Modeling Ramping Events. LLNL Technical Report LLNL-TR-476934,
+    available at https://e-reports-ext.llnl.gov/pdf/480829.pdf.
+  cv_paragraph: 795
+- id: cv-688
+  title: Implementation of a Nonlinear Subfilter Turbulence Stress Model for Large-Eddy Simulation in the Advanced
+    Research WRF Model
+  authors: Mirocha, J. D., J. K. Lundquist, and B. Kosović
+  year: 2010
+  journal: Mon. Wea. Rev., 138, 4212–4228
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2010MWR3286.1
+  url: https://doi.org/10.1175/2010MWR3286.1
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mirocha, J. D., J. K. Lundquist, and B. Kosović, 2010: Implementation of a Nonlinear Subfilter Turbulence
+    Stress Model for Large-Eddy Simulation in the Advanced Research WRF Model. Mon. Wea. Rev., 138, 4212–4228, https://doi.org/10.1175/2010MWR3286.1.'
+  cv_paragraph: 688
+- id: cv-689
+  title: An Immersed Boundary Method for the Weather Research and Forecasting Model
+  authors: Lundquist, K. A., F. K. Chow, and J. K. Lundquist
+  year: 2010
+  journal: Monthly Weather Review, 138, 796–817
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2009MWR2990.1
+  url: https://doi.org/10.1175/2009MWR2990.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Lundquist, K. A., F. K. Chow, and J. K. Lundquist, 2010: An Immersed Boundary Method for the Weather
+    Research and Forecasting Model. Monthly Weather Review, 138, 796–817, https://doi.org/10.1175/2009MWR2990.1.'
+  cv_paragraph: 689
+- id: cv-796
+  title: Atmospheric Stability Impacts on Power Curves of Tall Wind Turbines – An Analysis of a West Coast North
+    American Wind Farm
+  authors: Wharton, S., J. K. Lundquist
+  year: 2010
+  journal: LLNL Technical Report LLNL-TR-424435, available at
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: https://e-reports-ext.llnl.gov/pdf/387609.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  - Sonia Wharton
+  themes:
+  - wind-energy
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Wharton, S., J. K. Lundquist, 2010: Atmospheric Stability Impacts on Power Curves of Tall Wind Turbines
+    – An Analysis of a West Coast North American Wind Farm. LLNL Technical Report LLNL-TR-424435, available at https://e-reports-ext.llnl.gov/pdf/387609.pdf
+    (first author post-doc)'
+  cv_paragraph: 796
+- id: cv-690
+  title: Research needs for wind resource characterization
+  authors: Shaw, W. J., J. K. Lundquist, and S. J. Schreck
+  year: 2009
+  journal: Bulletin of the American Meteorological Society, 90, 535–538
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2008BAMS2729.1
+  url: https://doi.org/10.1175/2008BAMS2729.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Shaw, W. J., J. K. Lundquist, and S. J. Schreck, 2009: Research needs for wind resource characterization.
+    Bulletin of the American Meteorological Society, 90, 535–538, https://doi.org/10.1175/2008BAMS2729.1.'
+  cv_paragraph: 690
+- id: cv-691
+  title: Importance of Using Observations of Mixing Depths in order to Avoid Large Prediction Errors by a Transport
+    and Dispersion Model
+  authors: White, J. M., J. F. Bowers, S. R. Hanna, and J. K. Lundquist
+  year: 2009
+  journal: Journal of Atmospheric and Oceanic Technology, 26, 22–32
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2008JTECHA1134.1
+  url: https://doi.org/10.1175/2008JTECHA1134.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'White, J. M., J. F. Bowers, S. R. Hanna, and J. K. Lundquist, 2009: Importance of Using Observations
+    of Mixing Depths in order to Avoid Large Prediction Errors by a Transport and Dispersion Model. Journal of Atmospheric
+    and Oceanic Technology, 26, 22–32, https://doi.org/10.1175/2008JTECHA1134.1.'
+  cv_paragraph: 691
+- id: cv-797
+  title: Modeling Wind Turbine Wakes
+  authors: Singer, M., J. K. Lundquist, and J. Cleve
+  year: 2009
+  journal: LLNL Technical Report LLNL-TR-416192
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Singer, M., J. K. Lundquist, and J. Cleve, 2009: Modeling Wind Turbine Wakes. LLNL Technical Report
+    LLNL-TR-416192.'
+  cv_paragraph: 797
+- id: cv-692
+  title: Bayesian Inference and Markov Chain Monte Carlo Sampling to Reconstruct a Contaminant Source on a Continental
+    Scale
+  authors: Delle Monache, L., J. K. Lundquist, B. Kosović, G. Johannesson, K. M. Dyer, R. D. Aines, F. K. Chow,
+    R. D. Belles, W. G. Hanley, S. C. Larsen, G. A. Loosmore, J. J. Nitao, G. A. Sugiyama, and P. J. Vogt
+  year: 2008
+  journal: Journal of Applied Meteorology and Climatology, 47, 2600–2613
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2008JAMC1766.1
+  url: https://doi.org/10.1175/2008JAMC1766.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Delle Monache, L., J. K. Lundquist, B. Kosović, G. Johannesson, K. M. Dyer, R. D. Aines, F. K. Chow,
+    R. D. Belles, W. G. Hanley, S. C. Larsen, G. A. Loosmore, J. J. Nitao, G. A. Sugiyama, and P. J. Vogt, 2008:
+    Bayesian Inference and Markov Chain Monte Carlo Sampling to Reconstruct a Contaminant Source on a Continental
+    Scale. Journal of Applied Meteorology and Climatology, 47, 2600–2613, https://doi.org/10.1175/2008JAMC1766.1.'
+  cv_paragraph: 692
+- id: cv-693
+  title: 'Parameterization of the Atmospheric Boundary Layer: A View from Just Above the Inversion'
+  authors: Teixeira, J., B. Stevens, C. S. Bretherton, R. Cederwall, S. A. Klein, J. K. Lundquist, J. D. Doyle,
+    J. C. Golaz, A. A. M. Holtslag, D. A. Randall, A. P. Siebesma, and P. M. M. Soares
+  year: 2008
+  journal: Bulletin of the American Meteorological Society, 89, 453–458
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-89-4-453
+  url: https://doi.org/10.1175/BAMS-89-4-453
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Teixeira, J., B. Stevens, C. S. Bretherton, R. Cederwall, S. A. Klein, J. K. Lundquist, J. D. Doyle,
+    J. C. Golaz, A. A. M. Holtslag, D. A. Randall, A. P. Siebesma, and P. M. M. Soares, 2008: Parameterization of
+    the Atmospheric Boundary Layer: A View from Just Above the Inversion. Bulletin of the American Meteorological
+    Society, 89, 453–458, https://doi.org/10.1175/BAMS-89-4-453.'
+  cv_paragraph: 693
+- id: cv-694
+  title: Interaction of Nocturnal Low-Level Jets with Urban Geometries as Seen in Joint Urban 2003 Data
+  authors: Lundquist, J. K. and J. D. Mirocha
+  year: 2008
+  journal: J. Appl. Meteor. Climatol., 47, 44–58
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/2007JAMC1581.1
+  url: https://doi.org/10.1175/2007JAMC1581.1
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  themes:
+  - boundary-layer
+  - urban-coastal
+  campaigns: []
+  citation: 'Lundquist, J. K. and J. D. Mirocha, 2008: Interaction of Nocturnal Low-Level Jets with Urban Geometries
+    as Seen in Joint Urban 2003 Data. J. Appl. Meteor. Climatol., 47, 44–58, https://doi.org/10.1175/2007JAMC1581.1.'
+  cv_paragraph: 694
+- id: cv-798
+  title: Description of new LES subfilter turbulence models implemented into WRF ARW V3.0.1 LLNL Technical Report
+    LLNL-TR-408080
+  authors: Mirocha, J. D., J. K. Lundquist, F. K. Chow, B. Kosovic
+  year: 2008
+  journal: ''
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Jeffrey Mirocha
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Mirocha, J. D., J. K. Lundquist, F. K. Chow, B. Kosovic, 2008: Description of new LES subfilter turbulence
+    models implemented into WRF ARW V3.0.1 LLNL Technical Report LLNL-TR-408080.'
+  cv_paragraph: 798
+- id: cv-799
+  title: Director’s Climate Initiative Wind Energy SMS Task – 2008 Report
+  authors: Lundquist, J. K
+  year: 2008
+  journal: LLNL Technical Report LLNL-TR-407754
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Lundquist, J. K., 2008: Director’s Climate Initiative Wind Energy SMS Task – 2008 Report. LLNL Technical
+    Report LLNL-TR-407754.'
+  cv_paragraph: 799
+- id: cv-800
+  title: 'DOE Workshop Report: Research Needs for Wind Resource Characterization'
+  authors: Schreck, S., J. K. Lundquist, W. Shaw
+  year: 2008
+  journal: NREL Technical Report NREL/TP-500-43521
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - wind-energy
+  campaigns: []
+  citation: 'Schreck, S., J. K. Lundquist, W. Shaw, 2008: DOE Workshop Report: Research Needs for Wind Resource
+    Characterization. NREL Technical Report NREL/TP-500-43521.'
+  cv_paragraph: 800
+- id: cv-695
+  title: Consequences of Urban Stability Conditions for Computational Fluid Dynamics Simulations of Urban Dispersion
+  authors: Lundquist, J.K. and S. T. Chan
+  year: 2007
+  journal: Journal of Applied Meteorology and Climatology, 46, 1080–1097
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/JAM2514.1
+  url: https://doi.org/10.1175/JAM2514.1
+  members:
+  - Julie K. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  - urban-coastal
+  campaigns: []
+  citation: 'Lundquist, J.K. and S. T. Chan, 2007: Consequences of Urban Stability Conditions for Computational
+    Fluid Dynamics Simulations of Urban Dispersion. Journal of Applied Meteorology and Climatology, 46, 1080–1097,
+    https://doi.org/10.1175/JAM2514.1.'
+  cv_paragraph: 695
+- id: cv-696
+  title: A study of the variation of urban mixed layer heights
+  authors: Simpson, M., S. Raman, J. K. Lundquist, and M. Leach
+  year: 2007
+  journal: Atmospheric Environment, 41, 6923–6930
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/j.atmosenv.2006.08.029
+  url: https://doi.org/10.1016/j.atmosenv.2006.08.029
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - urban-coastal
+  campaigns: []
+  citation: 'Simpson, M., S. Raman, J. K. Lundquist, and M. Leach, 2007: A study of the variation of urban mixed
+    layer heights. Atmospheric Environment, 41, 6923–6930, https://doi.org/10.1016/j.atmosenv.2006.08.029'
+  cv_paragraph: 696
+- id: cv-801
+  title: Dynamic Data-Driven Event Reconstruction for Atmospheric Releases
+  authors: Kosovic, B., Belles, R., Chow, F.K., Delle Monache, L., Dyer, K., Glascoe, L., Hanley, W., Johannesson,
+    G., Larsen, S., Loosmore, G., Lundquist, J.K., Nitao, J., Neuman, S., Mirin, A., Serban, R., Sugiyama, G., Aines,
+    R
+  year: 2007
+  journal: LLNL Technical report UCRL-TR-229417
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  themes:
+  - scientific-ai
+  campaigns: []
+  citation: 'Kosovic, B., Belles, R., Chow, F.K., Delle Monache, L., Dyer, K., Glascoe, L., Hanley, W., Johannesson,
+    G., Larsen, S., Loosmore, G., Lundquist, J.K., Nitao, J., Neuman, S., Mirin, A., Serban, R., Sugiyama, G., Aines,
+    R, 2007: Dynamic Data-Driven Event Reconstruction for Atmospheric Releases. LLNL Technical report UCRL-TR-229417.'
+  cv_paragraph: 801
+- id: cv-697
+  title: An Intercomparison of Large-Eddy Simulations of the Stable Boundary Layer
+  authors: Beare, R. J., M. K. MacVean, A. A. M. Holtslag, J. Cuxart, I. Esau, J. C. Golaz, M. A. Jimenez, M. Khairoutdinov,
+    B. Kosovic, D. Lewellen, T. S. Lund, J. K. Lundquist, A. McCabe, A. F. Moene, Y. Noh, S. Raasch, and P. Sullivan
+  year: 2006
+  journal: Boundary-Layer Meteorology, 118, 247–272
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1007/s10546-004-2820-6
+  url: https://doi.org/10.1007/s10546-004-2820-6
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Beare, R. J., M. K. MacVean, A. A. M. Holtslag, J. Cuxart, I. Esau, J. C. Golaz, M. A. Jimenez, M.
+    Khairoutdinov, B. Kosovic, D. Lewellen, T. S. Lund, J. K. Lundquist, A. McCabe, A. F. Moene, Y. Noh, S. Raasch,
+    and P. Sullivan, 2006: An Intercomparison of Large-Eddy Simulations of the Stable Boundary Layer. Boundary-Layer
+    Meteorology, 118, 247–272, https://doi.org/10.1007/s10546-004-2820-6.'
+  cv_paragraph: 697
+- id: cv-802
+  title: Evaluation of a Potential for Enhancing the Decision Support System of the Interagency Modeling and Atmospheric
+    Assessment Center with NASA Earth Science Research Results
+  authors: Blonski, S., J. Berglund, J. P. Spruce, D. Holland, R. McKellip, M. Jasinski, J. Borak, and J. K. Lundquist
+  year: 2006
+  journal: LLNL Technical report UCRL-TR-227657
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Blonski, S., J. Berglund, J. P. Spruce, D. Holland, R. McKellip, M. Jasinski, J. Borak, and J. K. Lundquist,
+    2006: Evaluation of a Potential for Enhancing the Decision Support System of the Interagency Modeling and Atmospheric
+    Assessment Center with NASA Earth Science Research Results. LLNL Technical report UCRL-TR-227657'
+  cv_paragraph: 802
+- id: cv-803
+  title: Synthetic Event Reconstruction Experiments for Defining Sensor Network Characteristics
+  authors: Lundquist, J. K., B. Kosovic, and R. Belles
+  year: 2005
+  journal: LLNL Technical report, UCRL-TR-217762
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: http://www.llnl.gov/tid/lof/documents/pdf/328798.pdf
+  members:
+  - Julie K. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Lundquist, J. K., B. Kosovic, and R. Belles, 2005: Synthetic Event Reconstruction Experiments for Defining
+    Sensor Network Characteristics. LLNL Technical report, UCRL-TR-217762 http://www.llnl.gov/tid/lof/documents/pdf/328798.pdf'
+  cv_paragraph: 803
+- id: cv-698
+  title: Surface layer turbulence measurements during a frontal passage
+  authors: Piper, M. and J. K. Lundquist
+  year: 2004
+  journal: Journal of the Atmospheric Sciences, 61, 1768–1780
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: https://journals.ametsoc.org/view/journals/atsc/61/14/1520-0469_2004_061_1768_sltmda_2.0.co_2.xml
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Piper, M. and J. K. Lundquist, 2004: Surface layer turbulence measurements during a frontal passage.
+    Journal of the Atmospheric Sciences, 61, 1768–1780, https://journals.ametsoc.org/view/journals/atsc/61/14/1520-0469_2004_061_1768_sltmda_2.0.co_2.xml'
+  cv_paragraph: 698
+- id: cv-699
+  title: Intermittent and Elliptical Inertial Oscillations in the Atmospheric Boundary Layer
+  authors: Lundquist, J. K
+  year: 2003
+  journal: Journal of the Atmospheric Sciences, 60, 2661–2673
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/1520-0469(2003)060<2661:IAEIOI>2.0.CO;2
+  url: https://doi.org/10.1175/1520-0469(2003)060<2661:IAEIOI>2.0.CO;2
+  members:
+  - Julie K. Lundquist
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Lundquist, J. K., 2003: Intermittent and Elliptical Inertial Oscillations in the Atmospheric Boundary
+    Layer. Journal of the Atmospheric Sciences, 60, 2661–2673, https://doi.org/10.1175/1520-0469(2003)060<2661:IAEIOI>2.0.CO;2.'
+  cv_paragraph: 699
+- id: cv-804
+  title: A Parameterization of Intermittent Turbulence in the Stable Boundary Layer
+  authors: Nitao, E.L., J. K. Lundquist, and G. A. Loosmore
+  year: 2003
+  journal: LLNL Technical report UCRL-LR-155053
+  type: Technical report
+  status: Published (CV)
+  doi: ''
+  url: http://www.llnl.gov/tid/lof/documents/pdf/243506.pdf
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  - multiscale-modeling
+  campaigns: []
+  citation: 'Nitao, E.L., J. K. Lundquist, and G. A. Loosmore, 2003: A Parameterization of Intermittent Turbulence
+    in the Stable Boundary Layer. LLNL Technical report UCRL-LR-155053. http://www.llnl.gov/tid/lof/documents/pdf/243506.pdf
+    (student first author)'
+  cv_paragraph: 804
+- id: cv-700
+  title: 'CASES-99: A Comprehensive Investigation of the Stable Nocturnal Boundary Layer'
+  authors: Poulos, G. S., W. Blumen, D. C. Fritts, J. K. Lundquist, J. Sun, S. P. Burns, C. Nappo, R. Banta, R.
+    Newsom, J. Cuxart, E. Terradellas, B. Balsley, and M. Jensen
+  year: 2002
+  journal: Bull. Amer. Meteor. Soc., 83, 555–581
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/1520-0477(2002)083<0555:CACIOT>2.3.CO;2
+  url: https://doi.org/10.1175/1520-0477(2002)083<0555:CACIOT>2.3.CO;2
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  campaigns:
+  - CASES-99
+  citation: 'Poulos, G. S., W. Blumen, D. C. Fritts, J. K. Lundquist, J. Sun, S. P. Burns, C. Nappo, R. Banta, R.
+    Newsom, J. Cuxart, E. Terradellas, B. Balsley, and M. Jensen, 2002: CASES-99: A Comprehensive Investigation
+    of the Stable Nocturnal Boundary Layer. Bull. Amer. Meteor. Soc., 83, 555–581, https://doi.org/10.1175/1520-0477(2002)083<0555:CACIOT>2.3.CO;2.'
+  cv_paragraph: 700
+- id: cv-701
+  title: Nocturnal low-level jet characteristics over Kansas during CASES-99
+  authors: Banta, R. M., R. K. Newsom, J. K. Lundquist, Y. L. Pichugina, R. L. Coulter, and L. Mahrt
+  year: 2002
+  journal: Boundary-Layer Meteorology, 105, 221–252
+  type: Journal article
+  status: Published (CV)
+  doi: ''
+  url: ''
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  campaigns:
+  - CASES-99
+  citation: 'Banta, R. M., R. K. Newsom, J. K. Lundquist, Y. L. Pichugina, R. L. Coulter, and L. Mahrt, 2002: Nocturnal
+    low-level jet characteristics over Kansas during CASES-99. Boundary-Layer Meteorology, 105, 221–252.'
+  cv_paragraph: 701
+- id: cv-702
+  title: Spin-up and spin-down in rotating fluid exhibiting inertial oscillations and frontogenesis
+  authors: Blumen, W., and J. K. Lundquist
+  year: 2001
+  journal: Dynamics of Atmospheres and Oceans, 33, 219–237
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1016/S0377-0265(00)00062-2
+  url: https://doi.org/10.1016/S0377-0265(00)00062-2
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - boundary-layer
+  campaigns: []
+  citation: 'Blumen, W., and J. K. Lundquist, 2001: Spin-up and spin-down in rotating fluid exhibiting inertial
+    oscillations and frontogenesis. Dynamics of Atmospheres and Oceans, 33, 219–237, https://doi.org/10.1016/S0377-0265(00)00062-2.'
+  cv_paragraph: 702
+- id: cv-703
+  title: 'Land–Atmosphere Interaction Research, Early Results, and Opportunities in the Walnut River Watershed in
+    Southeast Kansas: CASES and ABLE'
+  authors: LeMone, M. A., R. L. Grossman, R. L. Coulter, M. L. Wesley, G. E. Klazura, G. S. Poulos, W. Blumen, J.
+    K. Lundquist, R. H. Cuenca, S. F. Kelly, E. A. Brandes, S. P. Oncley, R. T. McMillen, and B. B. Hicks
+  year: 2000
+  journal: Bulletin of the American Meteorological Society, 81, 757–780
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/1520-0477(2000)081<0757:LIRERA>2.3.CO;2
+  url: https://doi.org/10.1175/1520-0477(2000)081<0757:LIRERA>2.3.CO;2
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes:
+  - urban-coastal
+  campaigns: []
+  citation: 'LeMone, M. A., R. L. Grossman, R. L. Coulter, M. L. Wesley, G. E. Klazura, G. S. Poulos, W. Blumen,
+    J. K. Lundquist, R. H. Cuenca, S. F. Kelly, E. A. Brandes, S. P. Oncley, R. T. McMillen, and B. B. Hicks, 2000:
+    Land–Atmosphere Interaction Research, Early Results, and Opportunities in the Walnut River Watershed in Southeast
+    Kansas: CASES and ABLE. Bulletin of the American Meteorological Society, 81, 757–780, https://doi.org/10.1175/1520-0477(2000)081<0757:LIRERA>2.3.CO;2.'
+  cv_paragraph: 703
+- id: cv-562
+  title: Access and Capabilities
+  authors: Geerts, B., B. Baeuerle, M. Diao, R. Delgado, A. G. Hallar, J. K. Lundquist, J. Mak, D. D. Turner, P.
+    Veres, J. Vivekanandan, Recommendations for the NSF Facilities for Atmospheric Research and Education (FARE)
+  year: null
+  journal: Bulletin of the American Meteorological Society 106, E1077–E1086
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1175/BAMS-D-24-0125.1
+  url: https://doi.org/10.1175/BAMS-D-24-0125.1
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Geerts, B., B. Baeuerle, M. Diao, R. Delgado, A. G. Hallar, J. K. Lundquist, J. Mak, D. D. Turner,
+    P. Veres, J. Vivekanandan, Recommendations for the NSF Facilities for Atmospheric Research and Education (FARE):
+    Access and Capabilities, Bulletin of the American Meteorological Society 106, E1077–E1086, https://doi.org/10.1175/BAMS-D-24-0125.1.'
+  cv_paragraph: 562
+- id: cv-630
+  title: Siedersleben, S. K., A. Platis
+  authors: ''
+  year: null
+  journal: J. K. Lundquist, A. Lampert, K. Bärfuss, B. Canadillas, B. Djath, J. Schulz-Stellenfleth, T. Neumann,
+    J. Bange, and S. Emeis Evaluation of a Wind Farm Parametrization for Mesoscale Atmospheric Flow Models with
+    Aircraft Measurements. Meteorologische Zeitschrift, 27, 401–415
+  type: Journal article
+  status: Published (CV)
+  doi: https://doi.org/10.1127/metz/2018/0900
+  url: https://doi.org/10.1127/metz/2018/0900
+  members: []
+  themes: []
+  campaigns: []
+  citation: Siedersleben, S. K., A. Platis, J. K. Lundquist, A. Lampert, K. Bärfuss, B. Canadillas, B. Djath, J.
+    Schulz-Stellenfleth, T. Neumann, J. Bange, and S. Emeis Evaluation of a Wind Farm Parametrization for Mesoscale
+    Atmospheric Flow Models with Aircraft Measurements. Meteorologische Zeitschrift, 27, 401–415, https://doi.org/10.1127/metz/2018/0900.
+  cv_paragraph: 630
+- id: cv-757
+  title: Conference Series, 2767, 092101
+  authors: Vöhringer, A. L., J. Gottschall, B. D. Hirth, L.-Y. Hung, J. K. Lundquist, J. Schneemann, J. L. Schroeder,
+    F. Theuer, and M. Kühn, Comparison of horizontal wind speed and direction measurements from dual-Doppler Radar
+    and profiling Lidars, Journal of Physics
+  year: null
+  journal: ''
+  type: Conference paper
+  status: Published (CV)
+  doi: https://doi.org/10.1088/1742-6596/2767/9/092101
+  url: https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092101
+  members:
+  - Julie K. Lundquist
+  - Katherine A. Lundquist
+  themes: []
+  campaigns: []
+  citation: 'Vöhringer, A. L., J. Gottschall, B. D. Hirth, L.-Y. Hung, J. K. Lundquist, J. Schneemann, J. L. Schroeder,
+    F. Theuer, and M. Kühn, Comparison of horizontal wind speed and direction measurements from dual-Doppler Radar
+    and profiling Lidars, Journal of Physics: Conference Series, 2767, 092101, https://iopscience.iop.org/article/10.1088/1742-6596/2767/9/092101'
+  cv_paragraph: 757
