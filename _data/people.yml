@@ -1,2 +1,255 @@
+# Roster adapted from https://lundquist.engineering.jhu.edu/team-layout-one/
+# Destinations are historical listings, not verified current employment.
 - name: Julie K. Lundquist
+  group: pi
   position: Bloomberg Distinguished Professor of Atmospheric Science and Wind Energy
+  bio: Atmospheric boundary-layer observations and modeling, with emphasis on atmosphere–wind
+    energy interactions. Joint appointments in Mechanical Engineering and Earth and
+    Planetary Sciences; core faculty in ROSEI.
+  email: julie.lundquist@jhu.edu
+  photo: assets/images/people/lidar.webp
+- name: William Radünz
+  group: postdoc
+  position: Postdoctoral Researcher
+  bio: Offshore wind-farm parameterizations, stable boundary layers and multiscale
+    LES.
+  education: PhD, Mechanical Engineering, Federal University of Santa Catarina
+- name: Amelia Adcroft
+  group: graduate
+  position: PhD student, Earth and Planetary Sciences, JHU
+  bio: Numerical atmospheric simulations of offshore wind farms.
+  education: MPhys, University of Oxford
+  email: aadcrof1@jh.edu
+  website: https://scholar.google.com/citations?user=gspsBfYAAAAJ&hl=en
+- name: Martin Beshara
+  group: graduate
+  position: PhD student, Mechanical Engineering, JHU
+  bio: Hurricane WRF-LES simulations and observational evaluation.
+  education: BS, Mechanical Engineering, UC Berkeley
+  email: mbeshar2@jhu.edu
+- name: Muna Hafsah
+  group: graduate
+  position: PhD student, Climatology, University of Delaware
+  bio: WRF boundary-layer scheme sensitivity for offshore low-level jets; co-advised
+    by Dana Veron.
+  email: mhafsah@udel.edu
+- name: Andrew Kumler
+  group: graduate
+  position: PhD student, Atmospheric and Oceanic Sciences
+  bio: Wind and solar resource forecasting, ensembles and climate impacts on wind
+    resources.
+  email: andrew.kumler@colorado.edu
+- name: Adrien Tirouvanziam
+  group: graduate
+  position: PhD student, Earth and Planetary Sciences, JHU
+  bio: Boundary-layer physics and atmosphere–surface interactions using WFIP3 and
+    AWAKEN observations.
+  education: BS, Environmental Engineering, Georgia Tech
+- name: Yuan Gao
+  group: graduate
+  position: MS student, Geography and Environmental Engineering, JHU
+  bio: GIS-based assessment of onshore wind potential on Maryland’s Eastern Shore.
+- name: Mirabel Luo
+  group: undergraduate
+  position: Undergraduate researcher, Computer Engineering, JHU
+  bio: Doppler lidar analysis of coastal gradients in wind shear and veer.
+  email: mluo12@jh.edu
+- name: Nathan Agarwal
+  group: phd
+  position: PhD alum
+  bio: Offshore wind-turbine flow modeling and LES.
+  year: 2026
+- name: Matt Aitken
+  group: phd
+  position: PhD alum
+  bio: Lidar and LES of turbine wakes.
+  year: 2014
+  destination: Croatan Institute
+- name: Nicola Bodini
+  group: phd
+  position: PhD alum
+  bio: Lidar turbulence dissipation and machine learning.
+  year: 2019
+  destination: NREL
+- name: Joseph Cheuk-Yi Lee
+  group: phd
+  position: PhD alum
+  bio: Boundary-layer transitions, wakes and wind resource variability.
+  year: 2018
+  destination: PNNL
+- name: Laura Mazzaro
+  group: phd
+  position: PhD alum
+  bio: Mesoscale–LES coupling and turbulence initialization.
+  year: 2019
+  destination: Descartes Labs
+- name: Stephanie Redfern
+  group: phd
+  position: PhD alum
+  bio: Wind-farm parameterizations and wildfire modeling.
+  year: 2021
+  destination: NREL
+- name: Rachel Robey
+  group: phd
+  position: PhD alum
+  bio: Virtual lidar and complex-terrain LES.
+  year: 2024
+- name: Dave Rosencrans
+  group: phd
+  position: PhD alum
+  bio: Offshore wind resources, wakes and super-resolution modeling.
+- name: Alex Rybchuk
+  group: phd
+  position: PhD alum
+  bio: Atmospheric impacts of energy infrastructure and emissions.
+  destination: NREL
+- name: Miguel Sanchez Gomez
+  group: phd
+  position: PhD alum
+  bio: Wind veer, blockage and hurricane boundary layers.
+  year: 2023
+  destination: NREL
+- name: Clara St. Martin
+  group: phd
+  position: PhD alum
+  bio: Wind power variability and atmospheric stability.
+  year: 2017
+  destination: Enel
+- name: Jessica Tomaszewski
+  group: phd
+  position: PhD alum
+  bio: Wind-farm wakes and weather interactions.
+  year: 2020
+  destination: REsurety
+- name: Brian Vanderwende
+  group: phd
+  position: PhD alum
+  bio: Low-level jets and wind-farm parameterizations.
+  year: 2015
+  destination: NCAR
+- name: Rochelle Worsnop
+  group: phd
+  position: PhD alum
+  bio: Hurricane turbulence and wind-energy ramp forecasts.
+  year: 2018
+  destination: NOAA/CIRES
+- name: Serena Lipari
+  group: ms
+  position: MS alum
+  bio: Downslope windstorms and tropical cyclone risk.
+  year: 2023
+  destination: PNNL
+- name: Andrew Metz
+  group: ms
+  position: MS alum
+  bio: Wildfire smoke and renewable resource analysis.
+  year: 2022
+- name: Michael Rhodes
+  group: ms
+  position: MS alum
+  bio: Lidar observations of turbine wakes.
+  destination: RECUV, CU Boulder
+- name: Joey Taylor
+  group: ms
+  position: MS alum
+  bio: Wildfire spread and lofted embers.
+  year: 2023
+  destination: CIRES/NOAA
+- name: Valeria Vasquez-Barros
+  group: ms
+  position: MS alum
+  bio: Offshore rotor-layer stability and wake impacts.
+  year: 2026
+  destination: GE Vernova
+- name: Blanca Hernandez Ramirez
+  group: reu
+  position: REU alum
+  bio: LAPSE-RATE turbulence dissipation.
+- name: Adrian Garza
+  group: reu
+  position: REU alum
+  bio: Complex-terrain turbulence profiles.
+- name: Kristian Posada
+  group: reu
+  position: REU alum
+  bio: Offshore wind impacts on surface temperatures and heat flux.
+- name: Sarah Womantree
+  group: reu
+  position: REU alum
+  bio: Slope flows in LAPSE-RATE.
+- name: James Bell
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Mountain waves in WFIP2.
+- name: Sean Butters
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: WRF and ERA5 wind-resource evaluation.
+  destination: JLL
+- name: Kelley Hestmark
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: TWICS lidar observations.
+  destination: Alder Fuels
+- name: Jay Kong
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Martian surface winds and machine learning.
+  destination: Georgia Tech PhD program
+- name: Hannah Livingston
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Offshore wind power and macrogrids.
+  destination: US federal government
+- name: Patrick Murphy
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Lidar wake observations and field campaigns.
+  destination: University of Washington PhD program
+- name: Anne Nguyen
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Kelvin–Helmholtz instability and turbines.
+- name: Daniel Pollak
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Sodar evaluation and offshore wind simulations.
+  destination: REsurety
+- name: Vincent Pronk
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: WRF evaluation at Southern Great Plains.
+  destination: STRIVE Prep
+- name: Daphne Quint
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Offshore wind farms and low-level jets.
+- name: Eva Ramm
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Lightning near wind turbines.
+- name: Jiwan Rana
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Atmospheric data analysis and visualization.
+- name: Madison Shogrin
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Boundary-layer water vapor validation.
+  destination: Colorado State University
+- name: Max Silver
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Changing fire weather in Colorado.
+- name: Jacob Anthony Silverstein
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: Lidar wake characterization and wake steering.
+- name: Robert Menke
+  group: visitor
+  position: Former visitor
+  bio: Complex-terrain flow and wakes during Perdigão (2018).
+- name: Philipp Gasch
+  group: visitor
+  position: Former visitor
+  bio: Airborne lidar simulation and uncertainty (2018).
