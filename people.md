@@ -6,7 +6,7 @@ title: People
 <h1>People</h1>
 <p>Meet the researchers and alumni of the Lundquist Research Group.</p>
 <figure class="team-photo">
-  <img src="{{ '/assets/images/people/group-april-2025.webp' | relative_url }}"
+  <img src="{{ '/assets/images/people/group-april-2025.jpg' | relative_url }}"
        alt="Members of the Lundquist Research Group gathered outdoors">
   <figcaption>
     Lundquist Research Group, April 2025.
@@ -126,7 +126,7 @@ title: People
 </figure>
 
 <figure>
-  <img src="{{ '/assets/images/people/ARROWSEAMay2025evening.webp' | relative_url }}"
+  <img src="{{ '/assets/images/people/ARROWSEAMay2025evening.jpg' | relative_url }}"
        alt="Group members at ARROW-SEA 2025"
        loading="lazy">
   <figcaption>
