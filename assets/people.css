@@ -1,1 +1,27 @@
 .team-photo{margin:0 0 24px}.team-photo img{width:100%;max-height:540px;object-fit:contain;background:#edf5fa;border-radius:6px}.team-photo figcaption,.community-grid figcaption{font-size:14px;color:#536579}.people-grid,.alumni-grid,.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}.person-card,.alum-card{border:1px solid #dce6ee;border-radius:6px;padding:20px;background:#f7fafc}.person-card h4,.alum-card h4{color:#002d72;font-size:19px;margin:0 0 6px}.person-card p,.alum-card p{margin:8px 0;font-size:15px}.person-role{font-weight:600}.person-card img{width:100%;max-height:350px;object-fit:contain}.alum-card h4 span,.destination{color:#536579;font-weight:400}.community-grid figure{margin:0}.community-grid img{width:100%;height:300px;object-fit:contain;background:#edf5fa}h3{margin-top:28px}
+
+/* Researcher profiles v0.3.1 */
+.people-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.people-grid.featured-grid{grid-template-columns:minmax(0,1fr)}
+.person-card{min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.person-card.featured-person{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;align-items:start}
+.person-portrait{width:100%;max-width:220px;aspect-ratio:1/1;margin:0 auto 16px;background:#e6eef5;border-radius:6px;overflow:hidden}
+.person-card .person-portrait img{display:block;width:100%;height:100%;max-height:none;object-fit:contain}
+.featured-person .person-portrait{margin:0}
+.portrait-placeholder{height:100%;display:grid;place-items:center;color:#8da3b7}
+.person-details{min-width:0}
+.featured-person h4{font-size:23px}
+.person-education{color:#536579}
+.person-links a{font-weight:500}
+.person-research{border-top:1px solid #dce6ee;margin-top:16px;padding-top:12px}
+.person-research h5{font-size:15px;color:#002d72;margin:0 0 10px}
+.research-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.person-card:not(.featured-person) .research-gallery{grid-template-columns:minmax(0,1fr)}
+.research-gallery figure{margin:0;min-width:0}
+.research-gallery a{display:inline-block;max-width:100%}
+.research-gallery figure>a{display:block}
+.person-card .research-gallery img{display:block;width:100%;height:180px;max-height:none;object-fit:contain;background:white;border:1px solid #dce6ee;border-radius:4px;box-sizing:border-box}
+.research-gallery figcaption{font-size:13px;line-height:1.45;color:#536579;margin-top:6px}
+.research-gallery figcaption a{display:inline}
+@media(max-width:850px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.people-grid{grid-template-columns:minmax(0,1fr)}.person-card.featured-person{grid-template-columns:minmax(0,1fr);gap:16px}.featured-person .person-portrait{margin:0 auto}.research-gallery{grid-template-columns:minmax(0,1fr)}}

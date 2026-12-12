@@ -14,15 +14,34 @@ title: People
 {% assign members = site.data.people | where: 'group', group %}
 {% if members.size > 0 %}
 <h3>{{ labels[forloop.index0] }}</h3>
-<div class="people-grid">
+{% assign featured = false %}
+{% if group == 'pi' or group == 'scientist' or group == 'postdoc' %}{% assign featured = true %}{% endif %}
+<div class="people-grid{% if featured %} featured-grid{% endif %}">
 {% for person in members %}
-<article class="person-card">
-{% if person.photo %}<img src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}" loading="lazy">{% endif %}
+<article class="person-card{% if featured %} featured-person{% endif %}" id="{{ person.name | slugify }}">
+<div class="person-portrait">
+{% if person.photo and person.photo != '' %}
+<img src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}" loading="lazy">
+{% else %}
+<div class="portrait-placeholder" role="img" aria-label="No portrait available"><svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true"><circle cx="40" cy="26" r="14" fill="currentColor"/><path d="M12 72c0-36 56-36 56 0z" fill="currentColor"/></svg></div>
+{% endif %}
+</div>
+<div class="person-details">
 <h4>{{ person.name | escape }}</h4><p class="person-role">{{ person.position | escape }}</p>
-{% if person.education %}<p>{{ person.education | escape }}</p>{% endif %}
+{% if person.education %}<p class="person-education">{{ person.education | escape }}</p>{% endif %}
 <p>{{ person.bio | escape }}</p>
-{% if person.email %}<a href="mailto:{{ person.email }}">Email</a>{% endif %}
-{% if person.website %} · <a href="{{ person.website }}">Research profile</a>{% endif %}
+{% if person.email or person.website %}<p class="person-links">{% if person.email %}<a href="mailto:{{ person.email | escape }}">Email</a>{% endif %}{% if person.email and person.website %} · {% endif %}{% if person.website %}<a href="{{ person.website | escape }}">Research profile</a>{% endif %}</p>{% endif %}
+{% if person.research_images and person.research_images.size > 0 %}
+<div class="person-research"><h5>Research highlights</h5><div class="research-gallery">
+{% for figure in person.research_images %}
+{% if figure.image and figure.image != '' %}
+<figure><a href="{{ figure.image | relative_url }}" aria-label="View full-size image: {{ figure.caption | default: person.name | escape }}"><img src="{{ figure.image | relative_url }}" alt="{{ figure.alt | default: figure.caption | default: person.name | escape }}" loading="lazy"></a>
+{% if figure.caption or figure.link %}<figcaption>{{ figure.caption | escape }}{% if figure.link %} <a href="{{ figure.link | escape }}">Related research</a>{% endif %}</figcaption>{% endif %}</figure>
+{% endif %}
+{% endfor %}
+</div></div>
+{% endif %}
+</div>
 </article>
 {% endfor %}
 </div>
@@ -38,7 +57,10 @@ title: People
 <h3>{{ labels[forloop.index0] }}</h3>
 <div class="alumni-grid">
 {% for person in members %}
-<article class="alum-card"><h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}</article>
+{% assign current_match = false %}
+{% assign same_name = site.data.people | where: 'name', person.name %}
+{% for member in same_name %}{% if member.group == 'pi' or member.group == 'scientist' or member.group == 'postdoc' or member.group == 'graduate' or member.group == 'undergraduate' %}{% assign current_match = member %}{% endif %}{% endfor %}
+<article class="alum-card"><h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
 {% endfor %}
 </div>
 {% endif %}

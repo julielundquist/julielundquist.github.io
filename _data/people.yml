@@ -1,3 +1,10 @@
+# Optional research gallery (add under any current member, at the same indentation as photo):
+#   research_images:
+#     - image: assets/images/research/example.webp
+#       caption: Describe the scientific result
+#       alt: Optional more detailed accessible image description
+#       link: https://doi.org/your-paper-doi
+# Omit unused fields; an empty research_images list displays nothing.
 # Roster adapted from https://lundquist.engineering.jhu.edu/team-layout-one/
 # Destinations are historical listings, not verified current employment.
 - name: Julie K. Lundquist
@@ -16,6 +23,7 @@
     atmospheric modeling.
   website: https://miguel-sg-2.github.io/
   photo: assets/images/people/MSG.jpg
+  research_images: []
 - name: William Radünz
   group: postdoc
   position: Postdoctoral Researcher
@@ -23,6 +31,7 @@
     LES.
   education: PhD, Mechanical Engineering, Federal University of Santa Catarina
   photo: assets/images/people/william-300x261.webp
+  research_images: []
 - name: Amelia Adcroft
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
