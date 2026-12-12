@@ -1,0 +1,14 @@
+- name: Home
+  url: /
+- name: Research
+  url: /research.html
+- name: People
+  url: /people.html
+- name: Publications
+  url: /publications.html
+- name: Teaching
+  url: /teaching.html
+- name: News
+  url: /news.html
+- name: Join us
+  url: /join.html
