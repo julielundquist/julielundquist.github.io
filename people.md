@@ -60,13 +60,37 @@ title: People
 {% assign current_match = false %}
 {% assign same_name = site.data.people | where: 'name', person.name %}
 {% for member in same_name %}{% if member.group == 'pi' or member.group == 'scientist' or member.group == 'postdoc' or member.group == 'graduate' or member.group == 'undergraduate' %}{% assign current_match = member %}{% endif %}{% endfor %}
-<article class="alum-card"><h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
+<article class="alum-card">
+<div class="alum-portrait">
+{% if person.photo and person.photo != '' %}
+<img src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}" loading="lazy">
+{% else %}
+<div class="portrait-placeholder" role="img" aria-label="No portrait available"><svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true"><circle cx="40" cy="26" r="14" fill="currentColor"/><path d="M12 72c0-36 56-36 56 0z" fill="currentColor"/></svg></div>
+{% endif %}
+</div>
+<h4>{{ person.name | escape }}{% if person.year %} <span>({{ person.year }})</span>{% endif %}</h4><p>{{ person.bio | escape }}</p>{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}{% if current_match %}<p><a href="#{{ current_match.name | slugify }}">Current group profile</a></p>{% endif %}</article>
 {% endfor %}
 </div>
 {% endif %}
 {% endfor %}
 <h2 id="visitors">Former visitors</h2>
 {% assign visitors = site.data.people | where: 'group', 'visitor' %}
-{% for person in visitors %}<p><strong>{{ person.name | escape }}</strong> — {{ person.bio | escape }}</p>{% endfor %}
+<div class="alumni-grid">
+{% for person in visitors %}
+<article class="alum-card">
+<div class="alum-portrait">
+{% if person.photo and person.photo != '' %}
+<img src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}" loading="lazy">
+{% else %}
+<div class="portrait-placeholder" role="img" aria-label="No portrait available"><svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true"><circle cx="40" cy="26" r="14" fill="currentColor"/><path d="M12 72c0-36 56-36 56 0z" fill="currentColor"/></svg></div>
+{% endif %}
+</div>
+<h4>{{ person.name | escape }}</h4>
+{% if person.bio %}<p>{{ person.bio | escape }}</p>{% endif %}
+{% if person.destination %}<p class="destination">Previously listed destination: {{ person.destination | escape }}</p>{% endif %}
+{% if person.website %}<p><a href="{{ person.website | escape }}">Research profile</a></p>{% endif %}
+</article>
+{% endfor %}
+</div>
 <h2>Research community</h2>
 <div class="community-grid"><figure><img src="{{ '/assets/images/people/torque.webp' | relative_url }}" alt="Conference attendees at TORQUE 2026" loading="lazy"><figcaption>TORQUE 2026, Bruges</figcaption></figure><figure><img src="{{ '/assets/images/people/oldenburg.webp' | relative_url }}" alt="Visit to the WindLab at Oldenburg" loading="lazy"><figcaption>Visiting WindLab, University of Oldenburg</figcaption></figure></div>

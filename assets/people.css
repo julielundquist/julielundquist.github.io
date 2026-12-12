@@ -25,3 +25,12 @@
 .research-gallery figcaption a{display:inline}
 @media(max-width:850px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.people-grid{grid-template-columns:minmax(0,1fr)}.person-card.featured-person{grid-template-columns:minmax(0,1fr);gap:16px}.featured-person .person-portrait{margin:0 auto}.research-gallery{grid-template-columns:minmax(0,1fr)}}
+
+/* Alumni and visitor portraits — compact, uncropped, consistent tiles */
+.alumni-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+.alum-card{min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.alum-portrait{width:100%;max-width:150px;aspect-ratio:1/1;margin:0 auto 14px;background:#e6eef5;border-radius:6px;overflow:hidden}
+.alum-portrait img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:1000px){.alumni-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:750px){.alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.alumni-grid{grid-template-columns:minmax(0,1fr)}}
