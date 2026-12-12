@@ -127,7 +127,7 @@
   bio: Wind-farm parameterizations and wildfire modeling.
   year: 2021
   destination: NREL
-  photo: assets/images/people/StephanieCropped.jpg
+  photo: assets/images/people/StephanieCropped.png
 - name: Rachel Robey
   group: phd
   position: PhD alum
@@ -188,14 +188,17 @@
   group: phd
   position: Co-supervised PhD researcher
   bio: Co-supervised PhD research at UC Berkeley / LLNL, 2008–2010.
+  photo: assets/images/people/katielundquistllnl.jpeg
 - name: Anna Fitch
   group: phd
   position: Co-supervised PhD researcher
   bio: Co-supervised PhD research at University of Bergen, 2010–2012.
+  photo: assets/images/people/fitch.jpg
 - name: Nicholas Luchetti
   group: phd
   position: Co-supervised PhD researcher
   bio: Co-supervised PhD research at CU Boulder, 2018–2020.
+  photo: assets/images/people/nickluchetti.jpeg
 - name: Serena Lipari
   group: ms
   position: MS alum
@@ -222,14 +225,14 @@
   bio: Wildfire spread and lofted embers.
   year: 2023
   destination: CIRES/NOAA
-  photo: assets/images/people/martin-300x300.jpg
+  photo: assets/images/people/Joey.jpg
 - name: Valeria Vasquez-Barros
   group: ms
   position: MS alum
   bio: Offshore rotor-layer stability and wake impacts.
   year: 2026
   destination: GE Vernova
-  photo: assets/images/people/Joey.jpg
+  photo: assets/images/people/Valeria-300x275.jpeg
 - name: Robert Marshall
   group: ms
   position: MS alum
@@ -245,6 +248,7 @@
   position: MS alum
   bio: Applied Mathematics, CU Boulder.
   year: 2025
+  photo: assets/images/people/Max_Silver.webp
 - name: Blanca Hernandez Ramirez
   group: reu
   position: REU alum
@@ -281,7 +285,7 @@
   position: Undergraduate alum
   bio: TWICS lidar observations.
   destination: Alder Fuels
-  photo: assets/images/people/hestmakr.jpg
+  photo: assets/images/people/hestmark.jpg
 - name: Jay Kong
   group: undergrad_alum
   position: Undergraduate alum
@@ -327,7 +331,7 @@
   group: undergrad_alum
   position: Undergraduate alum
   bio: Lightning near wind turbines.
-  photo: assets/images/people/eva_ramm.jpg
+  photo: assets/images/people/eva_ramm.webp
   destination: Vaisala
 - name: Jiwan Rana
   group: undergrad_alum
@@ -366,13 +370,15 @@
   group: postdoc_alum
   position: Former postdoctoral researcher
   bio: Lawrence Livermore National Laboratory, 2009–2011.
+  photo: assets/images/people/SoniaWharton.jpeg
 - name: Jeffrey Mirocha
   group: postdoc_alum
   position: Former postdoctoral researcher
   bio: Lawrence Livermore National Laboratory, 2005–2007.
+  photo: assets/images/people/JeffMirocha.jpeg
 - name: Kira Gramitzky
   group: visitor
-  position: Former visitor
+  position: Feb 2025 – May 2025 (Fraunhofer IEE, Universität Kassell, Ph.D. 2026).
   bio: Lidar data analysis.
   photo: assets/images/people/kira_gramitzky.JPEG
 - name: Robert Menke
