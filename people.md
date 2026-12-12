@@ -8,8 +8,8 @@ title: People
 <figure class="team-photo"><img src="{{ '/assets/images/people/conference.webp' | relative_url }}" alt="Researchers gathered outside a university building"><figcaption>Members of our research community together at a conference.</figcaption></figure>
 <p><a href="#current">Current research group</a> · <a href="#alumni">Alumni</a> · <a href="#visitors">Former visitors</a></p>
 <h2 id="current">Current research group</h2>
-{% assign groups = 'pi,postdoc,graduate,undergraduate' | split: ',' %}
-{% assign labels = 'Principal investigator,Postdoctoral researchers,Graduate students,Undergraduate researchers' | split: ',' %}
+{% assign groups = 'pi,scientist,postdoc,graduate,undergraduate' | split: ',' %}
+{% assign labels = 'Principal investigator,Research scientists,Postdoctoral researchers,Graduate students,Undergraduate researchers' | split: ',' %}
 {% for group in groups %}
 {% assign members = site.data.people | where: 'group', group %}
 {% if members.size > 0 %}

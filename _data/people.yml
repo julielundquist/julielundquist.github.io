@@ -14,6 +14,15 @@
   bio: Offshore wind-farm parameterizations, stable boundary layers and multiscale
     LES.
   education: PhD, Mechanical Engineering, Federal University of Santa Catarina
+  photo: assets/images/people/william-300x261.webp
+- name: Miguel Sanchez Gomez
+  group: scientist
+  position: Research Scientist
+  bio: Atmospheric boundary-layer dynamics, extreme events
+    wind energy meteorology, and multiscale
+    atmospheric modeling.
+  website: https://miguel-sg-2.github.io/
+  photo: assets/images/people/MSG.jpg
 - name: Amelia Adcroft
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
@@ -21,12 +30,14 @@
   education: MPhys, University of Oxford
   email: aadcrof1@jh.edu
   website: https://scholar.google.com/citations?user=gspsBfYAAAAJ&hl=en
+  photo: assets/images/people/AmeliaAdcroft2-resized-300x300.jpg
 - name: Martin Beshara
   group: graduate
   position: PhD student, Mechanical Engineering, JHU
   bio: Hurricane WRF-LES simulations and observational evaluation.
   education: BS, Mechanical Engineering, UC Berkeley
   email: mbeshar2@jhu.edu
+  photo: assets/images/people/martin-300x300.jpg
 - name: Muna Hafsah
   group: graduate
   position: PhD student, Climatology, University of Delaware
@@ -35,7 +46,7 @@
   email: mhafsah@udel.edu
 - name: Andrew Kumler
   group: graduate
-  position: PhD student, Atmospheric and Oceanic Sciences
+  position: PhD student, Atmospheric and Oceanic Sciences, University of Colorado Boulder
   bio: Wind and solar resource forecasting, ensembles and climate impacts on wind
     resources.
   email: andrew.kumler@colorado.edu
@@ -245,6 +256,10 @@
   group: undergrad_alum
   position: Undergraduate alum
   bio: Lidar wake characterization and wake steering.
+- name: Kira Gramitzky
+  group: visitor
+  position: Former visitor
+  bio: Lidar data analysis.
 - name: Robert Menke
   group: visitor
   position: Former visitor
