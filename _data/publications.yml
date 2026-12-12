@@ -3932,7 +3932,9 @@
   - Julie K. Lundquist
   - Matt Aitken
   themes: []
-  campaigns: TWICS, CWEX
+  campaigns: 
+  - TWICS
+  - CWEX
   citation: 'Clifton, A., M. Boquet, E. B. Des Roziers, A. Westerhellweg, M. Hofsäß, T. Klaas, K. Vogstad, P. Clive,
     M. Harris, S. Wylie, E. Osler, B. Banta, A. Choukulkar, J. Lundquist, M. Aitken, 2015: Remote Sensing of Complex
     Flows by Doppler Wind Lidar: Issues and Preliminary Recommendations. NREL/TP-5000-64634. International Energy
