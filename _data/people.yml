@@ -7,6 +7,8 @@
 # Omit unused fields; an empty research_images list displays nothing.
 # Roster adapted from https://lundquist.engineering.jhu.edu/team-layout-one/
 # Destinations are historical listings, not verified current employment.
+# Expanded from November 2026 CV. Co-supervised PhD researchers are explicitly identified in bios.
+# Paul Quelet: older website lists PhD candidate; confirm degree/status before adding.
 - name: Julie K. Lundquist
   group: pi
   position: Bloomberg Distinguished Professor of Atmospheric Science and Wind Energy
@@ -23,7 +25,12 @@
     atmospheric modeling.
   website: https://miguel-sg-2.github.io/
   photo: assets/images/people/MSG.jpg
-  research_images: []
+  research_images:
+    - image: assets/images/research/miguel-hurricane.webp
+      caption: Hurricane boundary-layer turbulence
+
+    - image: assets/images/research/miguel-blockage.webp
+      caption: Atmospheric interactions with offshore wind farms
 - name: William Radünz
   group: postdoc
   position: Postdoctoral Researcher
@@ -84,6 +91,7 @@
   position: PhD alum
   bio: Atmospheric stability and mesoscale wake modeling.
   year: 2026
+  destination: LLNL
   photo: assets/images/people/Nathan2.jpg
 - name: Matt Aitken
   group: phd
@@ -126,19 +134,21 @@
   bio: Virtual lidar and complex-terrain LES.
   year: 2024
   photo: assets/images/people/RachelRobeywebsite_headshot.jpg
-  Destination: Google
+  destination: Google
 - name: Dave Rosencrans
   group: phd
   position: PhD alum
   bio: Offshore wind resources, wakes and super-resolution modeling.
   photo: assets/images/people/martin-300x300.jpg
-  Destination: Scout Clean Energy
+  destination: Scout Clean Energy
+  year: 2024
 - name: Alex Rybchuk
   group: phd
   position: PhD alum
   bio: Atmospheric impacts of energy infrastructure and emissions.
   destination: NREL
   photo: assets/images/people/Alex2020.JPG
+  year: 2021
 - name: Miguel Sanchez Gomez
   group: phd
   position: PhD alum
@@ -174,6 +184,18 @@
   year: 2018
   destination: NOAA/CIRES
   photo: assets/images/people/Rochelle rotated back.jpg
+- name: Katherine A. Lundquist
+  group: phd
+  position: Co-supervised PhD researcher
+  bio: Co-supervised PhD research at UC Berkeley / LLNL, 2008–2010.
+- name: Anna Fitch
+  group: phd
+  position: Co-supervised PhD researcher
+  bio: Co-supervised PhD research at University of Bergen, 2010–2012.
+- name: Nicholas Luchetti
+  group: phd
+  position: Co-supervised PhD researcher
+  bio: Co-supervised PhD research at CU Boulder, 2018–2020.
 - name: Serena Lipari
   group: ms
   position: MS alum
@@ -193,6 +215,7 @@
   bio: Lidar observations of turbine wakes.
   destination: RECUV, CU Boulder
   photo: assets/images/people/Rhodes.png
+  year: 2012
 - name: Joey Taylor
   group: ms
   position: MS alum
@@ -207,6 +230,21 @@
   year: 2026
   destination: GE Vernova
   photo: assets/images/people/Joey.jpg
+- name: Robert Marshall
+  group: ms
+  position: MS alum
+  bio: Atmospheric and Oceanic Sciences, CU Boulder.
+  year: 2012
+- name: Camden Plunkett
+  group: ms
+  position: MS alum
+  bio: Atmospheric and Oceanic Sciences, CU Boulder.
+  year: 2024
+- name: Max Silver
+  group: ms
+  position: MS alum
+  bio: Applied Mathematics, CU Boulder.
+  year: 2025
 - name: Blanca Hernandez Ramirez
   group: reu
   position: REU alum
@@ -312,6 +350,26 @@
   position: Undergraduate alum
   bio: Lidar wake characterization and wake steering.
   photo: assets/images/people/Silverstein.jpg
+- name: Conor Tyler
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: CU Boulder Undergraduate Research Opportunities Program (UROP), Fall–winter 2014–2015.
+- name: Jonathan Greenhut
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: CU Boulder Undergraduate Research Opportunities Program (UROP), Summer 2015.
+- name: Reid Anderson
+  group: undergrad_alum
+  position: Undergraduate alum
+  bio: CU Boulder Undergraduate Research Opportunities Program (UROP), Summer 2016.
+- name: Sonia Wharton
+  group: postdoc_alum
+  position: Former postdoctoral researcher
+  bio: Lawrence Livermore National Laboratory, 2009–2011.
+- name: Jeffrey Mirocha
+  group: postdoc_alum
+  position: Former postdoctoral researcher
+  bio: Lawrence Livermore National Laboratory, 2005–2007.
 - name: Kira Gramitzky
   group: visitor
   position: Former visitor
@@ -327,3 +385,37 @@
   position: Former visitor
   photo: assets/images/people/PhilippGasch_cropped.png
   bio: Airborne lidar simulation and uncertainty (2018).
+- name: Emil Hedevang
+  group: visitor
+  position: Former visitor
+  bio: Aarhus University; visiting student, February–April 2012.
+- name: Martin de Mare
+  group: visitor
+  position: Former visitor
+  bio: Technical University of Denmark; visiting student, February–June 2012.
+- name: Gao Xiaoxia
+  group: visitor
+  position: Former visitor
+  bio: Hong Kong Polytechnic University; visiting student, May–July 2014.
+- name: Ken Tay
+  group: visitor
+  position: Former visitor
+  bio: Nanyang Technological University; visiting student, May–June 2013 and May 2014–March
+    2015.
+- name: Lukas Vollmer
+  group: visitor
+  position: Former visitor
+  bio: University of Oldenburg; visiting student, October–December 2015.
+- name: Mihael Plut
+  group: visitor
+  position: Former visitor
+  bio: European Wind Energy Master’s Program; visiting student, February–July 2016.
+- name: Simon Siedersleben
+  group: visitor
+  position: Former visitor
+  bio: Karlsruhe Institute of Technology; visiting student, August–November 2017.
+- name: Johanna Borowski
+  group: visitor
+  position: Former visitor
+  bio: Fraunhofer IWES and University of Oldenburg; visiting student, November 2022–February
+    2023.
