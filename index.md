@@ -2,6 +2,11 @@
 layout: default
 title: Home
 ---
+<div class="research-panorama" aria-label="Research in modeling, observations and collaboration">
+  <figure class="panorama-model"><img src="{{ '/assets/images/wind-fields.webp' | relative_url }}" alt="Comparison of high-resolution and coarse-resolution wind speed fields over offshore wind turbine locations"><figcaption>Modeling atmospheric flows</figcaption></figure>
+  <figure><img src="{{ '/assets/images/baltimore-lidar.webp' | relative_url }}" alt="Scanning lidar on a rooftop overlooking Baltimore Harbor"><figcaption>Observing the atmosphere</figcaption></figure>
+  <figure><img src="{{ '/assets/images/group.webp' | relative_url }}" alt="Research group members together outdoors"><figcaption>Working together</figcaption></figure>
+</div>
 <section class="hero"><p class="eyebrow">Atmospheric science · Energy systems</p><h1>We explore how the atmosphere shapes energy systems and how energy systems reshape the atmosphere.</h1><p>Observations, numerical modeling and scientific AI, from turbulent eddies to regional weather systems.</p><a class="cta" href="research.html">Explore our research →</a></section>
 ## Our research
 <div class="cards">{% for theme in site.data.research %}<article><h3>{{ theme.title }}</h3><p>{{ theme.description }}</p></article>{% endfor %}</div>
