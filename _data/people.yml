@@ -8,6 +8,14 @@
     Planetary Sciences; core faculty in ROSEI.
   email: julie.lundquist@jhu.edu
   photo: assets/images/people/lidar.webp
+- name: Miguel Sanchez Gomez
+  group: scientist
+  position: Research Scientist
+  bio: Atmospheric boundary-layer dynamics, extreme events,
+    wind energy meteorology, and multiscale
+    atmospheric modeling.
+  website: https://miguel-sg-2.github.io/
+  photo: assets/images/people/MSG.jpg
 - name: William Radünz
   group: postdoc
   position: Postdoctoral Researcher
@@ -15,14 +23,6 @@
     LES.
   education: PhD, Mechanical Engineering, Federal University of Santa Catarina
   photo: assets/images/people/william-300x261.webp
-- name: Miguel Sanchez Gomez
-  group: scientist
-  position: Research Scientist
-  bio: Atmospheric boundary-layer dynamics, extreme events
-    wind energy meteorology, and multiscale
-    atmospheric modeling.
-  website: https://miguel-sg-2.github.io/
-  photo: assets/images/people/MSG.jpg
 - name: Amelia Adcroft
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
