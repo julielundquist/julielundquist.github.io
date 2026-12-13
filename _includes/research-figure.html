@@ -1,0 +1,3 @@
+{% assign f = include.figure %}
+{% if f.external %}{% assign image_url = f.image %}{% else %}{% assign image_url = f.image | relative_url %}{% endif %}
+<figure class="research-figure"><a href="{{ image_url | escape }}"><img src="{{ image_url | escape }}" alt="{{ f.alt | escape }}" loading="lazy"></a><figcaption>{{ f.caption | escape }}{% if f.source %} <a href="{{ f.source | escape }}">Image source</a>{% endif %}</figcaption></figure>

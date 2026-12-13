@@ -1,12 +1,144 @@
-- title: Wind energy meteorology
+- id: wind-energy
+  title: Wind energy meteorology
+  question: How does atmospheric variability shape wind energy production, and how
+    do wind farms reshape the atmosphere?
   description: Wind resources, turbine wakes and wind-farm interactions.
-- title: Boundary-layer physics
+  vision:
+  - Wind energy systems operate within a dynamic atmosphere. Wind shear, turbulence,
+    stratification and coastal transitions influence the energy available to turbines,
+    while turbine arrays extract momentum and modify atmospheric mixing. We investigate
+    these two-way interactions from individual turbine wakes to regional wind-farm
+    effects.
+  - Our approach combines field observations with numerical simulations to characterize
+    wake recovery, blockage and wind resources, and to improve representations of
+    wind farms in weather models.
+  directions:
+  - Wind resource characterization
+  - Onshore and offshore wakes and blockage
+  - Atmospheric impacts of wind farms
+  campaigns:
+  - AWAKEN
+  - WFIP3
+  figures:
+  - image: assets/images/research/horns-rev.webp
+    caption: 'Fog reveals turbine wakes at Horns Rev (photograph: Steiness, 2008;
+      credit and reuse permission to be confirmed).'
+    alt: Aerial photograph of fog streaks behind offshore turbines
+  - image: assets/images/research/quint-wakes.webp
+    caption: 'Quint et al. (2025): simulated hub-height wind-speed differences between
+      wind-farm and no-wind-farm scenarios for four wind-direction sectors.'
+    alt: Four maps of offshore wind-speed differences south of New England
+- id: boundary-layer
+  title: Atmospheric boundary-layer physics
+  question: How do turbulence, stratification and surface interactions organize the
+    lower atmosphere?
   description: Atmospheric stability, turbulence, shear and coherent structures.
-- title: Multiscale modeling
+  vision:
+  - The atmospheric boundary layer mediates exchanges of momentum, heat and moisture
+    between the surface and the free atmosphere. Its structure changes dramatically
+    with stability, surface conditions and weather, influencing wind shear, turbulence
+    and transport.
+  - We use Doppler lidar and complementary observations to characterize low-level
+    jets, turbulence dissipation and the coupling between near-surface and elevated
+    flow, and evaluate how models represent these processes.
+  directions:
+  - Low-level jets and atmospheric decoupling
+  - Turbulence measurement and dissipation
+  - Boundary-layer depth and stability
+  campaigns:
+  - WFIP3
+  - CoURAGE
+  - AWAKEN
+  figures:
+  - image: assets/images/research/block-island.webp
+    caption: Atmospheric remote-sensing instruments on Block Island.
+    alt: Array of atmospheric instruments in an open field
+  - image: assets/images/research/bodini-llj.webp
+    caption: 'Bodini et al. (2018), Fig. 15: evolution of wind speed, direction and
+      turbulence dissipation rate during an evening and nighttime period.'
+    alt: Time-height wind speed and dissipation plots with wind direction time series
+- id: multiscale-modeling
+  title: Multiscale modeling
+  question: How can we connect regional weather systems to turbulent atmospheric motions?
   description: Connecting weather systems to turbulence-resolving simulations.
-- title: Extreme weather and energy resilience
+  vision:
+  - Atmospheric flows span scales from synoptic weather systems to turbulent eddies.
+    Connecting these scales requires physically consistent boundary conditions, turbulence
+    representations and numerical methods.
+  - We use nested weather and turbulence-resolving simulations to investigate how
+    terrain, stratification and larger-scale forcing influence local winds. Our research
+    examines scale-aware boundary-layer parameterizations and mesoscale-to-microscale
+    coupling, using observations to evaluate model behavior.
+  directions:
+  - Nested mesoscale and large-eddy simulations
+  - Scale-aware turbulence parameterizations
+  - Model evaluation with field observations
+  campaigns:
+  - AWAKEN
+  - WFIP3
+  figures:
+  - image: assets/images/research/radunz-domains.webp
+    caption: 'Radünz et al., Fig. 2: nested simulation domains, terrain, turbine locations
+      and measurement sites.'
+    alt: Three maps at progressively finer spatial scales
+  - image: assets/images/research/radunz-cross-sections.webp
+    caption: 'Radünz et al., Fig. 10: cross sections of wind speed and vertical velocity
+      with potential-temperature contours across nested domains.'
+    alt: Six cross sections of atmospheric flow and stratification
+- id: extreme-weather
+  title: Extreme weather and energy resilience
+  question: How can atmospheric science help energy systems withstand extreme weather?
   description: Understanding weather hazards and energy infrastructure.
-- title: Urban and coastal meteorology
+  vision:
+  - Extreme winds, rapid changes in wind direction and intense turbulence can challenge
+    wind energy infrastructure. Understanding the atmospheric processes behind these
+    hazards is essential for assessing exposure and improving prediction.
+  - Our research includes high-resolution hurricane simulations that connect storm-scale
+    dynamics to the wind conditions experienced across turbine rotors. We also seek
+    to understand how weather variability affects energy systems more broadly.
+  directions:
+  - Hurricane boundary-layer turbulence
+  - Extreme winds, shear and veer
+  - Weather-related energy system resilience
+  campaigns: []
+  figures:
+  - image: https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/12000/12126/Isabel_tmo2003255_lrg.jpg?fit=clip&w=1400
+    caption: Hurricane Isabel, September 12, 2003. Terra MODIS imagery courtesy Jacques
+      Descloitres, MODIS Land Rapid Response Team, NASA GSFC.
+    alt: Satellite view of Hurricane Isabel with a well-defined eye
+    source: https://science.nasa.gov/earth/earth-observatory/hurricane-isabel-12126/
+    external: true
+  highlight:
+    title: 'Hurricane Fran: turbulence at turbine scales'
+    text: Martin Beshara presented nested WRF large-eddy simulations of Hurricane
+      Fran (1996) at TORQUE 2026. The simulations reach 33 m grid spacing and use
+      virtual towers to examine rotor-layer wind shear, veer and extreme winds.
+    url: https://www.linkedin.com/posts/martin-beshara_excited-to-present-at-torque-2026-ill-be-ugcPost-7468412954057687040-32Ko/
+    label: Watch the research videos on LinkedIn
+- id: urban-coastal
+  title: Urban and coastal meteorology
+  question: How do heterogeneous urban and coastal surfaces shape atmospheric flows?
   description: Atmospheric processes across heterogeneous surfaces.
-- title: Scientific AI
-  description: Physics-informed learning for atmospheric and energy systems.
+  vision:
+  - Coastlines and cities create sharp contrasts in surface roughness, heating and
+    moisture. These contrasts influence boundary-layer structure, wind profiles, turbulence
+    and the evolution of local circulations.
+  - We combine atmospheric profiling and numerical modeling to investigate coastal
+    adjustment and urban boundary-layer dynamics. Observations from CoURAGE provide
+    opportunities to compare atmospheric structure across urban, rural and coastal
+    environments and to evaluate models in complex settings.
+  directions:
+  - Coastal transitions and internal boundary layers
+  - Urban turbulence and low-level jets
+  - Observational evaluation of urban and coastal models
+  campaigns:
+  - CoURAGE
+  figures:
+  - image: assets/images/research/baltimore-rooftop.webp
+    caption: Scanning Doppler lidar overlooking Baltimore Harbor.
+    alt: Researcher beside rooftop lidar overlooking Baltimore Harbor
+  - image: assets/images/research/courage-llj.webp
+    caption: 'CoURAGE: nighttime vertical velocity variance profiles during low-level
+      jet and non-jet periods at urban, rural and coastal sites, June–July 2025.'
+    alt: Three profiles comparing vertical velocity variance during jet and non-jet
+      periods
