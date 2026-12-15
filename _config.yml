@@ -2,4 +2,7 @@ title: Lundquist Research Group
 url: https://julielundquist.github.io
 baseurl: ""
 markdown: kramdown
-exclude: [README.md]
+collections:
+  people:
+    output: true
+exclude: [README.md, HOW-TO-UPDATE-YOUR-PROFILE.md, PROFILE-INSTALL.md]

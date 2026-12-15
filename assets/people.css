@@ -34,3 +34,6 @@
 @media(max-width:1000px){.alumni-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:750px){.alumni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.alumni-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Individual profiles */
+.profile-photo-link{display:block;height:100%}.profile-name{color:inherit}.profile-name:hover{text-decoration:underline}.profile-photo-link:focus-visible{outline:3px solid #002d72;outline-offset:-3px}

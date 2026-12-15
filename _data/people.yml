@@ -11,6 +11,7 @@
 # Paul Quelet: older website lists PhD candidate; confirm degree/status before adding.
 # Optional profile fields: thesis, thesis_url, institution, period.
 - name: Julie K. Lundquist
+  profile_id: julie-lundquist
   group: pi
   position: Bloomberg Distinguished Professor of Atmospheric Science and Wind Energy
   bio: Atmospheric boundary-layer observations and modeling, with emphasis on atmosphere–wind energy interactions.
@@ -18,6 +19,7 @@
   email: julie.lundquist@jhu.edu
   photo: assets/images/people/lidar.webp
 - name: Miguel Sanchez Gomez
+  profile_id: miguel-sanchez-gomez
   group: scientist
   position: Research Scientist
   bio: Atmospheric boundary-layer dynamics, extreme events, wind energy meteorology, and multiscale atmospheric
@@ -30,6 +32,7 @@
   - image: assets/images/research/miguel-blockage.webp
     caption: Atmospheric interactions with offshore wind farms
 - name: William Radünz
+  profile_id: william-radunz
   group: postdoc
   position: Postdoctoral Researcher
   bio: Offshore wind-farm parameterizations, stable boundary layers and multiscale LES.
@@ -41,6 +44,7 @@
   - image: assets/images/research/miguel-blockage.webp
     caption: Atmospheric interactions with offshore wind farms
 - name: Amelia Adcroft
+  profile_id: amelia-adcroft
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
   bio: Numerical atmospheric simulations of offshore wind farms.
@@ -49,6 +53,7 @@
   website: https://scholar.google.com/citations?user=gspsBfYAAAAJ&hl=en
   photo: assets/images/people/AmeliaAdcroft2-resized-300x300.jpg
 - name: Martin Beshara
+  profile_id: martin-beshara
   group: graduate
   position: PhD student, Mechanical Engineering, JHU
   bio: Hurricane WRF-LES simulations and observational evaluation.
@@ -56,29 +61,34 @@
   email: mbeshar2@jhu.edu
   photo: assets/images/people/martin-300x300.jpg
 - name: Muna Hafsah
+  profile_id: muna-hafsah
   group: graduate
   position: PhD student, Climatology, University of Delaware
   bio: WRF boundary-layer scheme sensitivity for offshore low-level jets; co-advised by Dana Veron.
   email: mhafsah@udel.edu
   photo: assets/images/people/Muna-Hafsah-resized-300x300.jpg
 - name: Andrew Kumler
+  profile_id: andrew-kumler
   group: graduate
   position: PhD student, Atmospheric and Oceanic Sciences, University of Colorado Boulder
   bio: Wind and solar resource forecasting, ensembles and climate impacts on wind resources.
   email: andrew.kumler@colorado.edu
   photo: assets/images/people/Andrew-Kumler_2-resized-300x300.jpg
 - name: Adrien Tirouvanziam
+  profile_id: adrien-tirouvanziam
   group: graduate
   position: PhD student, Earth and Planetary Sciences, JHU
   bio: Boundary-layer physics and atmosphere–surface interactions using WFIP3 and AWAKEN observations.
   education: BS, Environmental Engineering, Georgia Tech
   photo: assets/images/people/Adrien-Headshot-13_2_2MB-300x200.jpg
 - name: Yuan Gao
+  profile_id: yuan-gao
   group: graduate
   position: MS student, Geography and Environmental Engineering, JHU
   bio: GIS-based assessment of onshore wind potential on Maryland’s Eastern Shore.
   photo: assets/images/people/Gao-211x300.jpg
 - name: Mirabel Luo
+  profile_id: mirabel-luo
   group: undergraduate
   position: Undergraduate researcher, Computer Engineering, JHU
   bio: Doppler lidar analysis of coastal gradients in wind shear and veer.
@@ -109,6 +119,7 @@
   year: 2024
   thesis: The Effects of Wind Farm Wakes on Wind Resource Assessment
 - name: Miguel Sanchez Gomez
+  profile_id: miguel-sanchez-gomez
   group: phd
   position: PhD alum
   bio: Wind veer, dissipation rate, blockage and hurricane boundary layers.

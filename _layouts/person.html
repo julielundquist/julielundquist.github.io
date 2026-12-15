@@ -1,0 +1,34 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}">
+{% assign matches = site.data.people | where: 'profile_id', page.person_id %}
+{% assign person = matches | first %}
+{% for candidate in matches %}{% if candidate.group == 'pi' or candidate.group == 'scientist' or candidate.group == 'postdoc' or candidate.group == 'graduate' or candidate.group == 'undergraduate' %}{% assign person = candidate %}{% break %}{% endif %}{% endfor %}
+<article class="researcher-profile">
+<p class="profile-back"><a href="{{ '/people.html' | relative_url }}">← People</a></p>
+{% if person %}
+<div class="profile-header">
+{% if person.photo and person.photo != '' %}<img class="profile-headshot" src="{{ person.photo | relative_url }}" alt="{{ person.name | escape }}">{% endif %}
+<div><h1>{{ person.name | escape }}</h1><p class="profile-position">{{ person.position | escape }}{% if person.year %} ({{ person.year }}){% endif %}</p>
+{% if person.education %}<p>{{ person.education | escape }}</p>{% endif %}
+{% if person.institution %}<p>{{ person.institution | escape }}</p>{% endif %}
+{% if person.period %}<p>{{ person.period | escape }}</p>{% endif %}
+{% if person.destination %}<p>Career destination: {{ person.destination | escape }}</p>{% endif %}
+{% if person.email or person.website or page.cv or page.scholar or page.orcid or page.github %}<p class="profile-links">
+{% if person.email %}<a href="mailto:{{ person.email | escape }}">Email</a>{% endif %}
+{% if person.website %}<a href="{{ person.website | escape }}">External profile</a>{% endif %}
+{% if page.cv %}<a href="{{ page.cv | relative_url }}">CV</a>{% endif %}
+{% if page.scholar %}<a href="{{ page.scholar | escape }}">Google Scholar</a>{% endif %}
+{% if page.orcid %}<a href="{{ page.orcid | escape }}">ORCID</a>{% endif %}
+{% if page.github %}<a href="{{ page.github | escape }}">GitHub</a>{% endif %}
+</p>{% endif %}</div></div>
+{% if person.bio %}<h2>Research overview</h2><p>{{ person.bio | escape }}</p>{% endif %}
+{% if person.thesis %}<p><strong>Dissertation:</strong> {% if person.thesis_url %}<a href="{{ person.thesis_url | escape }}">{{ person.thesis | escape }}</a>{% else %}{{ person.thesis | escape }}{% endif %}</p>{% endif %}
+{% capture theme_links %}{% for theme_id in page.themes %}{% assign theme = site.data.research | where: 'id', theme_id | first %}{% if theme and theme.id != 'scientific-ai' %}<a href="{{ '/research/' | append: theme.id | append: '.html' | relative_url }}">{{ theme.title | escape }}</a>{% endif %}{% endfor %}{% endcapture %}
+{% assign theme_links = theme_links | strip %}{% if theme_links != '' %}<h2>Research themes</h2><div class="profile-themes">{{ theme_links }}</div>{% endif %}
+<div class="profile-body">{{ content }}</div>
+{% if person.research_images and person.research_images.size > 0 %}<h2>Research highlights</h2><div class="profile-gallery">{% for figure in person.research_images %}{% if figure.image %}<figure><a href="{{ figure.image | relative_url }}"><img src="{{ figure.image | relative_url }}" alt="{{ figure.alt | default: figure.caption | escape }}" loading="lazy"></a><figcaption>{{ figure.caption | escape }}{% if figure.link %} <a href="{{ figure.link | escape }}">Related research</a>{% endif %}</figcaption></figure>{% endif %}{% endfor %}</div>{% endif %}
+<p class="profile-publications"><a href="{{ '/publications.html' | relative_url }}">Browse group publications →</a></p>
+{% else %}<h1>{{ page.title | escape }}</h1><p>This profile is not currently associated with a directory entry.</p>{{ content }}{% endif %}
+</article>
