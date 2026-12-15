@@ -29,6 +29,13 @@ layout: default
 {% assign theme_links = theme_links | strip %}{% if theme_links != '' %}<h2>Research themes</h2><div class="profile-themes">{{ theme_links }}</div>{% endif %}
 <div class="profile-body">{{ content }}</div>
 {% if person.research_images and person.research_images.size > 0 %}<h2>Research highlights</h2><div class="profile-gallery">{% for figure in person.research_images %}{% if figure.image %}<figure><a href="{{ figure.image | relative_url }}"><img src="{{ figure.image | relative_url }}" alt="{{ figure.alt | default: figure.caption | escape }}" loading="lazy"></a><figcaption>{{ figure.caption | escape }}{% if figure.link %} <a href="{{ figure.link | escape }}">Related research</a>{% endif %}</figcaption></figure>{% endif %}{% endfor %}</div>{% endif %}
+<link rel="stylesheet" href="{{ '/assets/publications.css' | relative_url }}">
+{% assign publication_count = 0 %}{% assign previous_year = '' %}
+{% for paper in site.data.publications %}{% if paper.member_ids contains page.person_id %}
+{% if publication_count == 0 %}<h2>Publications</h2><p>Publications from the group bibliography.</p>{% endif %}
+{% if previous_year != paper.year %}<h3 class="pub-year">{{ paper.year }}</h3>{% assign previous_year = paper.year %}{% endif %}
+{% include publication-card.html paper=paper person_id=page.person_id %}
+{% assign publication_count = publication_count | plus: 1 %}{% endif %}{% endfor %}
 <p class="profile-publications"><a href="{{ '/publications.html' | relative_url }}">Browse group publications →</a></p>
 {% else %}<h1>{{ page.title | escape }}</h1><p>This profile is not currently associated with a directory entry.</p>{{ content }}{% endif %}
 </article>

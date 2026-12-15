@@ -18,13 +18,8 @@ layout: default
 {% endfor %}
 {% if theme.highlight %}<h2>{{ theme.highlight.title | escape }}</h2><p>{{ theme.highlight.text | escape }}</p><p><a href="{{ theme.highlight.url | escape }}">{{ theme.highlight.label | escape }} →</a></p>{% endif %}
 {% if theme.campaigns.size > 0 %}<h2>Related field campaigns</h2><p>{{ theme.campaigns | join: ' · ' | escape }}</p>{% endif %}
+<link rel="stylesheet" href="{{ '/assets/publications.css' | relative_url }}">
 <h2>Related publications</h2>
-<p><a href="{{ '/publications.html' | relative_url }}?theme={{ theme.id }}">Explore all publications in this theme →</a></p>
-{% assign shown = 0 %}
-{% for paper in site.data.publications %}
-{% if paper.themes contains theme.id and shown < 4 %}
-<p class="research-citation">{{ paper.citation | escape }} {% if paper.url and paper.url != '' %}<a href="{{ paper.url | escape }}">Publication link</a>{% elsif paper.doi and paper.doi != '' %}<a href="{{ paper.doi | escape }}">Publication link</a>{% endif %}</p>
-{% assign shown = shown | plus: 1 %}
-{% endif %}
-{% endfor %}
+{% assign shown = 0 %}{% for paper in site.data.publications %}{% if paper.themes contains theme.id and shown < 6 %}{% include publication-card.html paper=paper %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}
+<p><a href="{{ '/publications.html' | relative_url }}?theme={{ theme.id | url_encode }}">Explore all publications in this theme →</a></p>
 <p><a href="{{ '/people.html' | relative_url }}">Meet our research group →</a></p>

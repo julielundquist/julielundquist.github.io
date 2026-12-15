@@ -1,1 +1,5 @@
 .pub-filters:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;background:#edf5fa;padding:20px;border-radius:6px}.pub-filters label{font-size:14px;font-weight:600;color:#002d72}.pub-filters input,.pub-filters select{display:block;width:100%;font:inherit;padding:9px;border:1px solid #9ab1c9;background:white;border-radius:4px}.pub-filters button{align-self:end;padding:10px;font:inherit;background:#002d72;color:white;border:0;border-radius:4px;cursor:pointer}.pub-record{border-top:1px solid #dce6ee;padding:16px 0;overflow-wrap:anywhere}.pub-record p{margin:4px 0}.pub-meta{font-size:13px;color:#536579;font-weight:600}.pub-record a{font-size:14px}.pub-record[hidden]{display:none}
+
+.pub-role{display:inline-block;color:#002d72;background:#edf5fa;border-radius:4px;padding:3px 9px;font-size:13px;font-weight:600}.pub-role-note{font-size:14px;color:#536579}
+
+.pub-title{font-weight:650;margin:5px 0}.pub-record[hidden],.pub-filters[hidden]{display:none!important}.pub-record{overflow-wrap:anywhere}.pub-year{margin-top:1.5rem}
