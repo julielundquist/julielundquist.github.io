@@ -27,9 +27,9 @@
   website: https://miguel-sg-2.github.io/
   photo: assets/images/people/MSG.jpg
   research_images:
-  - image: assets/images/research/miguel-hurricane.webp
+  - image: assets/images/research/miguel-hurricane_animation_full.webp  # assets/images/research/miguel-hurricane.webp
     caption: Hurricane boundary-layer turbulence
-  - image: assets/images/research/miguel-blockage.webp
+  - image: assets/images/research/miguel-LES_meso_offshore_wakes.webp # assets/images/research/miguel-blockage.webp
     caption: Atmospheric interactions with offshore wind farms
 - name: William Radünz
   profile_id: william-radunz
