@@ -39,10 +39,10 @@
   education: PhD, Mechanical Engineering, Federal University of Santa Catarina
   photo: assets/images/people/william-300x261.webp
   research_images:
-  - image: assets/images/research/miguel-hurricane.webp
-    caption: Hurricane boundary-layer turbulence
-  - image: assets/images/research/miguel-blockage.webp
-    caption: Atmospheric interactions with offshore wind farms
+  - image: assets/images/research/radunz-cross-sections.webp
+    caption: Nested mesoscale-LES simulations of AWAKEN
+  - image: assets/images/research/radunz-domains.webp
+    caption: Domains for nested mesoscale-LES simulations of AWAKEN
 - name: Amelia Adcroft
   profile_id: amelia-adcroft
   group: graduate
